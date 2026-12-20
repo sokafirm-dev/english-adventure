@@ -70,7 +70,8 @@ var MOVIE_LIB = {
     ],
     "answer": 1,
     "explain": "小時候艾莎的魔法不小心打中了安娜，所以她害怕再傷害妹妹，才把魔法藏起來。"
-   }
+   },
+   "platform": "disney"
   },
   {
    "title": "Moana",
@@ -140,7 +141,8 @@ var MOVIE_LIB = {
     ],
     "answer": 1,
     "explain": "島上的資源枯萎，莫娜出海是為了幫家園找回豐盛，所以她的旅程是為了拯救小島。"
-   }
+   },
+   "platform": "disney"
   },
   {
    "title": "Toy Story 5",
@@ -210,7 +212,8 @@ var MOVIE_LIB = {
     ],
     "answer": 2,
     "explain": "整套《玩具總動員》都在講玩具互相幫助的好朋友心情，所以他們最想的是幫助彼此。"
-   }
+   },
+   "platform": "disney"
   },
   {
    "title": "Paddington",
@@ -280,7 +283,8 @@ var MOVIE_LIB = {
     ],
     "answer": 1,
     "explain": "柏靈頓見到人都會脫帽說 Please 和 Thank you，是一隻善良又有禮貌的熊。"
-   }
+   },
+   "platform": "jw"
   },
   {
    "title": "Kung Fu Panda",
@@ -350,7 +354,8 @@ var MOVIE_LIB = {
     ],
     "answer": 1,
     "explain": "波一直夢想成為功夫高手，雖然一開始大家不相信他，最後他用努力完成了夢想。"
-   }
+   },
+   "platform": "netflix"
   },
   {
    "title": "Finding Nemo",
@@ -420,7 +425,8 @@ var MOVIE_LIB = {
     ],
     "answer": 1,
     "explain": "尼莫被帶走了，爸爸馬林為了找回兒子尼莫，才敢橫渡大海，所以答案是尋找尼莫。"
-   }
+   },
+   "platform": "disney"
   },
   {
    "title": "Zootopia",
@@ -490,7 +496,8 @@ var MOVIE_LIB = {
     ],
     "answer": 2,
     "explain": "茱蒂是動物方城市第一位兔子警察，工作是 police officer，選項三是正解。"
-   }
+   },
+   "platform": "disney"
   },
   {
    "title": "The Lion King",
@@ -560,7 +567,8 @@ var MOVIE_LIB = {
     ],
     "answer": 2,
     "explain": "辛巴最後想起爸爸的話和自己的身分，回到家率領獅群，所以答案是返家領袖。"
-   }
+   },
+   "platform": "disney"
   },
   {
    "title": "Encanto",
@@ -630,7 +638,8 @@ var MOVIE_LIB = {
     ],
     "answer": 2,
     "explain": "全家只有茉莉沒有得到魔法天賦，但最後靠著她的關心與勇氣救了魔法。"
-   }
+   },
+   "platform": "disney"
   },
   {
    "title": "Up",
@@ -700,7 +709,8 @@ var MOVIE_LIB = {
     ],
     "answer": 1,
     "explain": "卡爾綁上成千上萬顆氣球，房子才會飛起來，所以答案是用氣球。"
-   }
+   },
+   "platform": "disney"
   },
   {
    "title": "Ratatouille",
@@ -770,7 +780,8 @@ var MOVIE_LIB = {
     ],
     "answer": 1,
     "explain": "小米的天賦和夢想都是料理，所以答案是熱愛做菜。"
-   }
+   },
+   "platform": "disney"
   },
   {
    "title": "Coco",
@@ -840,7 +851,8 @@ var MOVIE_LIB = {
     ],
     "answer": 0,
     "explain": "米高想知道曾曾祖父是誰並拿到吉他，因此誤闖亡靈世界，答案是他想找出家族與音樂的秘密。"
-   }
+   },
+   "platform": "disney"
   },
   {
    "title": "Luca",
@@ -910,7 +922,8 @@ var MOVIE_LIB = {
     ],
     "answer": 1,
     "explain": "路卡是海怪，上岸後會變成人形男孩，所以他在陸地看起來是普通孩子。"
-   }
+   },
+   "platform": "disney"
   },
   {
    "title": "Sing",
@@ -980,7 +993,8 @@ var MOVIE_LIB = {
     ],
     "answer": 1,
     "explain": "大家報名比賽是想秀出歌喉與才華，所以答案是展現自己的好聲音。"
-   }
+   },
+   "platform": "netflix"
   },
   {
    "title": "The Secret Life of Pets",
@@ -1050,7 +1064,8 @@ var MOVIE_LIB = {
     ],
     "answer": 1,
     "explain": "電影設定是：主人上班後，寵物會偷偷外出與聚會體驗自己的小世界，答案是外出開玩。"
-   }
+   },
+   "platform": "netflix"
   }
  ],
  "inter": [
@@ -1122,7 +1137,8 @@ var MOVIE_LIB = {
     ],
     "answer": 1,
     "explain": "隨著魔法石事件的線索：「霍格華茲的邀請函」收到後，哈利才踏入魔法世界，所以答案是獲邀入魔法學校。"
-   }
+   },
+   "platform": "jw"
   },
   {
    "title": "Wonder",
@@ -1192,7 +1208,8 @@ var MOVIE_LIB = {
     ],
     "answer": 1,
     "explain": "《奇蹟男孩》主旨就是「Choose Kind 選擇善良」，所以核心訊息是善待他人。"
-   }
+   },
+   "platform": "jw"
   },
   {
    "title": "Roald Dahl's Matilda the Musical",
@@ -1262,7 +1279,8 @@ var MOVIE_LIB = {
     ],
     "answer": 1,
     "explain": "瑪蒂達最大的樂趣是看書，圖書館幾乎是她的第二個家，答案是閱讀。"
-   }
+   },
+   "platform": "netflix"
   },
   {
    "title": "The Princess Bride",
@@ -1332,7 +1350,8 @@ var MOVIE_LIB = {
     ],
     "answer": 1,
     "explain": "它是童話風的冒險電影：公主、劍客、巨人和神話元素一次到位，答案是童話冒險片。"
-   }
+   },
+   "platform": "disney"
   },
   {
    "title": "Home Alone",
@@ -1402,7 +1421,8 @@ var MOVIE_LIB = {
     ],
     "answer": 1,
     "explain": "一家人出國過節時太匆忙，把睡在閣樓的凱文忘了，所以答案是被家人漏掉。"
-   }
+   },
+   "platform": "disney"
   },
   {
    "title": "Jumanji",
@@ -1472,7 +1492,8 @@ var MOVIE_LIB = {
     ],
     "answer": 1,
     "explain": "電影設定是誰把遊戲玩到最後一格，現實才會恢復正常，答案是把遊戲完成。"
-   }
+   },
+   "platform": "jw"
   },
   {
    "title": "How to Train Your Dragon",
@@ -1542,7 +1563,8 @@ var MOVIE_LIB = {
     ],
     "answer": 1,
     "explain": "他發現龍有其溫柔的一面，可以成為朋友，因此全村的觀念都被改變。"
-   }
+   },
+   "platform": "jw"
   },
   {
    "title": "Diary of a Wimpy Kid",
@@ -1612,7 +1634,8 @@ var MOVIE_LIB = {
     ],
     "answer": 1,
     "explain": "整部電影由葛瑞的日記視角展開，目的是記錄校園生活的點滴，答案是記錄校園生活。"
-   }
+   },
+   "platform": "disney"
   },
   {
    "title": "School of Rock",
@@ -1682,7 +1705,8 @@ var MOVIE_LIB = {
     ],
     "answer": 1,
     "explain": "孩子們最後站上搖滾大賽舞台，所以答案是去參加大賽演出。"
-   }
+   },
+   "platform": "netflix"
   },
   {
    "title": "Mary Poppins Returns",
@@ -1752,7 +1776,8 @@ var MOVIE_LIB = {
     ],
     "answer": 1,
     "explain": "家人在失去房子邊緣時，瑪莉包萍回來幫大家找回勇氣與希望，答案是幫忙度過難關。"
-   }
+   },
+   "platform": "disney"
   },
   {
    "title": "A Dog's Purpose",
@@ -1822,7 +1847,8 @@ var MOVIE_LIB = {
     ],
     "answer": 1,
     "explain": "劇情主軸就是小狗追尋生命意義，最後明白陪伴主人就是牠的使命，答案是生命的意義。"
-   }
+   },
+   "platform": "jw"
   }
  ],
  "high": [
@@ -1894,7 +1920,8 @@ var MOVIE_LIB = {
     ],
     "answer": 1,
     "explain": "故事的重心是克里斯爭取證券公司的實習、最終成為股票經紀人（stockbroker）。"
-   }
+   },
+   "platform": "netflix"
   },
   {
    "title": "Hidden Figures",
@@ -1964,7 +1991,8 @@ var MOVIE_LIB = {
     ],
     "answer": 1,
     "explain": "故事發生在 NASA，她們的計算直接支援美國太空任務。"
-   }
+   },
+   "platform": "disney"
   },
   {
    "title": "Apollo 13",
@@ -2034,7 +2062,8 @@ var MOVIE_LIB = {
     ],
     "answer": 1,
     "explain": "太空艙氧氣槽爆炸，任務從登月變成如何讓三名太空人活著回地球。"
-   }
+   },
+   "platform": "jw"
   },
   {
    "title": "Ford v Ferrari",
@@ -2104,7 +2133,8 @@ var MOVIE_LIB = {
     ],
     "answer": 1,
     "explain": "故事主線就是福特車隊挑戰連年奪冠的法拉利。"
-   }
+   },
+   "platform": "disney"
   },
   {
    "title": "Slumdog Millionaire",
@@ -2174,7 +2204,8 @@ var MOVIE_LIB = {
     ],
     "answer": 1,
     "explain": "一個貧民窟青年答對那麼多題，節目與警方都懷疑他作弊，於是開庭訊問。"
-   }
+   },
+   "platform": "disney"
   },
   {
    "title": "The Greatest Showman",
@@ -2244,7 +2275,8 @@ var MOVIE_LIB = {
     ],
     "answer": 1,
     "explain": "《This Is Me》唱的是被排擠的人不再躲藏、驕傲地做自己。"
-   }
+   },
+   "platform": "disney"
   },
   {
    "title": "Forrest Gump",
@@ -2314,7 +2346,8 @@ var MOVIE_LIB = {
     ],
     "answer": 0,
     "explain": "那雙矯正器拿掉後，阿甘最厲害的就是跑——跑進球場也跑遍全國。"
-   }
+   },
+   "platform": "jw"
   },
   {
    "title": "The Martian",
@@ -2384,7 +2417,8 @@ var MOVIE_LIB = {
     ],
     "answer": 1,
     "explain": "他用科學與種植作物活下去，把每個問題拆成一步一步的計算。"
-   }
+   },
+   "platform": "disney"
   },
   {
    "title": "The Intern",
@@ -2454,7 +2488,8 @@ var MOVIE_LIB = {
     ],
     "answer": 1,
     "explain": "班的優勢正是人生閱歷：他的穩重與人情智慧對年輕創辦人是重要支柱。"
-   }
+   },
+   "platform": "netflix"
   },
   {
    "title": "The Theory of Everything",
@@ -2524,7 +2559,8 @@ var MOVIE_LIB = {
     ],
     "answer": 1,
     "explain": "他被診斷出運動神經元疾病，醫生說只剩短期壽命，但他活了許多年並完成重要研究。"
-   }
+   },
+   "platform": "jw"
   },
   {
    "title": "Good Will Hunting",
@@ -2594,7 +2630,8 @@ var MOVIE_LIB = {
     ],
     "answer": 1,
     "explain": "威爾的天賦早已存在，真正的關鍵是在心理治療中療癒過去的傷。"
-   }
+   },
+   "platform": "disney"
   },
   {
    "title": "Sully",
@@ -2664,7 +2701,8 @@ var MOVIE_LIB = {
     ],
     "answer": 1,
     "explain": "評估後回了兩座機場都來不及，他選擇迫降哈德遜河，全機生還。"
-   }
+   },
+   "platform": "jw"
   },
   {
    "title": "The Social Network",
@@ -2734,7 +2772,8 @@ var MOVIE_LIB = {
     ],
     "answer": 1,
     "explain": "影片改編自馬克・祖克柏創立 Facebook 的真實爭議故事。"
-   }
+   },
+   "platform": "netflix"
   }
  ]
 };
