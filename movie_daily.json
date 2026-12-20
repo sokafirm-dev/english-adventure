@@ -1,0 +1,215 @@
+{
+ "date": "2026-12-20",
+ "movies": {
+  "elem": {
+   "title": "Up",
+   "zhTitle": "天外奇蹟",
+   "year": "2009",
+   "theme": "夢想與陪伴",
+   "channel": "Pixar",
+   "trailer": "HWEW_qTLSEE",
+   "zhIntro": "老爺爺卡爾用幾千顆氣球把房子飛上天，完成和亡妻的冒險約定，還不小心帶了活潑小男孩羅素同行。",
+   "vocab": [
+    [
+     "balloon",
+     "/bəˈlun/",
+     "名詞",
+     "氣球",
+     "He uses many balloons.",
+     "他用了很多氣球。"
+    ],
+    [
+     "fly",
+     "/flaɪ/",
+     "動詞",
+     "飛",
+     "The house can fly!",
+     "房子會飛了。"
+    ],
+    [
+     "old",
+     "/old/",
+     "形容詞",
+     "老的",
+     "Carl is an old man.",
+     "卡爾是個老爺爺。"
+    ],
+    [
+     "boy",
+     "/bɔɪ/",
+     "名詞",
+     "男孩",
+     "Russell is a smart boy.",
+     "羅素是個聰明的男孩。"
+    ],
+    [
+     "adventure",
+     "/ædˈvɛntʃɚ/",
+     "名詞",
+     "冒險",
+     "They go on a big adventure.",
+     "他們去一場大冒險。"
+    ],
+    [
+     "promise",
+     "/ˈprɑmɪs/",
+     "名詞",
+     "約定；承諾",
+     "Carl keeps his promise.",
+     "卡爾守住承諾。"
+    ]
+   ],
+   "quiz": {
+    "q": "How does Carl's house fly?",
+    "options": [
+     "With a rocket",
+     "With thousands of balloons",
+     "With big wings",
+     "With the wind"
+    ],
+    "answer": 1,
+    "explain": "卡爾綁上成千上萬顆氣球，房子才會飛起來，所以答案是用氣球。"
+   }
+  },
+  "inter": {
+   "title": "Roald Dahl's Matilda the Musical",
+   "zhTitle": "瑪蒂達（音樂劇電影）",
+   "year": "2022",
+   "theme": "聰明與勇氣",
+   "channel": "Netflix",
+   "trailer": "mEEMbNS6fzY",
+   "zhIntro": "熱愛看書的小女孩瑪蒂達，有超能力，還有超煩人的校長。她用聰明和勇氣為自己與同學找回公平。",
+   "vocab": [
+    [
+     "library",
+     "/ˈlaɪbrɛri/",
+     "名詞",
+     "圖書館",
+     "Matilda loves the library.",
+     "瑪蒂達超愛圖書館。"
+    ],
+    [
+     "read",
+     "/rid/",
+     "動詞",
+     "閱讀",
+     "She reads books every day.",
+     "她每天看好多書。"
+    ],
+    [
+     "power",
+     "/ˈpaʊɚ/",
+     "名詞",
+     "力量",
+     "Her power moves objects.",
+     "她的力量能推動物品。"
+    ],
+    [
+     "teacher",
+     "/ˈtitʃɚ/",
+     "名詞",
+     "老師",
+     "Miss Honey is a kind teacher.",
+     "蜜老師是個善良的老師。"
+    ],
+    [
+     "unfair",
+     "/ʌnˈfɛr/",
+     "形容詞",
+     "不公平的",
+     "The school rule is unfair.",
+     "學校太不公平。"
+    ],
+    [
+     "corner",
+     "/ˈkɔrnɚ/",
+     "名詞",
+     "角落",
+     "She reads in a corner.",
+     "她蜷在角落看書。"
+    ]
+   ],
+   "quiz": {
+    "q": "What does Matilda enjoy doing most?",
+    "options": [
+     "Playing sports",
+     "Reading books",
+     "Watching TV",
+     "Fighting"
+    ],
+    "answer": 1,
+    "explain": "瑪蒂達最大的樂趣是看書，圖書館幾乎是她的第二個家，答案是閱讀。"
+   }
+  },
+  "high": {
+   "title": "Ford v Ferrari",
+   "zhTitle": "賽道狂人",
+   "year": "2019",
+   "theme": "熱血與專業極致",
+   "channel": "20th Century Studios",
+   "trailer": "I3h9Z89U9ZA",
+   "zhIntro": "汽車大王福特要打敗法拉利，請來設計師與賽車手打造跑車。真實故事改編，全片都是引擎轟隆聲與不服輸的精神。",
+   "vocab": [
+    [
+     "racing",
+     "/ˈresɪŋ/",
+     "名詞",
+     "賽車",
+     "Racing is about speed and timing.",
+     "賽車關乎速度與時機。"
+    ],
+    [
+     "engine",
+     "/ˈɛndʒɪn/",
+     "名詞",
+     "引擎",
+     "They redesign the engine.",
+     "他們重新設計引擎。"
+    ],
+    [
+     "contract",
+     "/ˈkɑntrækt/",
+     "名詞",
+     "合約",
+     "The driver reads every contract.",
+     "車手細讀每份合約。"
+    ],
+    [
+     "pressure",
+     "/ˈprɛʃɚ/",
+     "名詞",
+     "壓力",
+     "The pressure never stops.",
+     "壓力從未停止。"
+    ],
+    [
+     "design",
+     "/dɪˈzaɪn/",
+     "動詞",
+     "設計",
+     "He designs a car that can win.",
+     "他設計出一輛能贏的車。"
+    ],
+    [
+     "perfection",
+     "/pɚˈfɛkʃən/",
+     "名詞",
+     "完美的極致",
+     "The team chases perfection.",
+     "團隊追求極致完美。"
+    ]
+   ],
+   "quiz": {
+    "q": "Who does Ford want to beat at Le Mans?",
+    "options": [
+     "Chevrolet",
+     "Ferrari",
+     "Mercedes",
+     "Toyota"
+    ],
+    "answer": 1,
+    "explain": "故事主線就是福特車隊挑戰連年奪冠的法拉利。"
+   }
+  }
+ }
+}
