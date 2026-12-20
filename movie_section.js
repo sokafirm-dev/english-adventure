@@ -208,12 +208,16 @@
           '<h3 class="mv-sub">✍️ 電影小測驗</h3>' +
           '<p style="font-weight:800;margin:0 0 10px">' + esc(m.quiz.q) + '</p>' +
           quizHtml(m) +
-          '<h3 class="mv-sub">🍿 合法觀影</h3>' +
+          '<h3 class="mv-sub">🍿 合法觀影入口</h3>' +
           '<div class="mv-watch">' +
-            '<a class="a-jw" target="_blank" rel="noopener" href="https://www.justwatch.com/us/search?q=' + encodeURIComponent(m.title) + '">🔎 用 JustWatch 找串流平台</a>' +
-            '<a class="a-yt" target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=' + encodeURIComponent(m.title + " movie") + '">▶ YouTube 租片／購買搜尋</a>' +
+            (m.platform === "disney"
+              ? '<a class="a-jw" target="_blank" rel="noopener" href="https://www.disneyplus.com/">🏰 上 Disney+ 觀看</a>'
+              : m.platform === "netflix"
+                ? '<a class="a-jw" target="_blank" rel="noopener" href="https://www.netflix.com/tw/search?q=' + encodeURIComponent(m.title) + '">🎬 上 Netflix 搜尋</a>'
+                : '<a class="a-jw" target="_blank" rel="noopener" href="https://www.justwatch.com/tw/search?q=' + encodeURIComponent(m.title) + '">🔎 JustWatch 台灣：查哪裡能看</a>') +
+            '<a class="a-yt" target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=' + encodeURIComponent(m.title + " 電影 租片") + '">▶ YouTube 租片（約 60–90 元）</a>' +
           '</div>' +
-          '<p class="mv-legal">※ 預告片版權屬電影公司所有；本站不提供播放，僅嵌入官方 YouTube 的預告片與片商資訊。' +
+          '<p class="mv-legal">※ 觀影請使用合法平台（訂閱／租片）。預告片版權屬電影公司所有，本站僅嵌入官方 YouTube 預告片。' +
           '完整正片請透過上方合法平台觀賞。</p>' +
         '</div>' +
       '</div>';
