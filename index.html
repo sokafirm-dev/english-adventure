@@ -2918,6 +2918,7 @@ button.collect-face:hover{transform:translateY(-3px)}
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script src="data_vocab10k.js"></script>
+<script src="data_extra3.js"></script>
 <script>
 "use strict";
 /* ================= DATA ================= */
@@ -6790,6 +6791,8 @@ var DATA_EXTRA = {
         DATA[lv][k] = DATA[lv][k].concat(DATA_EXTRA[lv][k]);
       if (typeof DATA_EXTRA2 !== "undefined" && Array.isArray(DATA[lv][k]) && Array.isArray(DATA_EXTRA2[lv] && DATA_EXTRA2[lv][k]))
         DATA[lv][k] = DATA[lv][k].concat(DATA_EXTRA2[lv][k]);
+      if (typeof DATA_EXTRA3 !== "undefined" && Array.isArray(DATA[lv][k]) && Array.isArray(DATA_EXTRA3[lv] && DATA_EXTRA3[lv][k]))
+        DATA[lv][k] = DATA[lv][k].concat(DATA_EXTRA3[lv][k]);
     });
   });
 })();
