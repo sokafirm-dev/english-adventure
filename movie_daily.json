@@ -69,7 +69,8 @@
     ],
     "answer": 1,
     "explain": "卡爾綁上成千上萬顆氣球，房子才會飛起來，所以答案是用氣球。"
-   }
+   },
+   "platform": "disney"
   },
   "inter": {
    "title": "Roald Dahl's Matilda the Musical",
@@ -139,7 +140,8 @@
     ],
     "answer": 1,
     "explain": "瑪蒂達最大的樂趣是看書，圖書館幾乎是她的第二個家，答案是閱讀。"
-   }
+   },
+   "platform": "netflix"
   },
   "high": {
    "title": "Ford v Ferrari",
@@ -209,7 +211,8 @@
     ],
     "answer": 1,
     "explain": "故事主線就是福特車隊挑戰連年奪冠的法拉利。"
-   }
+   },
+   "platform": "disney"
   }
  }
 }
