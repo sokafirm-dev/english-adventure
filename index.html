@@ -2105,7 +2105,7 @@ button.collect-face:hover{transform:translateY(-3px)}
         <div class="stat"><b id="stat-stars">0</b><span>⭐ 收集星星</span></div>
         <div class="stat"><b id="stat-xp">0</b><span>⚡ 經驗值 XP</span></div>
       </div>
-      <p class="progress-storage-note">📚 題庫已擴充：每級 96 個單字、聽力／閱讀／文法各 40 題、口說／寫作各 16 題，每級共 248 項練習；三級合計 648 題的題庫。完成度依新題庫計算（百分比可能比之前低），已解鎖的徽章不會被收回。</p>
+      <p class="progress-storage-note">📚 題庫已加倍擴充：每級聽力／閱讀各 80 題、文法 40 題（維持原量）、口說／寫作各 32 題，每級題目合計 264 題；三級題庫共 792 題（加上翻卡單字，每級 360 個練習項目）。完成度依新題庫計算（百分比可能比之前低），已解鎖的徽章不會被收回。</p>
       <p class="progress-storage-note" id="progress-storage-note" hidden></p>
       <div class="badge-entry">
         <span id="badge-entry-text">🏅 <b>成就徽章牆</b>：完成練習收集徽章，銅、銀、金三個等級等你挑戰！</span>
@@ -2509,7 +2509,7 @@ button.collect-face:hover{transform:translateY(-3px)}
       <ul class="guide-facts" aria-label="網站內容一覽">
         <li>🗺️ <b>7</b> 個關卡</li>
         <li>🎮 <b>3</b> 個小遊戲</li>
-        <li>📚 每級 <b>248</b> 個練習項目</li>
+        <li>📚 每級 <b>360</b> 個練習項目（含單字翻卡）</li>
         <li>🌈 三級共 <b>744</b> 項</li>
         <li>🏅 <b>43</b> 枚成就徽章</li>
         <li>🃏 <b>288</b> 張單字收藏卡</li>
@@ -2550,7 +2550,7 @@ button.collect-face:hover{transform:translateY(-3px)}
           </div>
           <p class="guide-tip">💡 不確定選哪一級，先從<b>初級</b>開始：單字大多認識、答題很順，就往上切一級；覺得吃力就退回來，完全沒關係，進度都保留著。</p>
           <h4>每一級有多少練習？</h4>
-          <p>每個程度都有 <b>96 個單字</b>翻卡、<b>聽力／閱讀／文法各 40 題</b>、<b>口說／寫作各 16 題</b>，合計 <b>248 個練習項目</b>；三級加起來共 <b>744 項</b>（題庫總題數 648 題）。進度卡的完成度就是用 248 當分母計算（模擬挑戰是額外挑戰，不計入 248 項）。</p>
+          <p>每個程度都有 <b>96 個單字</b>翻卡、<b>聽力／閱讀各 80 題</b>、<b>文法 40 題</b>（維持原量）、<b>口說／寫作各 32 題</b>，合計 <b>360 個練習項目</b>；三級加起來共 <b>1,080 項</b>（單以題目計，三級合計 <b>792 題</b>）。這次加倍的是聽力、閱讀、口說、寫作四種題型，文法維持原量。進度卡的完成度就是用 360 當分母計算（模擬挑戰是額外挑戰，不計入 360 項）。</p>
           <h4>星星和 XP 怎麼拿？</h4>
           <ul>
             <li>標記學會一個單字：<b>+10 XP、1 顆星</b></li>
@@ -2919,6 +2919,7 @@ button.collect-face:hover{transform:translateY(-3px)}
 
 <script src="data_vocab10k.js"></script>
 <script src="data_extra3.js"></script>
+<script src="data_quiz_extra.js"></script>
 <script>
 "use strict";
 /* ================= DATA ================= */
@@ -6793,6 +6794,8 @@ var DATA_EXTRA = {
         DATA[lv][k] = DATA[lv][k].concat(DATA_EXTRA2[lv][k]);
       if (typeof DATA_EXTRA3 !== "undefined" && Array.isArray(DATA[lv][k]) && Array.isArray(DATA_EXTRA3[lv] && DATA_EXTRA3[lv][k]))
         DATA[lv][k] = DATA[lv][k].concat(DATA_EXTRA3[lv][k]);
+      if (typeof QUIZ_EXTRA !== "undefined" && Array.isArray(DATA[lv][k]) && Array.isArray(QUIZ_EXTRA[lv] && QUIZ_EXTRA[lv][k]))
+        DATA[lv][k] = DATA[lv][k].concat(QUIZ_EXTRA[lv][k]);
     });
   });
 })();
@@ -12873,6 +12876,16 @@ high: [
   }
   ]
 };
+(function () {
+  try {
+    ["elem", "inter", "high"].forEach(function (lv) {
+      if (typeof SPEAKING_EXTRA !== "undefined" && Array.isArray(SPEAKING[lv]) && Array.isArray(SPEAKING_EXTRA[lv]))
+        SPEAKING[lv] = SPEAKING[lv].concat(SPEAKING_EXTRA[lv]);
+      if (typeof WRITING_EXTRA !== "undefined" && Array.isArray(WRITING[lv]) && Array.isArray(WRITING_EXTRA[lv]))
+        WRITING[lv] = WRITING[lv].concat(WRITING_EXTRA[lv]);
+    });
+  } catch (e) { console.warn("quiz extra merge:", e); }
+})();
 
 /* ================= SPEAKING ================= */
 var speakUI = { rec:null, recording:false, transcript:"", score:null, matched:null,
