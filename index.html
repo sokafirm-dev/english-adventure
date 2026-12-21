@@ -14212,6 +14212,87 @@ function geptGateUnlock(){
   var g = geptGateEl();
   if (g && !geptPassOK()) g.style.display = 'flex';
 })();
+
+/* ===== 每日關卡選單：每天首次打開彈出一次「今天想練哪一關？」，點了直接切換程度並前往練習場 =====
+   也支援 ?level=elem|inter|high|toeic|ket|pet|fce 直接切換程度（LINE 每日選單推播用） */
+function geptDMEl(){ return document.getElementById('daily-menu'); }
+function geptDMShownToday(){
+  try {
+    var t = new Date(), y = t.getFullYear(), m = ('0' + (t.getMonth() + 1)).slice(-2), d = ('0' + t.getDate()).slice(-2);
+    return (localStorage.getItem('gept_daily_menu') || '') === (y + '-' + m + '-' + d);
+  } catch (e){ return false; }
+}
+function geptDMMark(){
+  try {
+    var t = new Date(), y = t.getFullYear(), m = ('0' + (t.getMonth() + 1)).slice(-2), d = ('0' + t.getDate()).slice(-2);
+    localStorage.setItem('gept_daily_menu', y + '-' + m + '-' + d);
+  } catch (e){}
+}
+function geptDMClose(){
+  geptDMMark();
+  var m = geptDMEl(); if (m) m.style.display = 'none';
+}
+function geptDMGo(lv){
+  geptDMMark();
+  var m = geptDMEl(); if (m) m.style.display = 'none';
+  try {
+    if (typeof setLevel === 'function') setLevel(lv, true);
+    var ps = document.getElementById('practice-section');
+    if (ps && ps.scrollIntoView) ps.scrollIntoView({ behavior: 'smooth' });
+    else window.scrollTo({ top: 0 });
+  } catch (e){}
+}
+function geptDMOpen(){ var m = geptDMEl(); if (m) m.style.display = 'flex'; }
+(function(){
+  var lv = null;
+  try { lv = new URLSearchParams(location.search).get('level'); } catch (e){}
+  if (lv && ['elem','inter','high','toeic','ket','pet','fce'].indexOf(lv) >= 0){
+    geptDMMark();
+    setTimeout(function(){ try { if (typeof setLevel === 'function') setLevel(lv, true); } catch (e){} }, 600);
+    return;
+  }
+  setTimeout(function(){
+    if (typeof geptPassOK === 'function' && geptPassOK() && !geptDMShownToday()) geptDMOpen();
+  }, 1500);
+})();
 </script>
+
+<!-- 每日關卡選單（每天彈出一次：今天想練哪一關？） -->
+<style>
+  #daily-menu{position:fixed;inset:0;z-index:98000;display:none;align-items:center;justify-content:center;background:rgba(15,23,42,.6);padding:16px;}
+  #daily-menu .dm-card{background:#ffffff;border-radius:22px;padding:24px 20px 16px;max-width:410px;width:100%;text-align:center;box-shadow:0 12px 48px rgba(0,0,0,.35);font-family:"Noto Sans TC","Microsoft JhengHei",sans-serif;}
+  #daily-menu .dm-emoji{font-size:40px;line-height:1;}
+  #daily-menu h2{margin:8px 0 4px;font-size:21px;font-weight:800;color:#223;}
+  #daily-menu .dm-sub{margin:0;color:#5a6270;font-size:13px;line-height:1.6;}
+  #daily-menu .dm-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0 6px;}
+  #daily-menu .dm-btn{display:block;padding:12px 6px;border-radius:12px;border:none;color:#fff;font-size:15px;font-weight:800;cursor:pointer;box-shadow:0 3px 10px rgba(0,0,0,.18);}
+  #daily-menu .dm-btn:active{transform:scale(.97);}
+  #daily-menu .dm-lv-elem{background:#43a047;}
+  #daily-menu .dm-lv-inter{background:#f59f00;}
+  #daily-menu .dm-lv-high{background:#d9480f;}
+  #daily-menu .dm-lv-toeic{background:#0b7ea8;}
+  #daily-menu .dm-lv-ket{background:#e64980;}
+  #daily-menu .dm-lv-pet{background:#1c7ed6;}
+  #daily-menu .dm-lv-fce{background:#6741d9;}
+  #daily-menu .dm-lv-wide{grid-column:1 / -1;}
+  #daily-menu .dm-close{display:block;margin:10px auto 0;padding:9px 18px;border-radius:10px;border:none;background:#eef1f7;color:#5a6270;font-size:13px;font-weight:700;cursor:pointer;}
+</style>
+<div id="daily-menu" role="dialog" aria-label="每日關卡選單">
+  <div class="dm-card">
+    <div class="dm-emoji">🎯</div>
+    <h2>今天想練哪一關？</h2>
+    <p class="dm-sub">選一個關卡，馬上帶你開始今天的練習！<br>（每天彈出一次）</p>
+    <div class="dm-grid">
+      <button class="dm-btn dm-lv-elem" onclick="geptDMGo('elem')">🌱 初級</button>
+      <button class="dm-btn dm-lv-inter" onclick="geptDMGo('inter')">🚀 中級</button>
+      <button class="dm-btn dm-lv-high" onclick="geptDMGo('high')">🏆 中高級</button>
+      <button class="dm-btn dm-lv-toeic" onclick="geptDMGo('toeic')">💼 多益</button>
+      <button class="dm-btn dm-lv-ket" onclick="geptDMGo('ket')">🌸 KET</button>
+      <button class="dm-btn dm-lv-pet" onclick="geptDMGo('pet')">🌊 PET</button>
+      <button class="dm-btn dm-lv-fce dm-lv-wide" onclick="geptDMGo('fce')">⛰️ FCE</button>
+    </div>
+    <button class="dm-close" onclick="geptDMClose()">今天先不用 🙌</button>
+  </div>
+</div>
 </body>
 </html>
