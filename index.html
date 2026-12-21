@@ -7187,13 +7187,42 @@ document.addEventListener("visibilitychange", function(){
 
 /* ================= SPEECH / SOUND ================= */
 function speak(text, rate){
-  if(!("speechSynthesis" in window)){ toast("這個瀏覽器不支援語音播放，請直接看文字練習"); return; }
-  window.speechSynthesis.cancel();
+  if(!("speechSynthesis" in window)){ toast("這個瀏覽器不支援語音播放，請直接看文字練習"); return null; }
+  var S = window.speechSynthesis;
+  S.cancel();
   var u = new SpeechSynthesisUtterance(text);
   u.lang = "en-US"; u.rate = rate || 0.92;
-  var voices = window.speechSynthesis.getVoices();
-  for(var i=0;i<voices.length;i++){ if(/^en[-_]US/i.test(voices[i].lang)){ u.voice = voices[i]; break; } }
-  window.speechSynthesis.speak(u);
+  var finished = false;
+  /* 用 addEventListener，避免被其他程式覆寫 onend/onerror */
+  u.addEventListener("end", function(){ finished = true; });
+  var pick = function(){
+    var voices = S.getVoices() || [];
+    var v = null;
+    for(var i=0;i<voices.length;i++){ if(/^en[-_]US/i.test(voices[i].lang)){ v = voices[i]; break; } }
+    if(!v) for(var j=0;j<voices.length;j++){ if(/^en/i.test(voices[j].lang)){ v = voices[j]; break; } }
+    if(v) u.voice = v;
+  };
+  pick();
+  S.onvoiceschanged = pick; /* Chrome 首次呼叫 getVoices 常是空的，等清單載入再挑一次 */
+  u.addEventListener("error", function(ev){
+    if(finished) return;
+    var er = (ev && ev.error) || "";
+    if(er === "interrupted" || er === "canceled") return; /* 重播時取消上一次屬正常 */
+    finished = true;
+    toast("🔇 播放失敗：" + (er || "未知原因") + "。請檢查裝置音量與靜音開關，或改用 Chrome 瀏覽器再試。");
+  });
+  S.speak(u);
+  /* 保險偵測：過一會兒若引擎完全沒在唸，主動提示 */
+  var wait = Math.min(4000, Math.max(1800, String(text||"").length * 130));
+  setTimeout(function(){
+    if(finished) return;
+    try{
+      if(!(S.speaking || S.pending)){
+        finished = true;
+        toast("🔇 沒聽到聲音？請檢查裝置音量／靜音（iPhone 要開右側撥片、電腦看右下角喇叭），或改用 Chrome 再試一次。");
+      }
+    }catch(e){}
+  }, wait);
   return u;
 }
 var audioCtx = null;
