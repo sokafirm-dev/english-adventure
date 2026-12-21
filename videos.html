@@ -25,14 +25,23 @@
   .card .words{margin-top:10px;display:flex;flex-wrap:wrap;gap:6px;}
   .card .chip{font-size:12px;background:rgba(255,255,255,.08);border-radius:8px;padding:4px 8px;color:#cdd6e6;}
   .foot{text-align:center;margin-top:26px;font-size:11px;color:#67769a;line-height:1.8;}
+  /* ---- 等級篩選列 ---- */
+  .fbar{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 16px;}
+  .fbar button{padding:8px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.06);color:#cdd6e6;font-size:13px;font-weight:700;cursor:pointer;font-family:inherit;}
+  .fbar button.on{background:#ffce54;color:#0f1826;border-color:#ffce54;}
+  .badge-lvl{display:inline-block;margin-left:8px;padding:3px 10px;border-radius:999px;font-size:12px;font-weight:800;vertical-align:middle;}
+  .badge-lvl.l1{background:#b9f2d0;color:#0b6b3a;}
+  .badge-lvl.l2{background:#ffe2a8;color:#8a5a00;}
+  .badge-lvl.l3{background:#ffc3c3;color:#a01f1f;}
 </style>
 </head>
 <body>
 <div class="wrap">
   <header>
     <div class="logo">GEPT 英檢冒險學院</div>
-    <h1>🎬 每日新聞英文・影片庫<small>每天一支新的新聞英文教學影片，歷史影片都在這裡複習</small></h1>
+    <h1>🎬 每日新聞英文・影片庫<small>每天一支新影片（難度自動分級），歷史影片都在這裡複習</small></h1>
   </header>
+  <div class="fbar" id="fbar"></div>
   <div id="list"></div>
   <p class="foot">© 2026 GEPT 英檢冒險學院 · 官方 LINE @778yqyna<br>每天 19:00 官方 LINE 會自動推播當日新影片</p>
 </div>
@@ -42,6 +51,36 @@
   var lib = window.GEPT_VIDEO_LIBRARY || [];
   var list = document.getElementById('list');
   var box = null, cur = null;
+  /* ---- 等級篩選列 ---- */
+  var LEVELS = [
+    { k: 0, label: '🌐 全部' },
+    { k: 1, label: '🟢 基礎' },
+    { k: 2, label: '🟡 進階' },
+    { k: 3, label: '🔴 挑戰' }
+  ];
+  var fbar = document.getElementById('fbar');
+  var curLvl = 0;
+  LEVELS.forEach(function(L){
+    var b = document.createElement('button');
+    b.textContent = L.label;
+    if (L.k === 0) b.className = 'on';
+    b.onclick = function(){
+      curLvl = L.k;
+      fbar.querySelectorAll('button').forEach(function(x){ x.classList.remove('on'); });
+      b.classList.add('on');
+      list.querySelectorAll('.card').forEach(function(c){
+        var match = (curLvl === 0) || (Number(c.getAttribute('data-lvl')) === curLvl);
+        c.classList.toggle('hide', !match);
+      });
+    };
+    fbar.appendChild(b);
+  });
+  function lvlBadge(lvl){
+    var s = document.createElement('span');
+    s.className = 'badge-lvl l' + (lvl || 2);
+    s.textContent = ({1:'🟢 基礎',2:'🟡 進階',3:'🔴 挑戰'}[lvl || 2]);
+    return s;
+  }
   function makePlayer(){
     if (box) return box;
     box = document.createElement('div');
@@ -58,9 +97,11 @@
   }
   lib.forEach(function(it){
     var card = document.createElement('div'); card.className='card';
+    card.setAttribute('data-lvl', it.lvl || 2);
     var d = document.createElement('span'); d.className='date'; d.textContent = '📅 ' + it.date;
+    d.appendChild(lvlBadge(it.lvl));
     var h = document.createElement('h3'); h.textContent = it.en || '';
-    var z = document.createElement('p'); z.className='zh'; z.textContent = it.zh || '';
+    var z = document.createElement('p'); z.className='zh'; z.textContent = (it.zh || '') + (it.stat ? ' ｜ ' + it.stat : '');
     var b = document.createElement('button'); b.className='play'; b.textContent='▶ 播放';
     b.onclick = function(){
       var pb = makePlayer();
