@@ -14178,33 +14178,110 @@ if(wbDueList().length > 0){
   #line-gate .lg-add{display:block;margin:12px auto 8px;padding:13px 20px;border-radius:12px;background:#06C755;color:#fff;font-size:16px;font-weight:800;text-decoration:none;box-shadow:0 4px 14px rgba(6,199,85,.35);}
   #line-gate .lg-ok{display:block;width:88%;margin:4px auto 0;padding:12px 18px;border-radius:12px;background:#3b5bdb;color:#fff;font-size:15px;font-weight:700;border:none;cursor:pointer;}
   #line-gate .lg-tiny{margin:12px 0 0;font-size:11px;color:#a7adba;line-height:1.6;}
+  #line-gate .lg-status{min-height:17px;margin:8px 0 0;font-size:12px;color:#5a6270;line-height:1.5;}
   #line-gate .lg-emoji{font-size:46px;line-height:1;}
 </style>
-<div id="line-gate" role="dialog" aria-label="加入好友關卡">
+<div id="line-gate" role="dialog" aria-label="好友護照驗證">
   <div class="lg-card">
-    <div class="lg-emoji">👑</div>
+    <div class="lg-emoji">🦉</div>
     <h2 class="lg-title">GEPT 英檢冒險學院</h2>
     <p class="lg-sub">全民英檢 ‧ 多益 TOEIC ‧ 劍橋英檢 ‧ 聽說讀寫一次學</p>
     <hr class="lg-line">
-    <p class="lg-step">🎫 本校採「<b>好友護照</b>」入場</p>
-    <p class="lg-step"><b>第 1 步：</b>加入 LINE 官方帳號好友<br>（每天送單字卡 ‧ 電影學院提醒 ‧ 題庫天天加新題）</p>
-    <a class="lg-add" href="https://line.me/R/ti/p/@778yqyna">💬 加入 LINE 好友</a>
-    <button class="lg-ok" onclick="geptGateEnter()">我已加入好友，開始冒險 →</button>
+    <p class="lg-step">跟著貓頭鷹老師闖關學全民英檢、多益、劍橋 KET/PET/FCE，<br>免費又有星星和證書！</p>
+    <p class="lg-step">🎫 本校採「<b>LINE 好友護照</b>」入場：<br>用 LINE 登入驗證「真的加了好友」才放行，護照有效 <b>30 天</b></p>
+    <button class="lg-add" id="lg-verify" onclick="geptGateVerify()">🛂 驗證好友護照（用 LINE 登入）</button>
+    <a class="lg-ok" style="display:block;width:88%;margin:10px auto 0;padding:12px 18px;border-radius:12px;background:#f1f3f9;color:#3b5bdb;font-size:14px;font-weight:700;text-decoration:none;" id="lg-add" href="https://line.me/R/ti/p/@778yqyna">💬 還不是好友？直接加入 @778yqyna</a>
+    <p class="lg-status" id="lg-status">&nbsp;</p>
     <p class="lg-tiny">© 2026 GEPT 英檢冒險學院 · 官方唯一發布：本網站與 LINE 官方帳號 @778yqyna</p>
   </div>
 </div>
 <script>
-(function(){
-  var shown = false;
-  try { shown = !!localStorage.getItem('gept_line_gate_ok'); } catch (e) {}
-  var g = document.getElementById('line-gate');
-  if (g && !shown) g.style.display = 'flex';
-})();
-function geptGateEnter(){
-  try { localStorage.setItem('gept_line_gate_ok', '1'); } catch (e) {}
-  var g = document.getElementById('line-gate');
-  if (g) g.style.display = 'none';
+/* ===== 好友護照（真驗證版）：LINE Login v2.1 + Apps Script 後端 ===== */
+var GEPT_GAS_URL = 'https://script.google.com/macros/s/AKfycbxKxRvVnJlY-odky9TWVqoVOlqhGQ1e4NCeeuNs6xVULIb95miS1D5MfINMuZTAeuMT/exec';
+var GEPT_FRIEND_DAYS = 30;
+function geptGateEl(){ return document.getElementById('line-gate'); }
+function geptGateStatus(msg, bad){
+  var s = document.getElementById('lg-status');
+  if (s){ s.textContent = msg || '\u00A0'; s.style.color = bad ? '#e03131' : '#5a6270'; }
 }
+function geptPassOK(){
+  try {
+    var p = JSON.parse(localStorage.getItem('gept_friend_pass') || 'null');
+    return !!(p && p.exp && p.exp > Date.now());
+  } catch (e){ return false; }
+}
+function geptPassSave(){
+  try { localStorage.setItem('gept_friend_pass', JSON.stringify({ exp: Date.now() + GEPT_FRIEND_DAYS * 864e5 })); } catch (e) {}
+}
+function geptGateUnlock(){ geptPassSave(); var g = geptGateEl(); if (g) g.style.display = 'none'; }
+function geptGateLegacy(){ /* 後端尚未設定時的臨時通道（沿用軟關卡通行證） */
+  try { localStorage.setItem('gept_line_gate_ok', '1'); } catch (e) {}
+  var g = geptGateEl(); if (g) g.style.display = 'none';
+}
+function geptGateRand(){
+  var a = new Uint8Array(10);
+  if (window.crypto && crypto.getRandomValues) crypto.getRandomValues(a);
+  else for (var i = 0; i < a.length; i++) a[i] = Math.floor(Math.random() * 256);
+  var s = '';
+  for (var j = 0; j < a.length; j++) s += ('0' + a[j].toString(16)).slice(-2);
+  return s + Date.now().toString(36);
+}
+function geptGateVerify(){
+  if (!GEPT_GAS_URL){ geptGateLegacy(); return; }
+  geptGateStatus('正在連線 LINE 護照辦公室…');
+  fetch(GEPT_GAS_URL + '?action=line_config').then(function(r){ return r.json(); }).then(function(d){
+    if (!d || !d.client_id){ throw new Error('not_configured'); }
+    var st = geptGateRand();
+    try { localStorage.setItem('gept_oauth_state', st); localStorage.setItem('gept_oauth_ts', String(Date.now())); } catch (e) {}
+    var uri = 'https://sokafirm-dev.github.io/english-adventure/';
+    location.href = 'https://access.line.me/oauth2/v2.1/authorize?response_type=code'
+      + '&client_id=' + encodeURIComponent(d.client_id)
+      + '&redirect_uri=' + encodeURIComponent(uri)
+      + '&scope=profile%20openid&state=' + encodeURIComponent(st)
+      + '&bot_prompt=aggressive';
+  }).catch(function(){
+    geptGateStatus('連線失敗，請再試一次；或先用下方按鈕加好友', true);
+  });
+}
+function geptGateReturn(qs){
+  var stSaved = null;
+  try { stSaved = localStorage.getItem('gept_oauth_state'); } catch (e) {}
+  try { history.replaceState(null, '', location.pathname); } catch (e) {}
+  if (!GEPT_GAS_URL){ geptGateStatus('護照系統還在設定中，本關暫時開放'); geptGateLegacy(); return; }
+  if (!qs.state || !stSaved || qs.state !== stSaved){
+    try { localStorage.removeItem('gept_oauth_state'); } catch (e) {}
+    geptGateStatus('驗證安全檢查未通過，請重新驗證', true);
+    return;
+  }
+  try { localStorage.removeItem('gept_oauth_state'); } catch (e) {}
+  geptGateStatus('正在查詢好友狀態…');
+  fetch(GEPT_GAS_URL + '?action=line_check&code=' + encodeURIComponent(qs.code)).then(function(r){ return r.json(); }).then(function(d){
+    if (d && d.ok && d.friendFlag){ geptGateStatus('✅ 好友護照驗證成功！'); geptGateUnlock(); return; }
+    if (d && d.ok && d.friendFlag === false){
+      geptGateStatus('您還不是 @778yqyna 的好友，請先用綠色按鈕加入好友，再重新驗證', true);
+      return;
+    }
+    if (d && d.error === 'not_configured'){ geptGateStatus('護照系統還在設定中，本關暫時開放'); geptGateLegacy(); return; }
+    geptGateStatus('驗證發生問題（' + ((d && d.error) || 'unknown') + '），請重新驗證', true);
+  }).catch(function(){
+    geptGateStatus('連線失敗，請重新驗證；或先用下方按鈕加好友', true);
+  });
+}
+(function(){
+  var g = geptGateEl();
+  var qs = {};
+  var pr = location.search.replace(/^\?/, '').split('&');
+  for (var i = 0; i < pr.length; i++){
+    var kv = pr[i].split('=');
+    if (kv[0]) qs[kv[0]] = decodeURIComponent((kv[1] || '').replace(/\+/g, ' '));
+  }
+  if (qs.code && qs.code.length){
+    if (g) g.style.display = 'flex';
+    geptGateReturn(qs);
+    return;
+  }
+  if (g && !geptPassOK()) g.style.display = 'flex';
+})();
 </script>
 </body>
 </html>
