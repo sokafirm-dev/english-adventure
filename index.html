@@ -911,7 +911,7 @@ footer .en{font-weight:600;color:var(--teal-dark)}
   .topbar-in{gap:8px;padding:8px 12px}
   .brand{font-size:.95rem}
   .brand .badge-logo{width:34px;height:34px;border-radius:11px;font-size:1.05rem}
-  .level-switch button{padding:6px 10px;min-height:38px;font-size:.92rem}
+  .level-switch button{padding:6px 10px;min-height:38px;font-size:.92rem;flex:none}
   .pill{padding:5px 11px;font-size:.88rem;min-height:38px}
   .wrongbook-btn{padding:7px 11px;font-size:.88rem;min-height:42px;gap:6px}
   .wb-badge{min-width:23px;height:23px;font-size:.85rem;padding:0 5px}
@@ -945,7 +945,13 @@ footer .en{font-weight:600;color:var(--teal-dark)}
   .panel{padding:20px 16px}
   .flashcard{height:320px}
   .brand small{display:none}
-  .level-switch{margin-left:0}
+  .level-switch{
+    margin-left:0;width:100%;order:10;
+    overflow-x:auto;-webkit-overflow-scrolling:touch;
+    scrollbar-width:none;-ms-overflow-style:none;
+    justify-content:flex-start;border-radius:22px;
+  }
+  .level-switch::-webkit-scrollbar{display:none}
   .topbar-in{justify-content:center}
 }
 
