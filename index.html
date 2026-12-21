@@ -6822,7 +6822,7 @@ DATA["fce"] = { name: "劍橋 FCE", en: "Cambridge B2 First", vocab: [], listeni
   ALL_LEVELS.forEach(function (lv) {
     if (!DATA[lv]) return;
     ["vocab", "listening", "reading", "grammar"].forEach(function (k) {
-      if (Array.isArray(DATA[lv][k]) && Array.isArray(DATA_EXTRA[lv][k]))
+      if (Array.isArray(DATA[lv][k]) && Array.isArray(DATA_EXTRA[lv] && DATA_EXTRA[lv][k]))
         DATA[lv][k] = DATA[lv][k].concat(DATA_EXTRA[lv][k]);
       if (typeof DATA_EXTRA2 !== "undefined" && Array.isArray(DATA[lv][k]) && Array.isArray(DATA_EXTRA2[lv] && DATA_EXTRA2[lv][k]))
         DATA[lv][k] = DATA[lv][k].concat(DATA_EXTRA2[lv][k]);
@@ -13036,9 +13036,9 @@ high: [
       if (!WRITING[lv]) WRITING[lv] = [];
     });
     ALL_LEVELS.forEach(function (lv) {
-      if (typeof SPEAKING_EXTRA !== "undefined" && Array.isArray(SPEAKING[lv]) && Array.isArray(SPEAKING_EXTRA[lv]))
+      if (typeof SPEAKING_EXTRA !== "undefined" && Array.isArray(SPEAKING[lv]) && Array.isArray(SPEAKING_EXTRA[lv] && SPEAKING_EXTRA[lv] ))
         SPEAKING[lv] = SPEAKING[lv].concat(SPEAKING_EXTRA[lv]);
-      if (typeof WRITING_EXTRA !== "undefined" && Array.isArray(WRITING[lv]) && Array.isArray(WRITING_EXTRA[lv]))
+      if (typeof WRITING_EXTRA !== "undefined" && Array.isArray(WRITING[lv]) && Array.isArray(WRITING_EXTRA[lv] && WRITING_EXTRA[lv]))
         WRITING[lv] = WRITING[lv].concat(WRITING_EXTRA[lv]);
       if (typeof EXAM_SPEAKING !== "undefined" && Array.isArray(SPEAKING[lv]) && Array.isArray(EXAM_SPEAKING[lv]))
         SPEAKING[lv] = SPEAKING[lv].concat(EXAM_SPEAKING[lv]);
