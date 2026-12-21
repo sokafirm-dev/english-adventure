@@ -482,6 +482,126 @@ var QUIZ_EXTRA = {
     ],
     "answer": 1,
     "explain": "拍全班圑體照要穿校服（wear the school uniform），不要穿運動服；提示句用 not 清楚排除了干擾項。"
+   },
+   {
+    "audio": "Mom: Lily, look at the dark clouds. Take an umbrella with you. Lily: But my bag is already full of books, Mom. Mom: Then put it in the side pocket. You don't want to get wet on your way home.",
+    "q": "What does Mom want Lily to do?",
+    "options": [
+     "Take an umbrella",
+     "Wear a raincoat",
+     "Leave her books at home",
+     "Wait until the rain stops"
+    ],
+    "answer": 0,
+    "explain": "媽媽請 Lily「take an umbrella with you」，並教她把傘放側袋，所以 A 正確。陷阱：B 的 raincoat 全程沒出現；媽媽只說書包很滿，並沒有要她把書留在家（C）；D 則是誤把看雲聽成等雨停。"
+   },
+   {
+    "audio": "Dad: We need some fruit for the fruit salad. Mom: Please buy three apples and one box of grapes. Dad: Should I get some oranges, too? Mom: No, we already have six at home.",
+    "q": "What does Dad need to buy?",
+    "options": [
+     "Grapes and three apples",
+     "Apples and oranges",
+     "A box of oranges only",
+     "Six apples and one box of grapes"
+    ],
+    "answer": 0,
+    "explain": "媽媽請爸爸買 three apples and one box of grapes，所以 A 正確。陷阱：爸爸主動問要不要買橘子，但媽媽說家裡已有六顆，所以 B 不對；D 把家裡既有的六顆蘋果也算進購物清單，是數字陷阱。"
+   },
+   {
+    "audio": "Amy: I want to buy a gift for my brother. Clerk: This robot is four hundred and ninety dollars. This puzzle is two hundred and eighty dollars. Amy: I only have three hundred dollars with me. Clerk: Then the puzzle is a good choice.",
+    "q": "What will Amy probably buy?",
+    "options": [
+     "A puzzle",
+     "The robot",
+     "Both of the gifts",
+     "Nothing today"
+    ],
+    "answer": 0,
+    "explain": "Amy 只有三百元，店員說兩百八十元的拼圖是 good choice，所以她會買拼圖（A）。陷阱：機器人要四百九十元，超出她的預算（B）；兩樣都買要七百七十元（C）；店員已提出可行的選擇，她並沒有放棄（D）。"
+   },
+   {
+    "audio": "Teacher: Don't forget, we have PE in the first period tomorrow. Boy: Uh-oh, my sneakers are in the washing machine. Teacher: Ask your mom to take them out tonight, or use the extra pair in the sports room.",
+    "q": "What can the boy do if his sneakers are still wet?",
+    "options": [
+     "Use the extra pair in the sports room",
+     "Skip the PE class",
+     "Run in his regular shoes",
+     "Buy new sneakers tonight"
+    ],
+    "answer": 0,
+    "explain": "老師說若球鞋沒乾，可以用體育室的備用鞋 the extra pair in the sports room，所以選 A。陷阱：老師提出的是替代方案，不是叫翹課（B）；穿一般布鞋跑步容易受傷，老師也沒這樣說（C）；老師沒提要買鞋（D）。"
+   },
+   {
+    "audio": "Boy: Dad, when do I feed our new fish? Dad: Just once a day, in the evening. Too much food makes the water dirty. Boy: And what about Saturday and Sunday? Dad: Same time, after dinner is fine.",
+    "q": "How often should the boy feed the fish?",
+    "options": [
+     "Once a day, after dinner",
+     "Twice a day, morning and night",
+     "Once a week on weekends",
+     "Every hour in the evening"
+    ],
+    "answer": 0,
+    "explain": "爸爸明說 once a day, in the evening，週末也一樣在晚餐後餵，所以 A 正確。陷阱：B 太多次；爸爸的原因是 Too much food makes the water dirty，餵太多會弄髒水；C 誤解了週末的問答；D 把 in the evening 誇張成每小時一次。"
+   },
+   {
+    "audio": "Woman: The cartoon movie starts at six fifty. Man: OK. It's six twenty now, so we still have time to buy the tickets and some popcorn. Woman: Hurry! The line is long tonight.",
+    "q": "How much time do they have before the movie starts?",
+    "options": [
+     "Thirty minutes",
+     "Twenty minutes",
+     "An hour",
+     "Fifty minutes"
+    ],
+    "answer": 0,
+    "explain": "電影六點五十分開始，現在六點二十，相差三十分鐘，所以 A 正確。陷阱：B、D 都是時間相減算錯；C 把五十分誤當成一小時的距離；另外男生說「還有時間買爆米花」只是描述現況，不代表時間更長。"
+   },
+   {
+    "audio": "Man: Welcome to the school book fair! Boy: I have this coupon. Man: Great! Spend three hundred dollars or more, and the coupon gives you fifty dollars off. Boy: Then I'll take these two storybooks. They're three hundred and twenty dollars together.",
+    "q": "How much will the boy pay?",
+    "options": [
+     "Two hundred seventy dollars",
+     "Three hundred twenty dollars",
+     "Three hundred dollars",
+     "Three hundred fifty dollars"
+    ],
+    "answer": 0,
+    "explain": "書價 320 元，滿 300 元折 50 元，所以實付 270 元（A）。陷阱：B 只看到書價、忘了用折價券；C 是粗略估成整數；D 則是把折價券用反方向（加價）。做這種題目要先確認「滿額門檻」和「折抵金額」兩個數字。"
+   },
+   {
+    "audio": "Staff: City bus lost-and-found, good afternoon. Girl: Excuse me, I left a red umbrella on Bus 9 this morning. Staff: One red umbrella came back this afternoon. It's here at the station office. You can pick it up before seven.",
+    "q": "Where can the girl get her umbrella back?",
+    "options": [
+     "At the station office",
+     "At her school office",
+     "From the bus driver tomorrow",
+     "She cannot get it back"
+    ],
+    "answer": 0,
+    "explain": "站方說傘在 the station office，七點前可領回，所以 A 正確。陷阱：學校辦公室和司機都沒被提到（B、C）；傘已經找回來了，D 明顯錯誤。聽到地點關鍵字 here at the station office 就要立刻對應選項。"
+   },
+   {
+    "audio": "Grandma: Lisa, first mix the butter and the sugar well. Then add the flour little by little. Lisa: Can I put in the chocolate chips now? Grandma: Not yet. Do that after you shape the dough.",
+    "q": "When should Lisa add the chocolate chips?",
+    "options": [
+     "After she shapes the dough",
+     "Before mixing the flour",
+     "With the butter and sugar",
+     "After the cookies are baked"
+    ],
+    "answer": 0,
+    "explain": "奶奶說 Not yet... Do that after you shape the dough，所以是在整好麵糰之後（A）。陷阱：B、C 都是奶奶否定做的順序；D 把「烤完後」當成加巧克力豆的時間，明顯不合理。步驟題要記住否定詞 Not yet 後面接的才是正解。"
+   },
+   {
+    "audio": "Boy: Mom, do we still have our picnic today? Mom: The park is wet after last night's rain, so let's eat in the living room instead. Boy: OK! I'll spread the mat on the floor. Mom: Good idea. Bring the lemonade here, too.",
+    "q": "Where will they have the picnic?",
+    "options": [
+     "In the living room",
+     "At the park",
+     "In the school garden",
+     "At a restaurant"
+    ],
+    "answer": 0,
+    "explain": "媽媽說公園下雨後是濕的，改讓他們在 living room 吃，所以 A 正確。陷阱：B 是原定計畫但被取消；C、D 全程沒出現，只是聽起來合理的干擾選項。天氣改變計畫是常見劇情，正解常是「替代地點」。"
    }
   ],
   "reading": [
@@ -964,6 +1084,126 @@ var QUIZ_EXTRA = {
     ],
     "answer": 1,
     "explain": "牙醫說 We will fix them next Friday（下星期五補牙）。這次只是檢查，不是當天治療，要抓住醫生說的預約時間。"
+   },
+   {
+    "passage": "Last Saturday evening, Amy's family went to the night market near the train station. Amy's brother bought a cup of bubble tea for fifty dollars, but Amy wanted to try something new. She found a small stall that sells hot egg cakes, so her father bought her one box for sixty dollars. Before they left, Mom bought some fresh fruit for dessert. On the way home, Amy said the egg cakes were the best food at the market.",
+    "q": "What did Amy do at the night market?",
+    "options": [
+     "She tried a new food",
+     "She bought bubble tea",
+     "She bought some fruit",
+     "She bought a gift for her brother"
+    ],
+    "answer": 0,
+    "explain": "Amy 想嘗試新東西，找到了賣雞蛋糕的攤位，回家路上還說雞蛋糕是市場裡最好吃的，所以 A 正確。陷阱：B 是她弟弟買的；C 是媽媽買的；D 的禮物是姊姊買給弟弟的（反向陷阱），不是 Amy 買的。"
+   },
+   {
+    "passage": "Next Friday, Class 5-1 will hold a craft contest using old things from home. Students may bring plastic bottles, paper boxes, or old clothes. The rule is simple: no one may buy new materials, and every work must be finished at school. The three best works will win a small plant for the classroom. Jenny wants to make a pencil holder from milk bottles, so she washed two bottles and put them in her schoolbag last night.",
+    "q": "What is the rule of the craft contest?",
+    "options": [
+     "Students may not buy new materials",
+     "Every student must join the contest",
+     "Works must be finished at home",
+     "Only plastic bottles can be used"
+    ],
+    "answer": 0,
+    "explain": "文中明說 the rule is simple: no one may buy new materials，所以 A 正確。陷阱：B 把全班活動誇大成人人必須參加；C 與文意相反，規定是要在校內完成；D 只是把一瓶材料的例子擴大到唯一選項。注意 rule 的同義改寫常不逐字出現。"
+   },
+   {
+    "passage": "Danny has a pet rabbit named Snowball. Every morning before school, Danny gives Snowball some cabbage and clean water. After school, he lets the rabbit run in a small fenced area in the yard. Danny's mother helps him clean the cage every Sunday, but Danny brushes the rabbit's fur himself twice a week. Snowball is growing fast, so Danny saves part of his pocket money to buy a bigger cage next month.",
+    "q": "How does Danny take care of Snowball's fur?",
+    "options": [
+     "He brushes it twice a week",
+     "He washes it every Sunday",
+     "His mother brushes it for him",
+     "He takes the rabbit to a pet shop"
+    ],
+    "answer": 0,
+    "explain": "文中Danny brushes the rabbit's fur himself twice a week，所以 A 正確。陷阱：B 把星期日的清籠子（clean the cage）換成了洗澡；C 的媽媽只幫忙清籠子；D 的寵物店根本沒出現。動詞和頻率對應清楚就能秒選。"
+   },
+   {
+    "passage": "Kevin wanted a warm coat for the cold winter. At the store, he found a blue one, but it cost nine hundred dollars, and Kevin only had seven hundred. Then he remembered the birthday card from his aunt. Inside was a coupon for twenty percent off. With the coupon, the coat was cheaper, so Kevin paid and wore it home happily.",
+    "q": "How much did Kevin pay for the coat?",
+    "options": [
+     "Seven hundred twenty dollars",
+     "Nine hundred dollars",
+     "Seven hundred dollars",
+     "Six hundred dollars"
+    ],
+    "answer": 0,
+    "explain": "原價 900 元打八折 = 720 元，Kevin 有七百元所以買得起，故 A 正確。陷阱：B 是原價；C 是 Kevin 手上的錢，不是付款金額；D 把八折粗估成七折以下的錯誤算法。折扣題先算出扣掉的金额再比較手上現金。"
+   },
+   {
+    "passage": "Sam is going to his first swimming class at the community pool this Saturday. The class starts at nine, but the teacher asks students to arrive ten minutes early to change clothes and warm up. Sam must bring his own goggles and a towel, but the pool gives every student a kickboard to use during the class. His sister will drive him there after breakfast.",
+    "q": "When should Sam arrive at the pool?",
+    "options": [
+     "At eight fifty",
+     "At nine ten",
+     "At nine o'clock",
+     "At eight thirty"
+    ],
+    "answer": 0,
+    "explain": "課程九點開始，老師要求提前十分鐘到，所以是八點五十分（A）。陷阱：B 是開課後十分鐘才到，方向弄反；C 只算到課程時間，漏了 early 這個字；D 雖然有早到，但提前了三十分鐘，數字不對。"
+   },
+   {
+    "passage": "Teacher's Day is next Tuesday. Eva and three classmates decided to make a big thank-you card for Miss Wu, their English teacher. Eva wrote the message in the middle of the card, Ken drew flowers on the four corners, and Mina added twenty small paper stars, one for each book they finished last term. On Tuesday morning, they will put the card on the teacher's desk before the first class.",
+    "q": "Who added the paper stars to the card?",
+    "options": [
+     "Mina",
+     "Eva",
+     "Ken",
+     "Miss Wu"
+    ],
+    "answer": 0,
+    "explain": "文中 Mina added twenty small paper stars，所以 A 正確。陷阱：Eva 負責寫字、Ken 畫花，B、C 是做了別項工作的人；D 是收卡片的老师。這種多人分工題要對應「人＋工作」的兩個線索。"
+   },
+   {
+    "passage": "The school cooking club will make banana muffins on Friday afternoon. Mr. Wang asks every member to bring one mixing bowl from home, because the club only has five. Flour and butter are free from the school kitchen, but each person must also bring two ripe bananas, because the kitchen has none left. Mia's family bought only three bananas this week, so she will ask her neighbor for two more tonight.",
+    "q": "What should each member bring to the club?",
+    "options": [
+     "A bowl and two bananas",
+     "Flour and butter only",
+     "Only a mixing bowl",
+     "Bananas from Mia's neighbor"
+    ],
+    "answer": 0,
+    "explain": "文中帶一個 mixing bowl and two ripe bananas each，所以 A 正確。陷阱：B 的 flour and butter 是學校廚房免費提供的；C 漏了香蕉；D 把 Mia 借香蕉的個人行為誇大為所有人的任務。別把某個人的臨時狀況當成所有人的規定。"
+   },
+   {
+    "passage": "On his way to school, Peter's bike chain came loose, and he could not ride. A classmate named Ray stopped and helped him fix it with a small tool from his backpack. Because of the repair, they were ten minutes late, but the teacher was not angry. She thanked Ray for helping Peter and gave them both a star sticker. Now Peter keeps a small tool in his own backpack to help others, too.",
+    "q": "Who fixed the bike chain?",
+    "options": [
+     "Ray",
+     "Peter",
+     "The teacher",
+     "Peter's father"
+    ],
+    "answer": 1,
+    "explain": "文中 Ray stopped and helped him fix it，幫忙修好鏈條的是 Ray，所以 B 正確。陷阱：A 的 Peter 是車子壞掉的人；C、D 都沒有修車，老師只是獎勵幫忙的人（E 選項不存在）。注意 who helped 和 whose bike broke 是兩個不同的問題。"
+   },
+   {
+    "passage": "Ellie's mother came home late from work every day last week. On Friday, Ellie made a surprise drink for her. She boiled some water, added orange slices and a little honey, and wrote a note that said, Drink it while it is warm. Her mother smiled and said it was the best gift that week. Now Ellie wants to make a different fruit tea every Sunday with the fruit in the fridge.",
+    "q": "What did Ellie put in the drink?",
+    "options": [
+     "Orange slices and honey",
+     "Sugar and lemon",
+     "Milk and orange juice",
+     "Ice and honey"
+    ],
+    "answer": 0,
+    "explain": "文中 added orange slices and a little honey，所以 A 正確。陷阱：B、C 的食材都沒出現；D 是熱飲情境，加冰不合邏輯。關注動作 add 後面接的內容就是配方，其他都是干擾。"
+   },
+   {
+    "passage": "David wrote a long letter to his friend Ken in Japan. At the post office, the clerk said one air-mail stamp is enough for every twenty grams of weight. David's letter weighed eighty grams, so it needed four stamps. David only had two stamps at home, so he asked his brother for the other two. Then he put the letter in the mailbox and waved goodbye to it.",
+    "q": "How many stamps did the letter need?",
+    "options": [
+     "Four",
+     "Two",
+     "Eight",
+     "Twenty"
+    ],
+    "answer": 1,
+    "explain": "80 克 ÷ 每 20 克一張 = 4 張，所以正解是 Four（B 選項）。陷阱：Two 是 David 家裡已有的數量；Eight 把 80 當成每 10 克一張去算；Twenty 則是把重量直接當成張數。先算出需要數，再看選項，別被家裡的庫存騙走。"
    }
   ]
  },
@@ -1448,6 +1688,126 @@ var QUIZ_EXTRA = {
     ],
     "answer": 1,
     "explain": "因綠街道路施工，三號校車暫時改停後門到下週五（stop at the back gate until next Friday）；不是永久停駛，也沒有改停百貨專區。"
+   },
+   {
+    "audio": "Server: Hi! From this month, drinks are three dollars cheaper if you bring your own cup. Man: Really? I forgot mine today. Server: No problem. You can borrow one here for a five-dollar deposit, and we give it back when you return the cup.",
+    "q": "What does the store do for customers who bring their own cups?",
+    "options": [
+     "It gives a three-dollar discount",
+     "It gives five dollars back in cash",
+     "It offers a free second drink",
+     "It asks them to buy a new cup"
+    ],
+    "answer": 0,
+    "explain": "店員說自帶杯子飲料便宜三塊錢，所以 A 正確。陷阱：五塊錢是押金（deposit），不是找現金給你（B）；免費第二杯沒出現（C）；借杯是臨時方案，不是要客人買杯（D）。環保優惠類公告注意「省多少」和「押金」數字的差別。"
+   },
+   {
+    "audio": "Speaker: Attention, everyone. This Saturday from nine to three, the park by the river will hold an e-waste drive. You can bring old phones, broken keyboards, and empty batteries. Large items like TVs are not accepted here. Take those to the recycle station on Green Road any weekday morning.",
+    "q": "What should people do with an old TV?",
+    "options": [
+     "Take it to the recycle station on Green Road",
+     "Bring it to the park on Saturday",
+     "Drop it anywhere by the river",
+     "Wait for the next e-waste drive"
+    ],
+    "answer": 0,
+    "explain": "公告明說大型物品如電視 repo 這裡不收，要平日早上送到 Green Road 的回收站，所以 A 正確。陷阱：B 正好違反公告；C 把地點聽成隨意丟棄；D 不用等下次活動，平日就能處理。公告題把「能收什麼」和「例外怎麼辦」分開聽。"
+   },
+   {
+    "audio": "Nurse: Attention, students. The free flu-shot clinic opens in the health center next Monday and Tuesday, from eight to eleven in the morning. Sign up on the health office website by this Friday. Students who had a fever this week should get the shot next season instead.",
+    "q": "What must students do before the clinic?",
+    "options": [
+     "Sign up on the website by Friday",
+     "Pay a small fee at the door",
+     "Walk in without any appointment",
+     "Check if they have a fever first"
+    ],
+    "answer": 0,
+    "explain": "要在週五前到健康中心網站報名，所以 A 正確。陷阱：疫苗是免費的，不用付費（B）；報名並非自由進場（C）；發燒同學是建議改期，不是要自己去量燒（D）。時間＋動作是公告題正解的標準組合。"
+   },
+   {
+    "audio": "Woman: My shopping cart is full again, but half of these things I don't really need. Man: The ads make everything look like a once-a-year deal. Woman: You're right. This time I'll keep only the school supplies and delete the rest. Man: Smart move. Your wallet will thank you.",
+    "q": "What will the woman do with her cart?",
+    "options": [
+     "Keep only the school supplies",
+     "Buy everything in the cart",
+     "Wait until the sale ends",
+     "Ask the man to split the bill"
+    ],
+    "answer": 0,
+    "explain": "她說只保留 school supplies，其餘刪除，所以 A 正確。陷阱：B 是廣告造成衝動購物的反面教材；C 的等特價結束是拖延、不是她的決定；D 沒有出現。對話題常把「決定」放在第二或第三輪發言，別停在第一輪的抱怨。"
+   },
+   {
+    "audio": "Man: I want to use my phone to pay on the bus. Friend: Then download the city wallet app and link your debit card. Man: Do I have to visit a bank? Friend: Not at all. Just verify your phone number, and you're ready to tap.",
+    "q": "How can the man start using the wallet app?",
+    "options": [
+     "By linking his debit card and verifying his number",
+     "By opening an account at the bank",
+     "By buying a newer phone first",
+     "By asking the bus driver to help"
+    ],
+    "answer": 0,
+    "explain": "朋友給的兩步驟是：app 內綁卡＋手機號碼驗證，所以 A 正確。陷阱：Man 有問要不要去銀行，答案明說 Not at all（B）；換手機完全沒提（C）；司機不參與開通（D）。多步驟題把兩個動作合起來看，才不被單一選項騙走。"
+   },
+   {
+    "audio": "Ms. Lee: The winter study camp in Vancouver is still open, but only six seats are left. Student: When is the last day to sign up? Ms. Lee: Next Wednesday, and half of the fee is due when you sign up. Student: I'll talk to my parents tonight.",
+    "q": "What happens when students sign up?",
+    "options": [
+     "They pay half of the fee",
+     "They pay the full fee right away",
+     "They hand in their passports",
+     "They join a meeting with parents"
+    ],
+    "answer": 0,
+    "explain": "報名當天繳一半費用 Half of the fee is due when you sign up，所以 A 正確。陷阱：B 把一半誇大成全額；護照是簽證階段的事，這段沒提（C）；要跟父母商量是學生的家務事，不是報名程序（D）。befordeadline 題把 deadline 和 due 數字對準。"
+   },
+   {
+    "audio": "Staff: Our one-week trial includes two group classes and one fitness check with a trainer. Man: And what happens after the week? Staff: If you don't join, everything stops automatically. We don't even take your card number for the trial.",
+    "q": "What does the speaker point out about the trial?",
+    "options": [
+     "It ends automatically if you don't join",
+     "It includes free meals for a month",
+     "It requires a card number first",
+     "It costs more than the monthly plan"
+    ],
+    "answer": 0,
+    "explain": "店員強調不加入就一切自動停止，也不用留卡號，所以 A 正確。陷阱：B、D 都沒出現；C 正好和 Not even take your card number 相反。行銷式對話的正解通常在排除疑慮的最後一句，注意 even、only、never 這些強調詞。"
+   },
+   {
+    "audio": "Principal: Students, the typhoon knocked down branches all over the campus. This Saturday morning, each class needs two volunteers with work gloves and rain boots to help clear the paths. Sign up with your homeroom teacher before Friday noon. Lunch will be provided.",
+    "q": "What do volunteers need to bring?",
+    "options": [
+     "Work gloves and rain boots",
+     "Lunch and water bottles",
+     "Raincoats for everyone",
+     "Tools from the school's storage room"
+    ],
+    "answer": 0,
+    "explain": "公告請志工自備 work gloves and rain boots，所以 A 正確。陷阱：午餐是提供的（provided），不用自帶（B）；雨衣沒提，重點是雨鞋（C）；工具若由學校準備不會列為自備項目（D）。公告題先分清 will be provided 和 need to bring 兩組。"
+   },
+   {
+    "audio": "Salesperson: Our coding course has twelve live lessons. Student: What if I miss one? Salesperson: Don't worry. Every live lesson is recorded, and you can rewatch it for thirty days. Question-and-answer sessions, though, are not recorded.",
+    "q": "What can students do if they miss a lesson?",
+    "options": [
+     "Rewatch the recording within thirty days",
+     "Join the next course for free",
+     "Watch the Q&A session again later email",
+     "Nothing, the lesson is lost forever"
+    ],
+    "answer": 0,
+    "explain": "銷售員說每一堂都有錄影，三十天內可重看，所以 A 正確。陷阱：免費上下一期沒提（B）；Q&A 明說沒有錄影（C）；課程並不會永遠失去（D）。though 之後的例外資訊常是考點，要小心區分「本體服務」與「例外」。"
+   },
+   {
+    "audio": "Staff: The blood donation van will stop at the night market this Friday, from five to nine. Donors need to be over seventeen and eat something before donating. Everyone who donates gets a coupon book for the market. Student: I'm sixteen this year. Staff: Then come back after your birthday, and we'll welcome you!",
+    "q": "What must donors do before donating?",
+    "options": [
+     "Eat something and meet the age rule",
+     "Bring their own coupon books",
+     "Register at the market office first",
+     "Donate twice a year"
+    ],
+    "answer": 0,
+    "explain": "捐血條件是年滿十七歲以上 and eat something before donating，故 A 正確。陷阱：coupon book 是捐完送的，不是自備（B）；直接到捐血車即可，不用去 offices 登記（C）；捐血頻率根本沒提（D）。條件類公告常把年齡與前置行為合在一題。"
    }
   ],
   "reading": [
@@ -1930,6 +2290,126 @@ var QUIZ_EXTRA = {
     ],
     "answer": 0,
     "explain": "私下玩笑無妨，但公開的報告有「真實且有用」的標準，未查證的內容可能造成傷害（public standard changes）。重點是公開發表時對真實性的要求更高。"
+   },
+   {
+    "passage": "Electric scooters now park on sidewalks in many cities, and more teenagers ride them to school. To make riding safer, one city made a new rule: every rental scooter unlocks only after the rider takes a photo of a helmet on his or her head. In the first month, head injuries among riders fell by a third. Some young people said carrying a heavy helmet was troublesome, but doctors pointed out that ten minutes of trouble is far cheaper than one night in a hospital.",
+    "q": "What did the city do to make scooter riding safer?",
+    "options": [
+     "It required a helmet photo before unlocking",
+     "It gave free helmets to every student",
+     "It banned all scooters in the city",
+     "It raised the price of each ride"
+    ],
+    "answer": 0,
+    "explain": "新規定是「揭開用車前需拍頭盔照片才能解鎖」，所以 A 正確。陷阱：免費堪頭盔沒被提到（B）；城市只是加規則，沒有全面禁騎（C）；漲價也沒出現（D）。環保、安全政策的題目要注意 rule 後面接的具體動作。"
+   },
+   {
+    "passage": "Eye doctors in Asia report that nearsightedness is rising fast among schoolchildren. One cause they mention is spending too much time indoors. Research shows that spending about two hours a day in bright outdoor light lowers a child's risk of becoming nearsighted by almost forty percent. Because of this, some schools now lengthen the outdoor break between morning classes instead of keeping students in the classroom. Parents are also asked to walk their children to school instead of driving them all the way.",
+    "q": "Why do some schools lengthen the morning outdoor break?",
+    "options": [
+     "To use outdoor light to slow nearsightedness",
+     "To let students finish their homework early",
+     "To give teachers time to prepare lessons",
+     "To make the school look more friendly"
+    ],
+    "answer": 0,
+    "explain": "戶外亮光能降低近視風險近四成，學校把課間的戶外休息拉長正是為了讓學生多接觸戶外光線（A）。陷阱：B 與休息的目的相反；C 誤把教師利益當成學生政策；D 的美化理由沒有根據。原因題要注意 Because of this 之後才真正出現因果。"
+   },
+   {
+    "passage": "Drink cartons can be recycled, but only if they are handled in the right order. First, rinse the carton with water so no milk or juice is left inside. Second, flatten it so it takes less space in the bag. Third, leave the cap on so the whole carton stays in one piece. A school in Taichung found that students who skipped the rinsing step made the whole bag smelly, so the school now checks every class's recycling bag every Friday and gives a green banner to the class with the cleanest bags.",
+    "q": "What must students do first with a drink carton?",
+    "options": [
+     "Rinse it with water",
+     "Flatten it completely",
+     "Take the cap off",
+     "Put it into a new bag"
+    ],
+    "answer": 0,
+    "explain": "步驟明寫 First, rinse the carton with water，第一步是沖洗，所以 A 正確。陷阱：B 是第二步；C 正好相反，規定是把蓋子留在瓶上；D 根本不是流程的一部分。步驟題注意 First、Second、Third 的順序就是答案的順序。"
+   },
+   {
+    "passage": "A city asked its people to change just one car trip a week into a walk, a bus ride, or a bike ride, and keep it up for a month. Four hundred people joined. At the end, seven out of ten said they slept better and felt less stressed on the road. Only a few said they saved much money, and fewer still said they really lost weight. The city therefore plans to promote the program again next year, focusing this time on the feeling of a calmer commute.",
+    "q": "What did most participants report after the month?",
+    "options": [
+     "They slept better and felt less stress",
+     "They saved a lot of money",
+     "They lost several kilograms",
+     "They used their cars more often"
+    ],
+    "answer": 0,
+    "explain": "十人中有七人說睡得更好、路上比較不會緊張，所以 A 正確。陷阱：省錢與減重都只被少數人提到（B、C）；改善交通不是讓人多開車（D）。注意 seven out of ten 這種比例字眼正是指向最多的那件效應。"
+   },
+   {
+    "passage": "Students in Class 10-4 run a small podcast called Corner English. Every two weeks, the members record a fifteen-minute episode about everyday school life, and other classes listen during lunch break. The club now has more than five hundred listeners. Making each episode is not easy: the recorder must cut out laughing, and the script writer must shorten every sentence until it sounds natural. The club's teacher says the students are teaching themselves to write simply and speak clearly, which is the goal of language learning.",
+    "q": "How often does the club release a new episode?",
+    "options": [
+     "Every two weeks",
+     "Every week",
+     "Twice a week",
+     "Once a term"
+    ],
+    "answer": 0,
+    "explain": "文中 Every two weeks, the members record a fifteen-minute episode，所以 A 正確。陷阱：B、C 都是頻率被放大；D 離譜地放大。除了頻率，題目也測 episode 的長度（15 分鐘）與目的（自我訓練），這些都是易錯細節。"
+   },
+   {
+    "passage": "A science museum recently added an app that lets visitors point a tablet at the dinosaur skeletons. On the screen, the bones quickly grow flesh, and the animal begins to walk and roar. Children now spend almost twice as much time in the dinosaur hall as before. Some critics worry that visitors stare at the screens and ignore the real bones that scientists carefully dug up. The museum answers that the app is a bridge, not a replacement, and that a guided bone-touch corner remains open on weekends.",
+    "q": "What do the critics worry about?",
+    "options": [
+     "Visitors may care more about screens than real bones",
+     "The app may frighten younger children",
+     "The museum may lose money on tablets",
+     "Scientists will stop digging up fossils"
+    ],
+    "answer": 0,
+    "explain": "批評者的擔憂是 too much screen, not enough bones，即一心看螢幕、忽略真骨頭，所以 A 正確。陷阱：驚嚇小孩、賺錢、停止挖掘都不是文中批評的內容（B、C、D）。評論題先分清「誰在說什麼」：museum 說 app 是橋樑。"
+   },
+   {
+    "passage": "More high school students take part-time jobs, but not every store follows the labor rules. The law says workers under sixteen cannot work after ten o'clock at night, and every hour must be paid at least the minimum wage. Last term, a student worked in a drink shop and was paid in cash without any record. When the shop refused to pay for three days of work, he called the labor hotline. Two weeks later, the store had to pay him more than ten thousand dollars, and the shop owner wrote an apology letter.",
+    "q": "What can a student do if a store refuses to pay wages?",
+    "options": [
+     "Call the labor hotline for help",
+     "Quit silently and forget the job",
+     "Ask classmates to work more shifts",
+     "Post the store's phone number online"
+    ],
+    "answer": 0,
+    "explain": "例子中的學生打 labor hotline，兩週後獲得賠償，所以再遇到類似情況應效仿打專線（A）。陷阱：默默吞下、找同學打工、網路曝光都不是文中提到的合法流程（B、C、D）。社會題目注意案例結尾給出的產業 whatsapp 類 solution 句。"
+   },
+   {
+    "passage": "Many people try to eat less sugar, but they often count only desserts and soft drinks. Dietitian Lin points out that a big bowl of braised pork with soy sauce can hold as much sugar as a small cup of milk tea, because cooking sauce, ketchup, and salad dressing all hide sugar inside. Nobody complains about a spoon of ketchup, so the sugar slips in silently at every meal. Her advice is simple: spend thirty seconds reading the label on every bottle you buy, and cook more plain dishes at home instead of ready-made sauces.",
+    "q": "What does Dietitian Lin suggest?",
+    "options": [
+     "Read labels and cook more plain dishes",
+     "Stop eating all meat and sauces",
+     "Only avoid milk tea from shops",
+     "Drink a cup of milk tea a day only"
+    ],
+    "answer": 0,
+    "explain": "營養師的建議是「讀每瓶標籤三十秒，並多在家煮清淡菜、少用現成醬」，所以 A 正確。陷阱：B 全禁過頭，文意只是少喝含糖醬料；C 只防了「看得到的」糖；D 不但沒提，還與減糖目標相反。原因句 Nobody complains 后面接的建議才是作者立場。"
+   },
+   {
+    "passage": "Bees are disappearing in many places, and farmers worry because bees carry pollen from flower to flower. A school in Taichung decided to keep two small hives on its roof, behind a glass wall so students cannot touch them. Science classes now watch the bees through a window and record their daily activity. In autumn, the school harvests a few jars of honey and sells them to parents to buy new books for the library. The principal says the bees teach students one big idea: small helpers can decide the health of a whole farm.",
+    "q": "Why does the school keep bees on the roof?",
+    "options": [
+     "To let students learn how important bees are",
+     "To sell honey for the teachers' trips",
+     "To replace the science textbooks",
+     "To decorate the roof of the building"
+    ],
+    "answer": 0,
+    "explain": "校方說 bees 教會學生「小幫手決定整片農田的健康」，且科學課固定觀察，所以 A 正確。陷阱：賣蜂蜜的錢是拿去買圖書室新書，不是教師旅費（B）；蜜蜂是課程輔助，不是取代課本（C）；裝飾屋頂顯然不是目的（D）。常見結尾句 the principal says 有時直接給出答案。"
+   },
+   {
+    "passage": "Graduating students often leave heavy textbooks in the trash, so a high school opened a textbook swap corner beside the library door. Students may take any book they need for free, but there is one rule: after the exam, either return the book or put another useful book of similar level on the shelf. In the first term, the shelf received more than two hundred books, and empty spaces were rare. The librarian is happy that fewer books end up in the trash and more notes in the margins travel from one younger student to the next.",
+    "q": "What is the rule of the swap corner?",
+    "options": [
+     "Return the book or leave a similar one after use",
+     "Pay a small fee for each book borrowed",
+     "Only graduating students may take books",
+     "Take as many books as you can carry"
+    ],
+    "answer": 0,
+    "explain": "規則是一枚硬幣的兩面：考完試要嘛還回來、要嘛放一本程度相近的新書，所以 A 正確。陷阱：完全不收費用（B）；拒絕年級限制（C）；數量明顯被誇大（D）。policy 類文章的 one rule 後半句就是答案。"
    }
   ]
  },
@@ -2414,6 +2894,126 @@ var QUIZ_EXTRA = {
     ],
     "answer": 1,
     "explain": "上個月有人排隊四十分鐘，改採預約時段是為了分流、減少久候（queued forty minutes）；與漲價、限制兒童或新增晚間活動無關。"
+   },
+   {
+    "audio": "Professor: Before you start your lab report, remember the deadline is the fifteenth, not the tenth as the old schedule said. Also, the report needs a full method section: what you measured, with which tools, and how many trials. Last term, half of the class lost points just for skipping the number of trials.",
+    "q": "What is the main warning in the professor's message?",
+    "options": [
+     "Include the number of trials in the method section",
+     "Change the deadline to the tenth",
+     "Skip the tool list to save space",
+     "Submit the report before the lecture"
+    ],
+    "answer": 0,
+    "explain": "教授點出上學期一半的人因漏了 trials 數被扣分，所以重點警告是 method 部分要寫量測工具與次數（A）。陷阱：deadline 正確版本是十五號不是十號（B 方向相反）；清單裡明確要求列出工具（C）；完全沒提要提早交（D）。學術公告題注意 Not X, but Y 的修正句。"
+   },
+   {
+    "audio": "Manager: I've reviewed the draft of the customer survey. The questions are fine, but we surveyed only people who already follow our page, so the results lean positive. Next round, let's include walk-in customers and export the data on Friday.",
+    "q": "What problem does the manager identify?",
+    "options": [
+     "The sample is biased toward existing followers",
+     "The survey questions were badly written",
+     "The data was exported too early",
+     "Walk-in customers refused to answer"
+    ],
+    "answer": 0,
+    "explain": "經理指出只調查了粉專追蹤者，結果會偏正面，所以問題是樣本有偏誤（A）。陷阱：她明說 questions are fine（B）；export 是下週五才要做的動作（C）；walk-in 顧客是要「加入」的對象，不是拒答（D）。職場回饋題的核心常在 but 之後的那句。"
+   },
+   {
+    "audio": "Interviewer: You wrote that you led a five-member project team. How did you handle a teammate who missed deadlines? Candidate: I asked him privately what was blocking him. It turned out he was handling another heavy course, so I split his part into smaller steps and set shorter check-ins with him.",
+    "q": "How did the candidate deal with the teammate's delays?",
+    "options": [
+     "She broke his tasks into smaller steps with shorter check-ins",
+     "She reported him to the professor immediately",
+     "She finished all his work herself",
+     "She removed him from the team"
+    ],
+    "answer": 0,
+    "explain": "她先私下一對一了解原因，再把工作拆小、縮短回報間隔，所以 A 正確。陷阱：她並沒有一開始就通報教授（B）；也沒有自己全部接手（C 更動了原有敘述）；更沒有把人移出團隊（D）。面試題聽準「先問原因再調整流程」的順序。"
+   },
+   {
+    "audio": "Librarian: Attention, graduate readers. From Monday, the silent study room on floor four closes at nine, one hour earlier than before, because the lighting will be repaired for two weeks. The discussion rooms on floor two stay open until ten, but groups of three or more only.",
+    "q": "What changes for the silent study room?",
+    "options": [
+     "It closes one hour earlier for about two weeks",
+     "It moves to floor two until repairs finish",
+     "It becomes open to groups of any size",
+     "Its lighting repair has already finished"
+    ],
+    "answer": 0,
+    "explain": "四樓自習室提前一小時、九點關門，原因是照明整修兩週，所以 A 正確。陷阱：搬到二樓沒提（B）；三人以上限的是討論室，不是自習室（C）；整修是即將開始，尚未完成（D）。公告題把兩個房間的規則分開聽才不會混。"
+   },
+   {
+    "audio": "Professor: Today's reading response should not summarize the article. I want your position in the first sentence, then two pieces of evidence from the text, and finally one counterargument you find hard to answer. That last part shows real thinking.",
+    "q": "What does the professor require in the last part of the response?",
+    "options": [
+     "A counterargument the student finds difficult",
+     "A summary of the whole article",
+     "A list of two new sources",
+     "A stricter and shorter deadline"
+    ],
+    "answer": 0,
+    "explain": "教授明說最後一段要有 one counterargument you find hard to answer，所以 A 正確。陷阱：她開頭就說不要摘要（B）；要求的是文章內證據，不是外部新文獻（C）；時間沒提（D）。學術寫作指引常以 finally / the last part 標出最終要求。"
+   },
+   {
+    "audio": "Customer service: Good evening. About your refund request: the item arrived damaged, so we can send a replacement within three working days, or refund your card in seven. Replacement orders move faster because they skip the inspection step. Which would you prefer?",
+    "q": "Why is a replacement faster than a refund?",
+    "options": [
+     "It skips the inspection step",
+     "The customer pays no shipping fee",
+     "The damaged item must be returned first",
+     "Refunds need manager approval"
+    ],
+    "answer": 0,
+    "explain": "客服明說 faster because they skip the inspection step，所以 A 正確。陷阱：免運費看似合理但與速度無關（B）；七天的退款流程沒解釋原因，主管審核是自行推測（C、D）。因果題要盯 because 之後的第一個子句。"
+   },
+   {
+    "audio": "Advisor: For your exchange application, the university requires two things this term: a project related to your major and a language certificate at level B1 or higher. Campus interviews finish in March, but the certificate can still be uploaded in April without penalty.",
+    "q": "What does the advisor say about the language certificate?",
+    "options": [
+     "It may be uploaded in April without penalty",
+     "It must be submitted before the March interview",
+     "Only level B2 is acceptable",
+     "It replaces the required project"
+    ],
+    "answer": 0,
+    "explain": "顧問說語言證書四月補件不會受罰，所以 A 正確。陷阱：三月截止的是校內面試，不是證書（B）；門檻是 B1（C）；計畫與證書是兩項並列要求，不能互相替代（D）。留学申請題注意 but 之後的寬限資訊。"
+   },
+   {
+    "audio": "Team leader: Our report has strong data, but the Introduction is three pages long. Conference papers have a two-thousand-word limit. Let's keep the research question and one line of background, and move the history of the field into the references.",
+    "q": "What will the team do with the Introduction?",
+    "options": [
+     "Shorten it to meet the word limit",
+     "Delete the research question",
+     "Add more background about the field",
+     "Submit it as a poster instead"
+    ],
+    "answer": 0,
+    "explain": "會議論文兩千字上限，所以要保留研究問題、一行背景，其餘歷史移到參考文獻，總之是縮短緒論以符合字數（A）。陷阱：研究問題是被保留的核心（B）；是要刪減背景而非增加（C）；改成海報發表完全沒提（D）。學術會議題記住 limit 決定結構取捨。"
+   },
+   {
+    "audio": "Recruiter: Thank you for your application. Our second round is a one-hour video interview, not an on-site test anymore. Please prepare one real example of teamwork, and we'll send the link on Thursday morning. Late links expire after twelve hours.",
+    "q": "What must the applicant prepare for round two?",
+    "options": [
+     "One real teamwork example",
+     "A printed on-site test form",
+     "A new reference letter",
+     "A five-minute self introduction in English"
+    ],
+    "answer": 0,
+    "explain": "recruiter 明確請對方 prepare one real example of teamwork，所以 A 正確。陷阱：現場測驗已取消改視訊（B）；推薦信沒提（C）；英文自我介紹是干擾選項，題目問的是明說的事（D）。招聘題的 prepare 之後就是要準備的清單。"
+   },
+   {
+    "audio": "Coordinator: The orientation for new research assistants moves to Room 305, because the original room is being repainted. Same time, Friday at ten. Please bring your signed form; the badge will be issued right after the session, and lunch will be provided in the lobby.",
+    "q": "What must attendees bring on Friday?",
+    "options": [
+     "The signed form",
+     "Their own lunch",
+     "A paint permission document",
+     "A printed schedule of the session"
+    ],
+    "answer": 0,
+    "explain": "協調員指定攜帶 signed form，識別證在課程後發，所以 A 正確。陷阱：午餐由主辦方提供，不用自帶（B）；粉刷只是場地原因，不涉及任何文件（C）；當日議程表沒被要求（D）。公告題把 will be provided 和 must bring 分開聽就不會被午飯干擾。"
    }
   ],
   "reading": [
@@ -2896,6 +3496,126 @@ var QUIZ_EXTRA = {
     ],
     "answer": 0,
     "explain": "作者主張拆成兩份文件：薪資定位留年度並跨部門校準，發展性回饋則改為可查閱的長期教練紀錄。不是人人同薪、取消評分或外聘顧問來取代主管。"
+   },
+   {
+    "passage": "Companies once measured productivity by hours at the desk. Remote work broke that method. A two-year study of 1,400 employees found that output per hour rose by 13 percent at home, but promotions did not follow: workers who were rarely seen in the office were promoted 31 percent less often than equally productive colleagues in person. Some firms now log output instead of presence, while others quietly reward the people who simply show up more. Until measurement changes, remote workers must learn a new skill: making their invisible contributions visible, through written weekly summaries that anyone can check.",
+    "q": "What is the main point of the study?",
+    "options": [
+     "Remote workers may be productive yet under-promoted",
+     "Working at home lowers real output",
+     "Promotions are always based on written summaries",
+     "Office display is the best way to measure productivity"
+    ],
+    "answer": 0,
+    "explain": "研究指出在家產效果上升13%，但同樣產能的遠距者晉升少31%，結論是「有產能卻少被晉升」的落差，所以 A 正確。陷阱：B 與 +13% 相反；文章說 firms 正在「改用」產出衡量，但還沒標準化，C 過度推論；D 與文意相反。Ceiling：論點常在 but 之後的第二個數字。"
+   },
+   {
+    "passage": "When tickets for a popular sci-fi film went on sale, a reseller program bought four hundred seats in forty seconds and resold them at triple the price. The cinema's response was unusual: it canceled those seats and re-priced every online ticket with a small random delay, so software could not predict the moment of release. Two weeks later, 96 percent of buyers were ordinary fans, and the resale price fell to almost the original one. Economists call this Security by unpredictability: when the system is slightly different every time, the advantage of automation disappears.",
+    "q": "How did the cinema defeat the resellers' software?",
+    "options": [
+     "By releasing tickets with a random delay",
+     "By selling tickets only at the counter",
+     "By raising prices to match the resellers",
+     "By reporting the reseller program to the police"
+    ],
+    "answer": 0,
+    "explain": "電影院用「每次放票時間加入小隨機延遲」讓軟體無法預測，自動化優勢消失，所以 A 正確。陷阱：B 只開現場售票文中沒說；C 是向黃牛屈服而非打擊；D 沒有報警情節。原文的兩個數據（96%、黃牛價跌回原價）都是佐證，不是手段。"
+   },
+   {
+    "passage": "Food scientists tested whether a label saying low carbon changes what people choose. In a university dining hall, two identical dishes were shown for a month, one with a green low-carbon sticker and one without. The labeled dish sold 18 percent better, even though some students said they had never noticed the sticker. Interviews revealed the sticker worked in three ways: it signaled that the dish was trendy, it suggested the kitchen was modern, and it gave an easy reason to choose it without guilt. The researchers concluded that labels change behavior less through information and more through social signal.",
+    "q": "According to the study, labels mainly change behavior through",
+    "options": [
+     "Social signal rather than clear information",
+     "Detailed carbon numbers on the menu",
+     "The price difference between dishes",
+     "Free samples given with the labeled dish"
+    ],
+    "answer": 0,
+    "explain": "研究結論直指標籤的作用在社會訊號而非單純傳達數據，所以 A 正確。陷阱：貼紙上只有示意，並沒有碳數字（B）；售價相同（C）；試吃沒被提到（D）。評論型文章要抓 The researchers concluded 之後的主句。"
+   },
+   {
+    "passage": "A city library introduced a lending machine for sleeping pods: small rooms where tired commuters rest for thirty minutes between two late trains. The idea failed within a season. The problem was not the price, which was low, nor safety, which cameras covered. It was averaging: usage peaked at 5 p.m. to 7 p.m. and around rush hours, and dropped to almost zero late at night, when the pods stood empty and expensive to clean. Rather than removing them, the library now shares the pods with a tutoring center in the morning and a chess club in the afternoon, so the same room earns its rent three different ways.",
+    "q": "What was the key reason the pod service struggled at the start?",
+    "options": [
+     "Demand was concentrated at only a few hours of the day",
+     "Users complained the fee was too high",
+     "No cameras were installed for safety",
+     "The library refused to share the pods"
+    ],
+    "answer": 0,
+    "explain": "尖峰集中在少數時段、其餘時間空置，平均使用率低，所以 A 正確。陷阱：價格其實很低（B）；攝影機是有的（C）；如今反而主動跟補習班、棋社共用（D）。閱讀理解中的 It was not X, nor Y. It was Z 句型直接把答案寫在第三句。"
+   },
+   {
+    "passage": "Critics of grading say letter grades hide as much as they reveal. A student with a B- in physics may have missed one hard unit or struggle with all of them, and the transcript cannot tell. Some universities experimented with skill transcripts, listing 20 small skills each rated separately. Employers reported that interviews were shorter and more specific, because the transcript did the first ten minutes of work. But the system is expensive: each teacher must grade 20 categories instead of one number, and students game the easy categories. Grades argue for precision; precision argues for money.",
+    "q": "What is the passage's view on skill transcripts?",
+    "options": [
+     "They are useful but costly to run",
+     "They should replace all letter grades now",
+     "Employers found them useless",
+     "Students prefer them to letter grades"
+    ],
+    "answer": 0,
+    "explain": "文章指出 skill transcript 讓面試更有效率，但每科要評 20 個向度，成本高、且學生會鑽漏洞，所以是 useful but costly（A）。陷阱：文中沒有建議立刻全面取代（B）；雇主一致說其實有幫助（C）；學生偏好？恰恰有人 game 該制度（D）。最後的短句是作者立場的濃縮。"
+   },
+   {
+    "passage": "After a fire damaged the city's oldest bridge, engineers debated repair versus replacement. Repair would keep the stone arches, cost less, and finish in four months, but it could not raise the loading limit above five tons, which trucks already exceed. A new bridge would take two years and cost three times as much, yet carry the planned metro line. The council chose a third path: repair the historic arches and build a separate, lightly loads metro bridge beside it. The decision, engineers say, worked because neither goal had to lose completely.",
+    "q": "What was the council's final decision?",
+    "options": [
+     "Repair the old bridge and build a separate bridge for the metro",
+     "Repair only the historic bridge and ban trucks",
+     "Replace the old bridge with a new heavier one",
+     "Delay any construction until a cheaper plan appears"
+    ],
+    "answer": 0,
+    "explain": "市議會選第三條路：修復古蹟拱橋＋在旁另建輕量的捷運專用橋，所以 A 正確。陷阱：完全沒禁卡車（B）；也沒有全部改建（C）；延後施工非選項（D）。The third path 的內容就是答案，要能對抗二元選項的誘導。"
+   },
+   {
+    "passage": "A hotel chain asked guests to reuse towels with two versions of a door sign. Version A described the environmental benefit. Version B said, 75 percent of guests in this room reused their towels last month. Version B increased reuse by 33 percent. Researchers call it descriptive norm messaging: people copy what others are already doing, even when the exact same information could be phrased as a moral appeal. However, the method can backfire: when the norm is bad — for example 60 percent of guests wasted food — publishing the number makes the behavior spread faster.",
+    "q": "What risk of descriptive norm messaging does the passage point out?",
+    "options": [
+     "It can spread bad behavior as easily as good",
+     "It works only on young guests",
+     "It requires lowering the price first",
+     "It always fails after the first month"
+    ],
+    "answer": 0,
+    "explain": "文末說明若公布的常模是壞行為（如六成客人浪費食物），公布該數字反而讓壞行為更快流行，所以 A 正確。陷阱：研究沒有分年齡（B）；與房價無關（C）；退款資訊未提一個月後失效（D）。However 之後是考點，讀完一到 however 還要再看一句。"
+   },
+   {
+    "passage": "Higher education now sells micro-credentials: short certificates in specific skills like data cleaning or negotiation. A labor economist tracked 2,000 graduates for three years. Some did a certificate, some did none, and some took one regular university course. Certificates helped only in the first year, and their salary premium disappeared by the third. The only group earning higher salaries over three years was graduates who combined one certificate with one university course: the certificate proved current skill, while the course proved the ability to learn again. Employers value both, but not one alone.",
+    "q": "Which group had the best long-term salary outcome?",
+    "options": [
+     "Graduates combining a certificate with a university course",
+     "Graduates with a certificate only",
+     "Graduates with a university course only",
+     "Graduates with neither credential"
+    ],
+    "answer": 0,
+    "explain": "追蹤結果顯示證照的薪資優勢三年後消失，唯一長期優勢是「證照＋正式課程」並進的組合，證照證明即戰力、課程證明再學習能力，所以 A 正確。陷阱：B 的優勢只剩一年；C、D 都沒有明顯長期薪資提升。組合勝過單項，是這篇的核心主張。"
+   },
+   {
+    "passage": "Companies gather huge amounts of clickstream data, yet decisions often still follow experience rather than evidence. A new analyst proposed a simple rule: every meeting, one slide titled What would change our mind? Listing in advance which result would reverse the plan made arguments shorter and calmer, because disagreements shifted from taste to criteria. Productivity consultants have now started charging to teach this one slide, and opponents say the method is just common sense. The analyst answers that common sense, written down on time before results arrive, is exactly what data-driven organizations forget first.",
+    "q": "What is the purpose of the slide titled What would change our mind?",
+    "options": [
+     "To set decision criteria before results arrive",
+     "To show the cost of each option in money",
+     "To record the arguments of the losing side",
+     "To shorten the meeting to five minutes"
+    ],
+    "answer": 0,
+    "explain": "這張投影片的目的是「在結果出來前就寫清楚：什麼證據會讓我們改變主意」，把爭執從偏好轉向標準，所以 A 正確。陷阱：與成本無關（B）；不是記錄敗方發言（C）；開會時間只是副作用描述，不是目的（D）。文章結尾的 analyst answers 是立場句。"
+   },
+   {
+    "passage": "Neighborhood libraries face declining visits because most readers download books. One branch responded not by reducing hours, but by turning the library into a workplace for the digital generation: fast internet, bookable phone-booth rooms for calls, a family corner, and a rule that reads Everyone welcome, nothing required. Circulation of paper books fell by a quarter, yet the number of people entering daily doubled, and the cafe next door reported sales up 40 percent. The librarian argues that a library sells a different product now: not lending, but reliable free space in a city where every other chair costs money.",
+    "q": "What does the librarian say a library sells today?",
+    "options": [
+     "Reliable free space rather than lending",
+     "Digital books faster than the internet",
+     "A quiet link to expensive cafes",
+     "Printed material to replace downloads"
+    ],
+    "answer": 0,
+    "explain": "館長指出圖書館的新產品是「可靠的免費空間」而非借閱，因為書的流通下降、人數卻翻倍，所以 A 正確。陷阱：數位借書不是該館的主要生意（B）；咖啡只是隔壁受益的證據，不是主張（C）；紙本的減少可見它並非重點（D）。not X, but Y 句型再次指向答案。"
    }
   ]
  }
@@ -3062,6 +3782,65 @@ var SPEAKING_EXTRA = {
     "I know it is not easy, but ..."
    ],
    "sample": "When I grow up, I want to be a veterinarian, because I love animals very much. A veterinarian can help sick dogs, cats, and even birds feel better. To make my dream come true, I need to study science hard and learn to be patient and careful. I will also volunteer at an animal shelter to get more experience. I know being a doctor for animals is not easy, but I really want to try."
+  },
+  {
+   "type": "repeat",
+   "title": "跟讀：雨天的心情",
+   "sentence": "On rainy days, I stay inside and build a big castle with my blocks, or I listen to music and sing along with my sister.",
+   "sentenceZh": "下雨天時，我待在室內用積木蓋一座大城堡，或是和妹妹一起聽音樂跟著唱。"
+  },
+  {
+   "type": "repeat",
+   "title": "跟讀：動物園之旅",
+   "sentence": "Last Sunday, I visited the zoo with my cousins, and we watched the elephants take a bath in the big lake.",
+   "sentenceZh": "上週日我和表兄弟們去動物園，我們看到大象在大湖裡洗澡。"
+  },
+  {
+   "type": "repeat",
+   "title": "跟讀：我的新書包",
+   "sentence": "My new schoolbag has five pockets, and there is a picture of a blue rocket on the front pocket.",
+   "sentenceZh": "我的新書包有五個口袋，前面的口袋上還有一張藍色火箭的圖案。"
+  },
+  {
+   "type": "answer",
+   "title": "回答問題：最喜歡的食物",
+   "seconds": 30,
+   "promptEn": "What is your favorite food? Who usually makes it for you? How do you feel when you eat it?",
+   "promptZh": "你最喜歡的食物是什麼？通常誰做給你吃？吃的時候有什麼感覺？",
+   "patterns": [
+    "My favorite food is ... because ...",
+    "It is usually made by ...",
+    "When I eat it, I feel ...",
+    "I also like to eat it with ..."
+   ],
+   "sample": "My favorite food is fried rice with eggs. My grandma usually makes it for me on weekends. She adds green peas and small pieces of carrot, so it looks colorful like a rainbow. When I eat her fried rice, I feel warm and happy, because I know she cooks it with love. Sometimes I help her wash the rice before she starts, and we talk about our week in the kitchen. That is why this simple dish is my favorite food in the world."
+  },
+  {
+   "type": "answer",
+   "title": "回答問題：一週中最喜歡的一天",
+   "seconds": 30,
+   "promptEn": "Which day of the week do you like best? What do you usually do on that day? Why do you like it?",
+   "promptZh": "你一週中最喜歡哪一天？那天通常做什麼？為什麼喜歡它？",
+   "patterns": [
+    "The day I like best is ...",
+    "On that day, I usually ...",
+    "I like it because ...",
+    "My favorite part is ..."
+   ],
+   "sample": "The day I like best is Saturday. On Saturday morning, I go to the park with my dad and ride my bike around the lake. In the afternoon, my family watches a movie together, and we eat popcorn on the sofa. I like Saturday because everyone is at home, and nobody needs to hurry. My favorite part is the bike ride, because on the way we always stop to buy cold lemon tea. Saturday makes me feel free and quiet at the same time."
+  },
+  {
+   "type": "answer",
+   "title": "描述情境：布置新年派對的教室",
+   "seconds": 30,
+   "promptEn": "Imagine your class is decorating the classroom for the New Year party. Picture it in your mind: What does the classroom look like? What are you and your classmates doing? How do you feel?",
+   "promptZh": "想像你們班正在布置教室迎接新年派對。教室看起來如何？你和同學在做什麼？心情如何？",
+   "patterns": [
+    "The classroom looks ... because we ...",
+    "Some students are ... while others are ...",
+    "I am helping ... and I feel ..."
+   ],
+   "sample": "In my mind, our classroom looks like a small red and gold garden. Some students are hanging paper lanterns from the ceiling, while others are drawing a big dragon on the board. I am cutting springs of lucky words into small cards and putting them on the windows. We sing a happy song while we work, and our teacher brings us warm tea. When we finish, the room shines in the afternoon sun, and I feel proud because we made it together."
   }
  ],
  "inter": [
@@ -3224,6 +4003,74 @@ var SPEAKING_EXTRA = {
     "Talking with ... helps me because ..."
    ],
    "sample": "I often feel stress before big exams, especially when there are many subjects to review at the same time. When this happens, I first make a simple study plan and divide the material into small parts, because looking at one page at a time is much less frightening than looking at four thick books. I also follow the twenty-five-minute rule: I study with full attention for twenty-five minutes and then rest for five. During the break, I stretch, drink water, or look out of the window, but I never pick up my phone. On weekends, playing basketball with my friends helps me release pressure and sleep better at night. Talking with my mom also helps, because saying my worries out loud makes them seem much smaller. I have learned that stress can push us forward if we manage it well."
+  },
+  {
+   "type": "repeat",
+   "title": "跟讀：減塑新習慣",
+   "sentence": "Since the city banned free plastic bags, I always fold a cloth bag and keep it in my backpack before leaving home.",
+   "sentenceZh": "自從市政府禁用免費塑膠袋後，我出門前總會摺好一個布袋放進背包。"
+  },
+  {
+   "type": "repeat",
+   "title": "跟讀：熬夜的代價",
+   "sentence": "Staying up late to scroll through short videos makes me sleepy in morning classes, so I turn my phone off at eleven now.",
+   "sentenceZh": "熬夜滑短片讓我上早課想睡覺，所以我現在十一點就把手機關掉。"
+  },
+  {
+   "type": "answer",
+   "title": "回答問題：社群媒體與課業",
+   "seconds": 60,
+   "promptEn": "How does social media affect your study and free time? Do you set any rules for yourself? What would you suggest to younger students?",
+   "promptZh": "社群媒體對你的課業和休閒有什麼影響？你給自己訂了什麼規則？你會給學弟妹什麼建議？",
+   "patterns": [
+    "Social media affects my study because ...",
+    "To keep balance, I ...",
+    "In my opinion, younger students should ...",
+    "The biggest problem is ..."
+   ],
+   "sample": "Social media affects my study in two ways. On the good side, I follow pages that share free English videos, so I learn useful phrases on the bus. On the bad side, one short video easily becomes thirty minutes, and my homework is left half done. To keep balance, I have set two rules for myself: my phone stays outside my bedroom after ten, and I only open the apps after finishing my plan for the day. In my opinion, younger students should learn these habits early, before the scrolling habit grows. The biggest problem is not the apps themselves but using them without a limit, so rules like mine really work."
+  },
+  {
+   "type": "answer",
+   "title": "描述情境：舉辦資源回收宣傳日",
+   "seconds": 60,
+   "promptEn": "Imagine your class is holding a recycling campaign at school. Picture it in your mind: what are you preparing, what happens during the campaign, and how do classmates react?",
+   "promptZh": "想像你們班正在學校舉辦資源回收宣傳日。你們在準備什麼？活動当天發生什麼？同學反應如何？",
+   "patterns": [
+    "In my mind, we are preparing ...",
+    "During the campaign, ...",
+    "Some students ... while others ...",
+    "By the end of the day, ..."
+   ],
+   "sample": "In my mind, we are preparing big blue boxes with clear labels for paper, plastic and batteries, and posters showing how one dirty carton can spoil the whole bag. During the campaign, some students stand beside the boxes and guide people at lunch break, while others record how many bags each class fills. At first, classmates just watch from far away, but when the chart on the wall shows Class 10-2 in the lead, everyone starts checking their own trash. By the end of the day, our boxes are full, and the janitor thanks us because sorted waste saves him an hour of work. I feel proud that a small poster and two students with strong voices changed a whole school's habit."
+  },
+  {
+   "type": "answer",
+   "title": "回答問題：打工與時間管理",
+   "seconds": 90,
+   "promptEn": "Many high school students have part-time jobs. Do you have one or plan to try? What are the benefits and risks? How would you balance work, study and sleep?",
+   "promptZh": "許多高中生打工。你有打工或想試試嗎？好處和風險是什麼？你要如何在打工、讀書和睡眠之間取得平衡？",
+   "patterns": [
+    "If I took a part-time job, I would ...",
+    "The benefit is ..., but the risk is ...",
+    "To keep balance, my plan is ...",
+    "Work is not worth it if ..."
+   ],
+   "sample": "If I took a part-time job, I would choose a drink shop near my home for two weekend shifts, because it trains me to serve people and to count money quickly. The benefit is real: my own income, some work experience, and stories for my future resume. But the risk is also clear. Some stores break the labor rules, so I would always keep a photo of my schedule and check the pay records. To keep balance, my plan is simple: work only on weekends, finish homework on Friday night, and sleep at least seven hours before school. Work is not worth it if my grades fall, so I would stop after the first month and review my test scores. Money teaches responsibility, but a student's main job is still learning."
+  },
+  {
+   "type": "answer",
+   "title": "描述情境：科技展覽的機器人攤位",
+   "seconds": 90,
+   "promptEn": "Imagine you visit a technology fair in Taipei where robots greet visitors. Picture it in your mind: what do the robots do, what surprises you, and what do you think about the future?",
+   "promptZh": "想像你參觀台北的科技展，機器人在迎接訪客。機器人在做什麼？什麼讓你驚訝？你如何看待未來？",
+   "patterns": [
+    "As I walk in, a robot ...",
+    "What surprises me most is ...",
+    "I wonder whether ...",
+    "The future may be ..."
+   ],
+   "sample": "As I walk into the fair, a robot beside the gate says good morning and prints a map of the exhibition for me. Along the wall, small robots carry cups of water between stands, and a robotic arm in the corner lets students move its metal fingers with a joy stick. What surprises me most is a teaching robot that reads a student's answer and gently explains the wrong step instead of just showing the right one. I wonder whether machines like this will take jobs away or create new ones, because someone still has to design, repair and manage them. The future may be a place where boring parts of work disappear, while human skills like judging, caring and creating become more valuable. I leave the fair both excited and careful, holding a photo of myself standing beside the greeter robot."
   }
  ],
  "high": [
@@ -3386,6 +4233,88 @@ var SPEAKING_EXTRA = {
     "In my view, these problems justify careful design, not abandonment."
    ],
    "sample": "Carbon taxes are one of the most debated tools for fighting climate change, and I believe they are economically sound, though politically difficult. The core logic is simple: burning fossil fuels damages the climate, that damage costs society enormous sums, yet the price of fuel does not include any of these costs. A carbon tax corrects this failure by making polluters pay, and it lets the market find the cheapest way to reduce emissions, which is usually more efficient than governments picking specific technologies themselves. Evidence from countries such as Sweden suggests that well-designed taxes can cut emissions substantially without harming economic growth. Critics, however, raise several fair objections. Energy costs weigh more heavily on low-income households, so any serious proposal must include rebates or targeted support. Industries exposed to international competition may simply relocate to countries without such taxes, which calls for border adjustments. Finally, politicians fear public anger, since fuel prices are highly visible while the climate benefits are distant and invisible. In my view, these problems justify careful design, not abandonment. Revenue should be returned visibly to citizens, industries should receive phased adjustment periods, and governments must explain the policy honestly. Climate change is too expensive to ignore, and pricing carbon is a fair first step."
+  },
+  {
+   "type": "answer",
+   "title": "回答問題：AI 工具與獨立思考",
+   "seconds": 60,
+   "promptEn": "How do AI tools change the way you study or work? What is the biggest risk? Where should we draw the line between using AI and doing the work ourselves?",
+   "promptZh": "AI 工具如何改變你讀書或工作的方式？最大的風險是什麼？使用 AI 和自己完成之間，界限應該畫在哪裡？",
+   "patterns": [
+    "AI tools help me ...",
+    "The biggest risk is ...",
+    "A reasonable line is ...",
+    "What we still must do ourselves is ..."
+   ],
+   "sample": "AI tools help me understand difficult material, because asking Why does this formula work is faster than waiting for office hours on Friday. They also translate old research papers into plain English in seconds. The biggest risk, though, is quiet dependence: if AI always gives the next step, my brain stops practicing explanations, and in an exam room there is no assistant beside me. A reasonable line is to use AI for checking and exploring, but to write the first draft of my reasoning alone before opening the tool. What we still must do ourselves is making judgments and taking responsibility for a conclusion, because AI can predict an answer but it cannot defend my decision in a real meeting."
+  },
+  {
+   "type": "answer",
+   "title": "描述情境：早九地鐵故障的月台",
+   "seconds": 60,
+   "promptEn": "Imagine you are on a metro platform when the morning train stops between stations. Picture it in your mind: what happens on the platform, what are people doing, and how do you respond?",
+   "promptZh": "想像你在早上的月台上，列車在兩站之間故障。月台上發生什麼？大家在做什麼？你怎麼反應？",
+   "patterns": [
+    "The loudspeaker announces ...",
+    "Around me, some people ... while others ...",
+    "I decide to ... and ...",
+    "When the doors finally open, ..."
+   ],
+   "sample": "The loudspeaker announces that the morning train has stopped between stations and service will pause for about twenty minutes, and the whole platform slowly changes its mood from sleepiness to calculation. Around me, some people dial their offices to say they will be late, while others open map apps and walk toward the bus stop. I decide the appointment is too important to risk, so I message my manager with a photo of the platform announcement and ask to join the meeting by phone from my laptop at home. When the doors finally open twenty-five minutes later, half the platform cheers with relief, and I quietly realize that in a broken system, the calmest response is a backup plan ready before it is needed."
+  },
+  {
+   "type": "answer",
+   "title": "回答問題：大學應以能力還是考試選才",
+   "seconds": 90,
+   "promptEn": "Some people say universities should select students mainly by exam scores; others prefer portfolios, projects and interviews. Which do you support? Give reasons and answer one objection.",
+   "promptZh": "有人認為大學應主要依考試成績選才；也有人偏好作品集、專題與面試。你支持哪一方？說明理由並回應一個反對意見。",
+   "patterns": [
+    "I support ... because ...",
+    "Exam scores measure ... but they cannot measure ...",
+    "Critics say portfolios may be ..., but ...",
+    "Selection should ..."
+   ],
+   "sample": "I support a mixed system, but weighted toward projects and interviews, because selection shapes what schools teach. Exam scores measure memory and calm under pressure, and that fairness is hard to replace. However, they cannot measure whether a student can carry a project for nine months, explain an idea to strangers, or recover from a failed attempt. Critics say portfolios may be polished by parents or paid consultants, and this objection is real; my answer is not to abandon them but to strengthen the interview, where a student must defend in real time the project the file claims. Selection should therefore keep a basic exam gate for fairness, then use the second stage to look at evidence of doing, not only of remembering. A score opens a door; a project shows who is willing to walk through the corridor after it."
+  },
+  {
+   "type": "repeat",
+   "title": "跟讀：永續通勤",
+   "sentence": "Since the company subsidized monthly transit passes, half of the staff have switched from driving alone to taking the metro or cycling the last three kilometers.",
+   "sentenceZh": "自從公司補助月票後，一半員工已從自己開車改搭捷運，或騎完最後三公里。"
+  },
+  {
+   "type": "repeat",
+   "title": "跟讀：會議紀錄的教訓",
+   "sentence": "The project failed not because we lacked data, but because nobody wrote down, before the launch, what result would make us stop and review the plan.",
+   "sentenceZh": "專案失敗不是因為我們缺數據，而是因為上線前沒有人寫下什麼結果會讓我們停手檢討。"
+  },
+  {
+   "type": "answer",
+   "title": "回答問題：長壽企業的經營哲學",
+   "seconds": 90,
+   "promptEn": "Some companies survive over a hundred years while fast-growing rivals disappear within a decade. In your view, what makes a company last? Give two concrete habits, and reply to one counterexample such as a famous company that grew slowly yet failed.",
+   "promptZh": "有些企業能存活超過百年，而快速擴張的對手十年內消失。你認為企業長壽的關鍵是什麼？提出兩個具體習慣，並回應一個反例（例如成長緩慢卻仍失敗的公司）。",
+   "patterns": [
+    "In my view, longevity comes from ...",
+    "The first habit is ...",
+    "The second habit is ...",
+    "Admittedly, ..., but ..."
+   ],
+   "sample": "In my view, longevity comes from keeping options, not chasing scale. The first habit is retaining cash without borrowing heavily, so the company survives two bad years instead of collapsing in two bad quarters; several century-old Japanese shops are famous for holding reserves that investors would call lazy. The second habit is deep customer memory: knowing which product lines generate trust rather than headlines, and never abandoning them for a fashionable trend. Admittedly, slow companies can fail too — some traditional bookstores kept their habits for decades while their market shifted to e-commerce. But notice why they failed: their habit was method, not principle; they protected the old format rather than the old promise. A fortress made of habits breaks when the ground moves, while a company organized around a durable promise can rebuild the method. Growth expires quickly; trust compounds slowly, and longevity is basically compound interest paid in relationships."
+  },
+  {
+   "type": "answer",
+   "title": "描述情境：颱風前的超級市場",
+   "seconds": 90,
+   "promptEn": "Imagine you enter a supermarket two hours before a typhoon lands. Picture it: what do you see, how do people behave, and how does the staff handle the pressure?",
+   "promptZh": "想像你在颱風登陸前兩小時走進超級市場。你看到什麼？人們的行為如何？店員如何承受壓力？",
+   "patterns": [
+    "As soon as I step in, ...",
+    "The shelves of ... are already ...",
+    "At the checkout, ...",
+    "I feel ..., because ..."
+   ],
+   "sample": "As soon as I step in, a wall of shopping carts blocks half the entrance, and two staff members keep apologizing while waving people toward the loosened queue. The shelves of instant noodles, batteries and bottled water are already half empty, and a voice announcement repeats that there is a limit of four bottles per customer. At the checkout, a long line moves in silence, and someone's dropped eggs become a small event: four people reach for the broken tray at the same time. I feel both stressed and oddly calmed, because the pressure is visible yet orderly; nobody pushes, and the manager walks the line to thank people for their patience. Two hours before a typhoon, a supermarket is a mirror of a society under stress — and this mirror, at least this time, reflects something decent in us."
   }
  ]
 };
@@ -3791,6 +4720,150 @@ var WRITING_EXTRA = {
    ],
    "sample": "Every year, my family celebrates the Mid-Autumn Festival together. This year, we had a barbecue in the yard at my grandparents' house. Dad grilled chicken and corn, and the smell made everyone hungry. Mom cut sweet moon cakes, and my favorite was the one with red bean. While we were eating, my cousins played with sparklers in the yard. Later, we sat on chairs and watched the full moon. Grandma told us the story of the girl on the moon. The night was warm, and everyone was laughing. I love this special family time.",
    "note": "節日記敘文抓住食物、活動和長輩說的故事三個畫面，最後用一句心情收尾，溫暖又完整。"
+  },
+  {
+   "title": "電子郵件：邀請同學來家裡玩",
+   "target": [
+    80,
+    120
+   ],
+   "zh": "寫一封 80–120 字的英文電子郵件給同班同學，邀請他（她）這個週末來你家玩：說明時間、你們可以一起做什麼、怎麼到你家，並請對方回信確定。",
+   "en": "Write an 80–120 word email to a classmate, inviting him or her to visit your home this weekend: give the time, what you can do together, how to get to your house, and ask for a reply.",
+   "words": [
+    "invite",
+    "this Saturday",
+    "play board games",
+    "take Bus 12",
+    "see you soon"
+   ],
+   "patterns": [
+    "Would you like to ...?",
+    "We can ... together.",
+    "You can take ... and get off at ...",
+    "Please let me know if you can come."
+   ],
+   "sample": "Dear Amy, I hope you are having a nice week. This Saturday afternoon, I am going to make cookies with my mom, and I would like to invite you to my house. We can bake together first, and then play board games in my room. If you like, we can also watch the new cartoon film after dinner. My house is easy to find: take Bus 12 from the school gate and get off at Maple Park Stop. My home is the blue one across the street. Please let me know if you can come, so my mom can buy enough chocolate chips. See you soon! Best wishes, Grace",
+   "note": "邀請信要有明確時間、活動清單和交通方式三要素；結尾用 Please let me know 收尾，語氣有禮又方便對方回覆。"
+  },
+  {
+   "title": "記敘文：下雨天的一天",
+   "target": [
+    80,
+    120
+   ],
+   "zh": "寫一篇 80–120 字的英文短文，描述一個下大雨的星期日你在家的生活：天氣如何、你做了哪些活動、和誰一起，最後寫一句對這天的感想。",
+   "en": "Write an 80–120 word composition about a rainy Sunday at home: describe the weather, what you did, who you were with, and end with one sentence about how you felt.",
+   "words": [
+    "heavy rain",
+    "all day",
+    "indoor games",
+    "hot chocolate",
+    "a cozy day"
+   ],
+   "patterns": [
+    "It rained heavily ...",
+    "I decided to ...",
+    "My sister and I ...",
+    "Although it was raining, ..."
+   ],
+   "sample": "Last Sunday, it rained heavily from morning to night, so our family stayed at home all day. First, my little sister and I built a tall castle with her blocks, and our cat tried to climb on top of it and made us laugh. In the afternoon, Dad taught us a card game his father used to play, and Mom made hot chocolate with small cookies. Before dinner, we watched a movie about the sea. Although it was raining outside, our home was warm and bright. It was not an exciting day, but it was a cozy one I will remember.",
+   "note": "記敘文用 First / In the afternoon / Before dinner 這類時間詞安排結構；結尾用 Although 句呼應天氣，展現轉折思考，比 simply happy 更有層次。"
+  },
+  {
+   "title": "記敘文：全家上餐廳的晚上",
+   "target": [
+    80,
+    120
+   ],
+   "zh": "寫一篇 80–120 字的英文短文，描述你和家人上次去餐廳吃飯的經驗：為了什麼原因去、點了什麼菜、發生了什麼有趣的事，結尾寫你的感想。",
+   "en": "Write an 80–120 word composition about a family dinner at a restaurant: why you went, what you ordered, one funny or special thing that happened, and how you felt in the end.",
+   "words": [
+    "restaurant",
+    "order",
+    "noodles",
+    "birthday song",
+    "a happy night"
+   ],
+   "patterns": [
+    "Last week, my family and I ...",
+    "We ordered ...",
+    "Suddenly, ...",
+    "I hope we can go there again."
+   ],
+   "sample": "Last Saturday, my family went to a small noodle restaurant because it was my cousin's birthday. We ordered beef noodle soup, fried dumplings, and a big plate of vegetables. While we were eating, the lights went out for a minute, and my cousin was scared, so we sang, Happy birthday, loudly in the dark until the lights came back. Everyone in the restaurant clapped, and the owner gave us free sweet soup. The noodles were delicious, but the blackout was the most interesting part of the night. I hope we can go there again next month.",
+   "note": "把「小意外」寫進記敘文能讓文章生動；選擇一件具體的小事件集中描寫，比想把每件事都寫進去效果好。"
+  },
+  {
+   "title": "便條：給媽媽的留言",
+   "target": [
+    80,
+    120
+   ],
+   "zh": "放學後你要先去同學家寫報告，家裡沒人。寫一則 80–120 字的英文便條給媽媽：說明你去哪裡、做什麼、幾點回家，並交代一個家裡的小提醒（如幫妹妹倒水或收衣服）。",
+   "en": "Write an 80–120 word note to your mom: tell her where you are going after school, what you will do there, what time you will come home, and leave one small reminder about home (for example, water for your sister or laundry).",
+   "words": [
+    "this afternoon",
+    "at Ben's house",
+    "finish our report",
+    "come home by six",
+    "please remember"
+   ],
+   "patterns": [
+    "I am writing to tell you ...",
+    "I will be at ... because ...",
+    "I will be home by ...",
+    "Please remember to ..."
+   ],
+   "sample": "Dear Mom, I am writing this note before I leave school today. This afternoon, I will go straight to Ben's house because he and I need to finish our science report together. His mother will be home the whole time, and I will bring my own water bottle and jacket. Our teacher says the report must be handed in tomorrow, so we have to work hard today. I will take the bus back and come home by six, before dinner. Please remember to give my sister her medicine at five and hang up the clothes. Thank you, and see you at dinner! Love, Ken",
+   "note": "留言的第四要素是「讓家人放心的細節」：交代誰會在場、何時回家。加一個小提醒（please remember）讓便條更像真的家人之間的溝通，而不是練習句。"
+  },
+  {
+   "title": "賀卡：給英文老師的教師節卡片",
+   "target": [
+    80,
+    120
+   ],
+   "zh": "教師節到了。寫一張 80–120 字的英文卡片給你的英文老師：感謝她具體做過的兩件事（例如課後幫你改作文、有趣的課堂活動），並祝福她。",
+   "en": "Write an 80–120 word card for your English teacher on Teacher's Day: thank her for two specific things she has done (for example, correcting your writing after class or a fun classroom activity), and give her your warm wishes.",
+   "words": [
+    "Thank you for",
+    "comic stories",
+    "correct my writing",
+    "Happy Teacher's Day",
+    "best wishes"
+   ],
+   "patterns": [
+    "Thank you for ...",
+    "I still remember when ...",
+    "Because of you, I ...",
+    "Wish you ..."
+   ],
+   "sample": "Dear Miss Wu, Happy Teacher's Day! Thank you for everything this year. I still remember your comic stories at the beginning of each class; they made me love English from the first week. I also want to thank you for staying after school to correct my writing many times. Because of you, I am not afraid of making mistakes anymore, and my workbook is full of red circles that helped me. I wish you good health and many happy days with our class. Please drink enough tea and rest your eyes sometimes! Best wishes, your student, Lily",
+   "note": "感謝卡最怕空洞的 Thank you for everything。舉一個只有你們班知道的具體細節（comic stories、紅圈作文），收到的人才會真正感動。"
+  },
+  {
+   "title": "記敘文：我第一次買菜",
+   "target": [
+    80,
+    120
+   ],
+   "zh": "寫一篇 80–120 字的英文短文，描述你第一次自己去市場或超市幫家裡買菜：家裡給你什麼清單和多少錢、過程中發生什麼事、買回來的結果如何。",
+   "en": "Write an 80–120 word composition about your first time buying food for your family alone: what list and money your family gave you, what happened during the trip, and how it turned out.",
+   "words": [
+    "shopping list",
+    "two hundred dollars",
+    "the wrong kind",
+    "count the change",
+    "now I know"
+   ],
+   "patterns": [
+    "Mom gave me ...",
+    "At first, I thought ...",
+    "Luckily, ...",
+    "I learned that ..."
+   ],
+   "sample": "Last month, Mom gave me a shopping list and two hundred dollars. I needed to buy three tomatoes, one chicken leg, and a bag of rice. At first, I thought all the rice was the same, so I picked the big red bag. Happily, an old grandma beside me told me it was rice for making soup, not for cooking! I changed to the right one and counted the change twice before leaving. At home, Mom laughed and said the tomato soup tasted better because I bought it myself. Now I know shopping needs both the list and a little price math.",
+   "note": "第一次做某事的記敘文可分三段：任務、過程（含一個小失誤）、結果與學到的事。小失誤讓文章真誠，結尾的 reflection 是得分段。"
   }
  ],
  "inter": [
@@ -4193,6 +5266,150 @@ var WRITING_EXTRA = {
    ],
    "sample": "Dear Books.com Staff, I am looking for a book called English Grammar in Use, the blue fifth edition with the CD. It is out of stock at the two bookstores near my home, so I am writing to ask if your shop has it now or can order it. Could you let me know when it might arrive, and how much it costs with the CD included? The moment it is available, please hold one copy for me. I work near your store, so I can pick it up this weekend or any evening after six. Thank you very much for your help. Best regards, Tom Wei",
    "note": "訂書信要寫清楚書名、版本、是否附光碟等細節，主動說明自己的取貨時間，店家處理起來最快速。"
+  },
+  {
+   "title": "論說文：校園禁用手機的利與弊",
+   "target": [
+    120,
+    160
+   ],
+   "zh": "你的學校正在討論是否全面禁用校園手機。寫一篇 120–160 字的英文論說文：說明禁用的一個好處、一個代價，最後提出你自己的折衷方案。",
+   "en": "Write a 120–160 word argumentative essay about a possible school phone ban: give one benefit, one cost, and your own compromise.",
+   "words": [
+    "concentration",
+    "face-to-face",
+    "emergency",
+    "a phone-free zone",
+    "balance"
+   ],
+   "patterns": [
+    "Some teachers believe that ...",
+    "However, a total ban means ...",
+    "A better solution is to ...",
+    "In my view, ..."
+   ],
+   "sample": "Some teachers believe that banning phones on campus would improve concentration, because students who keep checking messages lose almost twenty minutes of study every day. A phone-free classroom could also bring more face-to-face conversation at lunch. However, a total ban means losing an important safety tool: when a typhoon changes bus schedules, parents need to reach their children at once. It also punishes students who use their phones responsibly, such as those taking photos of the blackboard. A better solution is a phone-free zone in classrooms and hallways, with free use only in the lobby after class. In my view, trust works better than a wall; we should teach students to control their phones, not pretend the phones do not exist.",
+   "note": "利弊文採「利 → 弊 → 折衷」三段結構；轉折的關鍵是用 However 提出代價，並以 In my view 收在可執行的方案，而非空喊口號。"
+  },
+  {
+   "title": "意見信：給校長的社團經費建議",
+   "target": [
+    120,
+    160
+   ],
+   "zh": "學校打算刪減社團經費。寫一封 120–160 字的英文意見信給校長：具體說明刪減會影響社團的哪兩件事，並提出一個省錢的替代方案，語氣有禮。",
+   "en": "Write a 120–160 word polite letter to your principal about cutting club budgets: explain two specific effects, and suggest one cheaper alternative.",
+   "words": [
+    "club budget",
+    "borrow",
+    "second-hand",
+    "on behalf of",
+    "I would like to suggest"
+   ],
+   "patterns": [
+    "I am writing on behalf of ...",
+    "Cutting the budget would mean ...",
+    "Instead of ..., we could ...",
+    "Thank you for considering ..."
+   ],
+   "sample": "Dear Principal Chen, I am writing on behalf of the Photography Club. We understand the school must save money this year, but cutting the club budget would mean two serious losses. First, we could no longer print the photos for the hallway exhibition, and this exhibition is how many younger students find the courage to join. Second, our four shared cameras, used by more than sixty members, could not be repaired. Instead of cutting the whole budget, we could buy second-hand equipment and borrow the auditorium's projector for free. We can also hold a small photo sale to cover printing costs, as the art club did last year. Thank you for considering our club, which gives many students their only creative space at school. Respectfully, Mei Lin, club president",
+   "note": "意見信的力量來自具體數字與案例（六十人共用四台相機、去年美術社先例），並主動提出自己分擔成本的方案，讓校長可以直接答應。"
+  },
+  {
+   "title": "書信：向筆友介紹台灣的夜市文化",
+   "target": [
+    120,
+    160
+   ],
+   "zh": "寫一封 120–160 字的英文信給國外筆友，介紹台灣夜市：挑一種你喜歡的食物描寫，並說明夜市對你有什麼特別意義。",
+   "en": "Write a 120–160 word letter to a foreign pen pal introducing Taiwan's night markets: describe one food you love, and explain what night markets mean to you.",
+   "words": [
+    "stalls",
+    "oyster omelette",
+    "the smell of",
+    "families",
+    "more than just food"
+   ],
+   "patterns": [
+    "Last weekend, I went to ...",
+    "The best part is ...",
+    "What I love most is ...",
+    "Night markets are more than just ..."
+   ],
+   "sample": "Dear Lucas, Last weekend, I went to a night market near my school, and I wanted to share the experience with you. Our night markets are long streets of small stalls that open after five in the evening. The best part is the food: my favorite is the oyster omelette, fried with sweet potato starch, so the edge is soft and the middle is chewy. The stall owner pours the egg in a circle and serves it with a red sauce that is a little sweet. What I love most, though, is not eating but watching: three generations shop together, old friends meet at the juice stand, and students share one plate of chicken. Night markets are more than just food; they are where the whole city relaxes. If you ever visit Taiwan, I will take you first. Your friend, Kevin",
+   "note": "文化介紹信用「具體一道菜 + 一個畫面」代替籠統的 very interesting；結尾的邀請句讓書信自然收束，也展現個人情感連結。"
+  },
+  {
+   "title": "報告：班級閱讀習慣小調查",
+   "target": [
+    120,
+    160
+   ],
+   "zh": "你們班調查了四十位同學的閱讀習慣。寫一篇 120–160 字的英文調查報告：說明怎麼調查、兩個主要發現（含比例）、以及一個簡單的建議。",
+   "en": "Write a 120–160 word report on a class survey of forty students' reading habits: explain the method, two main findings with percentages, and one simple suggestion.",
+   "words": [
+    "survey",
+    "seventy percent",
+    "paper books",
+    "before bed",
+    "give it a try"
+   ],
+   "patterns": [
+    "We surveyed ... about ...,",
+    "The most surprising finding is ...",
+    "Only a few students ...",
+    "We therefore suggest ..."
+   ],
+   "sample": "We surveyed forty classmates about their reading habits last month, using a short form of five questions. The most useful finding is that seventy percent of students read for more than ten minutes every day, but mainly short posts, not books. The second finding is that twenty-five students prefer paper books to screens, because they say the phone always interrupts them with messages. Only a few students read before bed, although those who do report that they fall asleep faster. We therefore suggest a simple class project: a paper book basket in the corner, and the lights off for phones during the last fifteen minutes of break. Reading does not need a big program; it needs fifteen quiet minutes and a book within reach.",
+   "note": "調查報告的基本公式：方法一句、發現兩句（都要帶數字）、建議收尾。寫比例時用 seventy percent 而不是 most people，才像一份真的報告。"
+  },
+  {
+   "title": "論說文：共享單車停靠亂象怎麼解",
+   "target": [
+    120,
+    160
+   ],
+   "zh": "共享單車常亂停在你家附近的街道。寫一篇 120–160 字的英文論說文：描述亂象造成的兩個問題，比較兩個解決方法的優劣，說明你支持哪一個。",
+   "en": "Write a 120–160 word essay on the problem of shared bikes parked carelessly near your home: describe two problems, compare two solutions, and give your choice.",
+   "words": [
+    "block the sidewalk",
+    "a fine system",
+    "designated spots",
+    "cheap and effective",
+    "I support ..."
+   ],
+   "patterns": [
+    "Nowadays, it is common to ...",
+    "This causes two problems: ...",
+    "Some people suggest ..., while others ...",
+    "I support the second idea because ..."
+   ],
+   "sample": "Nowadays, it is common to see shared bikes lying across the sidewalk near the train station, and this causes two problems. Families with strollers must walk onto the road, and wheelchairs cannot pass at all when three bikes fall together. Some people suggest a user-rating app, where residents report bad parking and careless users lose points, while the city suggests a fine system charged to the rider's account. The app is friendly but slow, because reporting takes time and photos. The fine system is cheap and effective, since money is remembered longer than a warning. I support the second idea, together with more designated spots with white lines, so riders have a clear place to park. Rules change habits only when breaking them costs something visible.",
+   "note": "比較型論說文要「兩問題 → 兩方法 → 有理由的選擇」；支持哪一方都要先誠實指出另一方的優點，再說明為何仍選擇己方，這樣論證才有說服力。"
+  },
+  {
+   "title": "記敘文：一次停電的夜晚",
+   "target": [
+    120,
+    160
+   ],
+   "zh": "寫一篇 120–160 字的英文記敘文：描述某晚停電時你家發生的事——大家一開始的反應、黑暗中你們做了什麼、電力恢復後你的感想。",
+   "en": "Write a 120–160 word narrative about a night of blackout at your home: the first reactions, what your family did in the dark, and how you felt when the power came back.",
+   "words": [
+    "the lights went out",
+    "flashlight",
+    "card game",
+    "without screens",
+    "almost forgotten"
+   ],
+   "patterns": [
+    "At eight o'clock, the lights suddenly ...",
+    "At first, everyone ...",
+    "Without any screens, we ...",
+    "When the power returned, ..."
+   ],
+   "sample": "At eight o'clock last Thursday, the lights in our building suddenly went out, and the whole street went dark with them. At first, everyone scrambled for phones, complaining that the homework site was down. Then Mom found two flashlights, and Dad pushed the sofa away to make a circle on the floor. Without any screens, we invented a card game using an old deck from the cupboard, kept score with a pencil, and laughed so hard that the neighbors knocked to complain. Grandma told a story about blackouts in her childhood, when radio was the only light at night. When the power returned at ten, nobody cheered. We quietly put the cards away, and Mom said that this kind of evening is an almost forgotten luxury. I turned off my TV on purpose and listened to the house settle.",
+   "note": "停電記敘文的高潮是「無電時反而變熱鬧」的對比；結尾讓主角主動關掉電器，把事件昇華為感想，是記敘文的加分段寫法。"
   }
  ],
  "high": [
@@ -4595,6 +5812,150 @@ var WRITING_EXTRA = {
    ],
    "sample": "Good morning, teachers, families, and my brave juniors. Standing here today, I remember sitting exactly where you are, thinking graduation speeches were boring. So I will keep this short and honest. First, talk to your teachers while you can. I skipped office hours for two years, and only in my final semester did I discover that my history teacher had lived through the events in our textbook. Ask now; the chance is closer than it looks. My second piece of advice is to keep one activity that has nothing to do with scores. I joined the hiking club on a whim, and it gave me friends, sunburns, and the confidence that tired legs can still climb. Finally, do not fear wrong choices. I chose the wrong elective, made mistakes on stage, and embarrassed myself many times; none of those regrets lasted, but the lessons did. Your journey here is ending, yet everything you practiced, courage included, will travel with you. Thank you, and good luck on your next mountain.",
    "note": "演講稿要有稱呼語與現場感；用三個具體故事包裝建議而非直接說教，結尾以祝福收場，溫暖又不落俗套。"
+  },
+  {
+   "title": "論說文：企業採用 AI 面試官的利與弊",
+   "target": [
+    140,
+    190
+   ],
+   "zh": "某科技公司用 AI 面試官先篩選求職者影片。寫一篇 140–190 字的英文論說文：說明一個好處、一個主要疑慮，並提出一個讓制度更可信的設計。",
+   "en": "Write a 140–190 word essay on a company using AI interviewers to screen video applications: one benefit, one main concern, and one design that would make the system more trustworthy.",
+   "words": [
+    "consistency",
+    "bias",
+    "appeal",
+    "a random audit",
+    "shortlist"
+   ],
+   "patterns": [
+    "Using AI to screen applicants offers ...",
+    "However, ...",
+    "To make the system more trustworthy, ...",
+    "What machines cannot judge is ..."
+   ],
+   "sample": "Using AI to screen applicants offers real consistency: the same questions are asked in the same way, and no one is rejected because the interviewer skipped lunch. For a company receiving ten thousand videos a month, a shortlist of fifty costs far less. However, my main concern is bias traveling silently inside the model. If past hires were mostly male engineers, the algorithm may learn a pattern nobody wrote, and the rejected applicant has no idea why. To make the system more trustworthy, I would build in a random audit: every week, a human panel re-watches a sample of rejected videos without knowing the AI score, and any disagreement reopens the case automatically. Applicants should also receive a short written reason and one chance to appeal directly to a person. What machines cannot judge is whether a nervous delivery in a debut interview hides an excellent future colleague, and that judgment must stay human.",
+   "note": "AI 制度文的說服力來自可執行的保護設計（random audit、書面理由、一次申訴）；好處與疑慮各一即可，重點是結尾要回歸「機器不能判斷什麼」這個人性化收束。"
+  },
+  {
+   "title": "回覆信：客戶抱怨產品延誤出貨",
+   "target": [
+    140,
+    190
+   ],
+   "zh": "你是主管，客戶來信抱怨訂單延誤十天且抱怨當晚無人回覆。寫一封 140–190 字的英文回覆信：道歉、說明原因與已採取的改善步驟、補償方案，並重新安排交期。",
+   "en": "Write a 140–190 word reply to a customer complaining about a ten-day delay and an unanswered phone call: apologize, explain the cause and the fixes already made, offer compensation, and give a new schedule.",
+   "words": [
+    "sincere apologies",
+    "the label line",
+    "a dedicated contact",
+    "10 percent",
+    "next Tuesday"
+   ],
+   "patterns": [
+    "Please accept our sincere apologies for ...",
+    "The delay was caused by ...",
+    "We have since ...",
+    "To make up for this, ..."
+   ],
+   "sample": "Dear Ms. Novak, Please accept our sincere apologies for the ten-day delay and, just as importantly, for the unanswered call on Monday evening. The delay was caused by a breakdown on our label line in mid-October; a replacement motor was on backorder, and production stopped for six days before we rerouted part of the order to a partner plant. We have since installed a spare motor and introduced a second daily maintenance check, so this failure mode is covered. To make up for this delay, we will deduct 10 percent from this invoice, and your account now has a dedicated contact who answers within four working hours. The revised shipment leaves our factory next Tuesday and reaches you by Thursday afternoon, with tracking sent automatically. We value the four years of trust between our companies, and we are committed to letting the next delivery demonstrate the standard you can expect. Sincerely, Daniel Wu, Operations Manager",
+   "note": "客服信四要素：道歉（含未回電的二重道歉）、誠實原因、已完成的改善、具體補償與新交期。要先講「已經做了什麼」再提補償，順序錯了會像推卸責任。"
+  },
+  {
+   "title": "調查結果報告：員工彈性工時試辦三個月",
+   "target": [
+    140,
+    190
+   ],
+   "zh": "你公司試辦三個月的彈性上下班。寫一篇 140–190 字的英文書面報告：說明試辦方式、兩項結果（含數字）、一個未解決的問題，以及你對是否全面推行的建議。",
+   "en": "Write a 140–190 word report on a three-month flexible-hours pilot: the method, two results with figures, one unsolved issue, and your recommendation on full rollout.",
+   "words": [
+    "90 staff",
+    "110 percent",
+    "a two-hour core",
+    "coordinating",
+    "roll out in stages"
+   ],
+   "patterns": [
+    "The pilot covered ...",
+    "During the trial, ...",
+    "The most notable result is ...",
+    "However, one issue remains: ..."
+   ],
+   "sample": "The pilot covered 90 staff from the design and finance departments, who were allowed to arrive between seven and ten, with a shared two-hour core from eleven to one. During the trial, both departments delivered their normal volume, and the design team finished 110 percent of their milestone, the first quarter above target in two years. Sick-day requests also fell by half, which suggests people used mornings to visit clinics instead of saving illness for weekends. However, one issue remains: coordinating reviews. When ten people hold ten different schedules, urgent cross-team decisions slow down, as the finance lead noted twice. My recommendation is therefore moderate: roll out in stages by department rather than at once, keep the two-hour core fixed, and measure cross-team response time for another quarter before the policy becomes permanent. Flexibility clearly raises output; our next task is to make sure it does not quietly tax coordination.",
+   "note": "書面報告公式：試辦方式 → 兩項數據結果 → 一個未解問題 → 分段推行建議。數字放句中當證據，結論用 moderate 而非全有全無，才像主管口吻。"
+  },
+  {
+   "title": "讀後論述：對〈城市不該只為開車的人設計〉一文回應",
+   "target": [
+    140,
+    190
+   ],
+   "zh": "閱讀一篇主張「城市應以行人與公車為優先」的專欄後，寫一篇 140–190 字的英文回應：先一句話表明立場，提出文章兩個有力論點，再補一個它沒有考慮的情況，最後給出你自己的城市設計原則。",
+   "en": "After reading a column arguing that cities should be designed for pedestrians and buses first, write a 140–190 word response: state your position in one sentence, give two strong points from the column, add one situation it does not consider, and finish with your own principle of city design.",
+   "words": [
+    "priority",
+    "walkability",
+    "the elderly",
+    "delivery trucks",
+    "a city for people"
+   ],
+   "patterns": [
+    "The columnist convincingly argues that ...",
+    "What the article overlooks is ...",
+    "In a well-designed street, ...",
+    "I therefore conclude that ..."
+   ],
+   "sample": "I agree with the columnist's core idea, though not every detail. The columnist convincingly argues that walking costs society nothing in roads and almost nothing in health, while every new parking space quietly raises both; the second strong point is the elderly, who own fewer cars than anyone yet need the street most. What the article overlooks is the delivery economy: a shop without a loading space, however walkable, still receives boxes by truck, and daytime double parking can erase the very safety the design creates. I therefore draft a simple principle for city design: a street succeeds when the most vulnerable person on it — a child, an eighty-year-old, a wheelchair user — can finish every errand without fear, and when parking, loading and driving are treated as the guests of that street, never the hosts. Roads are for people first; vehicles should earn their space by serving them.",
+   "note": "讀後論述的結構是「立場一句 → 肯定兩點 → 補一盲區 → 自訂原則」；文章 overlooks 段落最能展現批判閱讀，只同意不加評論不算回應。"
+  },
+  {
+   "title": "演講稿：向新進同仁說明公司的資安三原則",
+   "target": [
+    140,
+    190
+   ],
+   "zh": "你是資訊部門主管，將在公司訓練中用 140–190 字的英文向新進同仁說明三條資安原則（如密碼管理、附件與連結確認、設備報失流程），並說明違規的後果。",
+   "en": "As head of IT, write a 140–190 word speech for new employees explaining three security rules the company follows (password management, checking attachments and links, reporting lost devices) and the consequences of breaking them.",
+   "words": [
+    "the weakest link",
+    "double-check before clicking",
+    "report within one hour",
+    "access denied",
+    "protect our clients"
+   ],
+   "patterns": [
+    "Welcome to ...",
+    "Rule number one is ...",
+    "If you ever doubt ...",
+    "Failure to report may result in ..."
+   ],
+   "sample": "Welcome to our team. Before your first project, I need only five minutes of attention, because security fails at the weakest link, and the weakest link is usually a person in a hurry. Rule number one: our password manager, not your notebook, holds every password, and your master password must never travel by chat. Rule two: double-check before clicking; any unexpected attachment, even from a colleague you know, deserves one confirming message to the sender, because impersonation of internal addresses is now our most common attack. Rule three: if a laptop or phone is lost, report within one hour; remote lock works only if we know it happened. If a rule is broken by accident, tell us and nothing terrible follows; failure to report, however, may result in access restrictions and a formal review, because one silent morning can cost our clients their data. Protect our clients, and you protect your own work.",
+   "note": "演講稿要有 thread：開場勾注意力（五分鐘、weakest link）→ 三條規則各一 → 後果分級（無心之過安全網 vs 隱瞞有罰）→ 情感收尾。規則用 numbers 讀者好記。"
+  },
+  {
+   "title": "比較文：影片學習與文字學習的效果",
+   "target": [
+    140,
+    190
+   ],
+   "zh": "依你自身經驗與一項調查結果，寫一篇 140–190 字的英文比較文：比較用影片學習與用文字學習的不同效果，各舉一個適合的情境，並提出混合策略。",
+   "en": "Based on your own experience and a survey, compare studying through videos and through text: different effects, one suitable situation for each, and a mixed strategy in 140–190 words.",
+   "words": [
+    "pause and replay",
+    "concentration",
+    "memorize",
+    "skimming",
+    "the 30-minute rule"
+   ],
+   "patterns": [
+    "Videos shine in ... because ...",
+    "Text allows readers to ...",
+    "My survey of classmates showed ...",
+    "The best approach combines ..."
+   ],
+   "sample": "Videos shine in showing, not telling: my classmates and I learned deep-learning basics faster when the professor drew the network layer by layer, and the pause-and-replay function recreates a private teacher for free. Text allows readers to control speed and depth differently — I can skim a section I already know, stop at one paragraph and copy it three times, or check a definition in five seconds without rewinding. My survey of classmates showed why neither format wins alone: those who watched everything absorbed enthusiasm but memorized little, while those who read everything saved time but missed the intuition behind formulas. The best approach combines both, and mine has become a 30-minute rule: first a short video for the overall picture, then the corresponding chapter with exercises, because the hand that writes notes remembers what the eye alone forgets. Format is a tool; the sequence of tools is the real skill.",
+   "note": "比較文的表格化思考：影片的強項、文字的強項、各自的適用情境，再用調查數據或親身經驗支撐；混合策略讓結論跳出二元對立。"
   }
  ]
 };
