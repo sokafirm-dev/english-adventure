@@ -2016,6 +2016,7 @@ button.collect-face:hover{transform:translateY(-3px)}
           <button type="button" class="btn btn-teal" id="cta-daily">🎯 今日挑戰</button>
           <button type="button" class="btn btn-ghost" id="cta-guide">📖 使用說明</button>
           <a class="btn btn-line" href="https://line.me/R/ti/p/@778yqyna" target="_blank" rel="noopener" aria-label="加入 LINE 官方帳號 GEPT 英檢冒險學院好友">💬 加入 LINE 好友</a>
+          <button type="button" class="btn btn-coral" id="cta-share" aria-label="把 GEPT 英檢冒險學院分享給朋友">🔗 分享給朋友</button>
         </div>
       </div>
       <div class="mascot-zone">
@@ -11754,6 +11755,21 @@ $("cta-start").addEventListener("click", function(){
 });
 $("cta-daily").addEventListener("click", goDaily);
 $("daily-btn").addEventListener("click", goDaily);
+$("cta-share").addEventListener("click", function(){
+  var url = location.origin + location.pathname;
+  var data = { title: "GEPT 英檢冒險學院 🦉", text: "跟著貓頭鷹老師闖關學全民英檢、多益、劍橋 KET/PET/FCE，免費又有星星和證書！", url: url };
+  if (navigator.share) {
+    navigator.share(data).catch(function(){ /* 使用者取消不提示 */ });
+  } else if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(url).then(function(){
+      toast("✅ 網址已複製！貼到 LINE 群組或朋友對話就能分享 🎉");
+    }, function(){
+      window.prompt("請複製這個網址分享給朋友：", url);
+    });
+  } else {
+    window.prompt("請複製這個網址分享給朋友：", url);
+  }
+});
 function mascotTap(){
   say(ENCOURAGE[Math.floor(Math.random()*ENCOURAGE.length)]);
   chime(true);
