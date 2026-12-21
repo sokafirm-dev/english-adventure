@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<title>mobile probe</title>
+<style>
+  body{margin:0;font-family:sans-serif;background:#eee;display:flex;flex-direction:column;gap:12px;padding:12px}
+  #frame-wrap{width:375px;height:640px;border:3px dashed #333;overflow:hidden;flex:none}
+  iframe{width:100%;height:100%;border:0}
+  pre{white-space:pre-wrap;font-size:13px;margin:0}
+</style>
+</head>
+<body>
+<div id="frame-wrap">
+  <iframe id="f" src=""></iframe>
+</div>
+<pre id="out">loading...</pre>
+<pre id="out2"></pre>
+<script>
+(function(){
+  var cb = Date.now();
+  document.getElementById("f").src = "https://sokafirm-dev.github.io/english-adventure/index.html?probe=" + cb;
+  document.getElementById("f").addEventListener("load", function(){
+    var w = document.getElementById("f").contentWindow;
+    var d = w.document;
+    var out = {};
+    var tb = d.querySelector(".topbar");
+    var inr = d.querySelector(".topbar-in");
+    var sw = d.querySelector(".level-switch");
+    var el = d.getElementById("lv-elem");
+    var fce = d.getElementById("lv-fce");
+    var r = function(e){ return e ? e.getBoundingClientRect() : null; };
+    out.frameWidth = 375;
+    out.topbarHeight = tb ? Math.round(r(tb).height) : null;
+    out.topbarRows = inr ? Array.from(inr.children).map(function(c){ return c.id || c.className.split(" ")[0] + ":" + Math.round(r(c).top) + "-" + Math.round(r(c).bottom); }) : null;
+    out.switchRect = sw ? { w: Math.round(r(sw).width), h: Math.round(r(sw).height), scrollW: sw.scrollWidth, clientW: sw.clientWidth, scrollable: sw.scrollWidth > sw.clientWidth + 1 } : null;
+    out.lvElemRect = el ? { left: Math.round(r(el).left), right: Math.round(r(el).right), visibleInViewport: r(el).left >= 0 && r(el).right <= 375 } : null;
+    out.lvFceRect = fce ? { left: Math.round(r(fce).left), visibleInViewport: r(fce).right <= 375 } : null;
+    /* 模擬滑動到最右，看 FCE 可否進畫面 */
+    if (sw) { sw.scrollLeft = sw.scrollWidth; }
+    out.afterFullScroll = sw ? { scrollLeft: Math.round(sw.scrollLeft), fceVisible: r(fce).right <= 375 && r(fce).left >= 0, elemLeftAfter: Math.round(r(el).left) } : null;
+    if (sw) { sw.scrollLeft = 0; }
+    /* 量各區塊 scroll-margin-top 需求：跳到閱讀面板檢查是否被 topbar 蓋住 */
+    var probeIds = ["panel-reading", "panel-practice", "panel-map", "badges-section", "collection-section", "stats-section", "cert-section"];
+    out.sections = probeIds.map(function(id){
+      var sec = d.getElementById(id);
+      if (!sec) return id + ":null";
+      sec.scrollIntoView({ behavior: "instant", block: "start" });
+      var sr = r(sec);
+      return id + ":top=" + Math.round(sr.top) + (sr.top < 40 ? " UNDER-TOPBAR?" : " ok");
+    });
+    document.getElementById("out").textContent = JSON.stringify(out, null, 1);
+  });
+})();
+</script>
+</body>
+</html>
