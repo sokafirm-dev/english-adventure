@@ -14167,7 +14167,7 @@ if(wbDueList().length > 0){
 <script src="movie_library.js"></script>
 <script src="movie_section.js"></script>
 
-<!-- LINE 好友關卡（分享引導用：首次到訪顯示，加入好友後不再出現） -->
+<!-- LINE 好友關卡（分享引導用：首次到訪顯示，引導免費加入官方 LINE @778yqyna） -->
 <style>
   #line-gate{position:fixed;inset:0;z-index:99999;display:none;align-items:center;justify-content:center;background:linear-gradient(135deg,#1b2440 0%,#2b3a67 100%);padding:16px;}
   #line-gate .lg-card{background:#ffffff;border-radius:22px;padding:26px 22px 18px;max-width:430px;width:100%;text-align:center;box-shadow:0 12px 48px rgba(0,0,0,.4);font-family:"Noto Sans TC","Microsoft JhengHei",sans-serif;}
@@ -14178,108 +14178,37 @@ if(wbDueList().length > 0){
   #line-gate .lg-add{display:block;margin:12px auto 8px;padding:13px 20px;border-radius:12px;background:#06C755;color:#fff;font-size:16px;font-weight:800;text-decoration:none;box-shadow:0 4px 14px rgba(6,199,85,.35);}
   #line-gate .lg-ok{display:block;width:88%;margin:4px auto 0;padding:12px 18px;border-radius:12px;background:#3b5bdb;color:#fff;font-size:15px;font-weight:700;border:none;cursor:pointer;}
   #line-gate .lg-tiny{margin:12px 0 0;font-size:11px;color:#a7adba;line-height:1.6;}
-  #line-gate .lg-status{min-height:17px;margin:8px 0 0;font-size:12px;color:#5a6270;line-height:1.5;}
   #line-gate .lg-emoji{font-size:46px;line-height:1;}
 </style>
-<div id="line-gate" role="dialog" aria-label="好友護照驗證">
+<div id="line-gate" role="dialog" aria-label="免費加入官方 LINE 入場">
   <div class="lg-card">
     <div class="lg-emoji">🦉</div>
     <h2 class="lg-title">GEPT 英檢冒險學院</h2>
     <p class="lg-sub">全民英檢 ‧ 多益 TOEIC ‧ 劍橋英檢 ‧ 聽說讀寫一次學</p>
     <hr class="lg-line">
     <p class="lg-step">跟著貓頭鷹老師闖關學全民英檢、多益、劍橋 KET/PET/FCE，<br>免費又有星星和證書！</p>
-    <p class="lg-step">🎫 本校採「<b>LINE 好友護照</b>」入場：<br>用 LINE 登入驗證「真的加了好友」才放行，護照有效 <b>30 天</b></p>
-    <button class="lg-add" id="lg-verify" onclick="geptGateVerify()">🛂 驗證好友護照（用 LINE 登入）</button>
-    <a class="lg-ok" style="display:block;width:88%;margin:10px auto 0;padding:12px 18px;border-radius:12px;background:#f1f3f9;color:#3b5bdb;font-size:14px;font-weight:700;text-decoration:none;" id="lg-add" href="https://line.me/R/ti/p/@778yqyna">💬 還不是好友？直接加入 @778yqyna</a>
-    <p class="lg-status" id="lg-status">&nbsp;</p>
+    <p class="lg-step">🎫 本校採「<b>免費加入官方 LINE</b>」入場：<br>免費加入官方 LINE @778yqyna 好友，即可暢玩全部關卡，<br>還會隨時收到闖關活動與學習好康通知！</p>
+    <a class="lg-add" id="lg-add" href="https://line.me/R/ti/p/@778yqyna" target="_blank" rel="noopener">💬 免費加入官方 LINE @778yqyna</a>
+    <button class="lg-ok" id="lg-verify" onclick="geptGateUnlock()">🚀 進入開始學習（加入好友後可以看）</button>
     <p class="lg-tiny">© 2026 GEPT 英檢冒險學院 · 官方唯一發布：本網站與 LINE 官方帳號 @778yqyna</p>
   </div>
 </div>
 <script>
-/* ===== 好友護照（真驗證版）：LINE Login v2.1 + Apps Script 後端 ===== */
-var GEPT_GAS_URL = 'https://script.google.com/macros/s/AKfycbxKxRvVnJlY-odky9TWVqoVOlqhGQ1e4NCeeuNs6xVULIb95miS1D5MfINMuZTAeuMT/exec';
+/* ===== 入場引導（免驗證版）：首次到訪顯示，引導免費加入官方 LINE @778yqyna ===== */
 var GEPT_FRIEND_DAYS = 30;
 function geptGateEl(){ return document.getElementById('line-gate'); }
-function geptGateStatus(msg, bad){
-  var s = document.getElementById('lg-status');
-  if (s){ s.textContent = msg || '\u00A0'; s.style.color = bad ? '#e03131' : '#5a6270'; }
-}
 function geptPassOK(){
   try {
     var p = JSON.parse(localStorage.getItem('gept_friend_pass') || 'null');
     return !!(p && p.exp && p.exp > Date.now());
   } catch (e){ return false; }
 }
-function geptPassSave(){
+function geptGateUnlock(){
   try { localStorage.setItem('gept_friend_pass', JSON.stringify({ exp: Date.now() + GEPT_FRIEND_DAYS * 864e5 })); } catch (e) {}
-}
-function geptGateUnlock(){ geptPassSave(); var g = geptGateEl(); if (g) g.style.display = 'none'; }
-function geptGateLegacy(){ /* 後端尚未設定時的臨時通道（沿用軟關卡通行證） */
-  try { localStorage.setItem('gept_line_gate_ok', '1'); } catch (e) {}
   var g = geptGateEl(); if (g) g.style.display = 'none';
-}
-function geptGateRand(){
-  var a = new Uint8Array(10);
-  if (window.crypto && crypto.getRandomValues) crypto.getRandomValues(a);
-  else for (var i = 0; i < a.length; i++) a[i] = Math.floor(Math.random() * 256);
-  var s = '';
-  for (var j = 0; j < a.length; j++) s += ('0' + a[j].toString(16)).slice(-2);
-  return s + Date.now().toString(36);
-}
-function geptGateVerify(){
-  if (!GEPT_GAS_URL){ geptGateLegacy(); return; }
-  geptGateStatus('正在連線 LINE 護照辦公室…');
-  fetch(GEPT_GAS_URL + '?action=line_config').then(function(r){ return r.json(); }).then(function(d){
-    if (!d || !d.client_id){ throw new Error('not_configured'); }
-    var st = geptGateRand();
-    try { localStorage.setItem('gept_oauth_state', st); localStorage.setItem('gept_oauth_ts', String(Date.now())); } catch (e) {}
-    var uri = 'https://sokafirm-dev.github.io/english-adventure/';
-    location.href = 'https://access.line.me/oauth2/v2.1/authorize?response_type=code'
-      + '&client_id=' + encodeURIComponent(d.client_id)
-      + '&redirect_uri=' + encodeURIComponent(uri)
-      + '&scope=profile%20openid&state=' + encodeURIComponent(st)
-      + '&bot_prompt=aggressive';
-  }).catch(function(){
-    geptGateStatus('連線失敗，請再試一次；或先用下方按鈕加好友', true);
-  });
-}
-function geptGateReturn(qs){
-  var stSaved = null;
-  try { stSaved = localStorage.getItem('gept_oauth_state'); } catch (e) {}
-  try { history.replaceState(null, '', location.pathname); } catch (e) {}
-  if (!GEPT_GAS_URL){ geptGateStatus('護照系統還在設定中，本關暫時開放'); geptGateLegacy(); return; }
-  if (!qs.state || !stSaved || qs.state !== stSaved){
-    try { localStorage.removeItem('gept_oauth_state'); } catch (e) {}
-    geptGateStatus('驗證安全檢查未通過，請重新驗證', true);
-    return;
-  }
-  try { localStorage.removeItem('gept_oauth_state'); } catch (e) {}
-  geptGateStatus('正在查詢好友狀態…');
-  fetch(GEPT_GAS_URL + '?action=line_check&code=' + encodeURIComponent(qs.code)).then(function(r){ return r.json(); }).then(function(d){
-    if (d && d.ok && d.friendFlag){ geptGateStatus('✅ 好友護照驗證成功！'); geptGateUnlock(); return; }
-    if (d && d.ok && d.friendFlag === false){
-      geptGateStatus('您還不是 @778yqyna 的好友，請先用綠色按鈕加入好友，再重新驗證', true);
-      return;
-    }
-    if (d && d.error === 'not_configured'){ geptGateStatus('護照系統還在設定中，本關暫時開放'); geptGateLegacy(); return; }
-    geptGateStatus('驗證發生問題（' + ((d && d.error) || 'unknown') + '），請重新驗證', true);
-  }).catch(function(){
-    geptGateStatus('連線失敗，請重新驗證；或先用下方按鈕加好友', true);
-  });
 }
 (function(){
   var g = geptGateEl();
-  var qs = {};
-  var pr = location.search.replace(/^\?/, '').split('&');
-  for (var i = 0; i < pr.length; i++){
-    var kv = pr[i].split('=');
-    if (kv[0]) qs[kv[0]] = decodeURIComponent((kv[1] || '').replace(/\+/g, ' '));
-  }
-  if (qs.code && qs.code.length){
-    if (g) g.style.display = 'flex';
-    geptGateReturn(qs);
-    return;
-  }
   if (g && !geptPassOK()) g.style.display = 'flex';
 })();
 </script>
