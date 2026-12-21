@@ -114,6 +114,9 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--sun);outline-offset
 .btn-coral{background:linear-gradient(145deg,var(--coral),#f04e63)}
 .btn-ghost{background:var(--card);color:var(--teal-dark);border:2px solid var(--line);box-shadow:var(--shadow-sm)}
 .btn:disabled{opacity:.45;cursor:not-allowed;transform:none}
+/* LINE 官方帳號宣傳按鈕：a 版本去底線、複用按鈕外觀 */
+a.btn{text-decoration:none;display:inline-flex;align-items:center}
+.btn-line{background:linear-gradient(145deg,#3ee07e,#06c755);color:#fff}
 
 /* mascot */
 .mascot-zone{position:relative;display:flex;flex-direction:column;align-items:center}
@@ -2012,6 +2015,7 @@ button.collect-face:hover{transform:translateY(-3px)}
           <button type="button" class="btn btn-sun" id="cta-start">🗺️ 開始冒險</button>
           <button type="button" class="btn btn-teal" id="cta-daily">🎯 今日挑戰</button>
           <button type="button" class="btn btn-ghost" id="cta-guide">📖 使用說明</button>
+          <a class="btn btn-line" href="https://line.me/R/ti/p/@778yqyna" target="_blank" rel="noopener" aria-label="加入 LINE 官方帳號 GEPT 英檢冒險學院好友">💬 加入 LINE 好友</a>
         </div>
       </div>
       <div class="mascot-zone">
