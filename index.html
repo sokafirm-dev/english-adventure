@@ -1953,6 +1953,10 @@ button.collect-face:hover{transform:translateY(-3px)}
       <button type="button" id="lv-elem" class="active" aria-pressed="true">🌱 初級</button>
       <button type="button" id="lv-inter" aria-pressed="false">🚀 中級</button>
       <button type="button" id="lv-high" aria-pressed="false">🏆 中高級</button>
+      <button type="button" id="lv-toeic" aria-pressed="false" class="lv-exam">💼 多益</button>
+      <button type="button" id="lv-ket" aria-pressed="false" class="lv-exam">🌸 KET</button>
+      <button type="button" id="lv-pet" aria-pressed="false" class="lv-exam">🌊 PET</button>
+      <button type="button" id="lv-fce" aria-pressed="false" class="lv-exam">⛰️ FCE</button>
     </div>
     <div class="score-pills">
       <button type="button" class="pill streak-pill" id="streak-pill" title="每日打卡連續天數，點我看本週日曆" aria-label="每日打卡連續 0 天，查看打卡日曆"><span class="flame" aria-hidden="true">🔥</span><span id="streak-count">0</span><span class="streak-unit">天</span></button>
@@ -1984,7 +1988,7 @@ button.collect-face:hover{transform:translateY(-3px)}
       <div>
         <p class="en-title">GEPT ENGLISH ADVENTURE ACADEMY</p>
         <h1>跟著貓頭鷹老師，<br>闖關學好<span class="hl">全民英檢</span>！</h1>
-        <p class="lead">穿過單字森林、划過聽力湖泊、登上閱讀城堡，再到口說舞台開口說、寫作工坊動筆寫——七個關卡都有翻卡、聽力、選擇題、口說與寫作練習，單字森林裡有計時配對和拼字小遊戲、聽力湖泊還有聽音辨字挑戰。初級、中級、中高級三個程度任你切換，完成挑戰就收集星星與 XP，把英檢準備變成一場好玩的冒險。</p>
+        <p class="lead">穿過單字森林、划過聽力湖泊、登上閱讀城堡，再到口說舞台開口說、寫作工坊動筆寫——全民英檢三個程度有翻卡、聽力、閱讀文法、口說與寫作練習，單字森林裡有計時配對和拼字小遊戲、聽力湖泊還有聽音辨字挑戰；多益、劍橋 KET／PET／FCE 四個試場則專攻聽說讀寫四科商務與劍橋風格題。完成挑戰就收集星星與 XP，把英檢準備變成一場好玩的冒險。</p>
         <div class="hero-cta">
           <button type="button" class="btn btn-sun" id="cta-start">🗺️ 開始冒險</button>
           <button type="button" class="btn btn-teal" id="cta-daily">🎯 今日挑戰</button>
@@ -2105,7 +2109,7 @@ button.collect-face:hover{transform:translateY(-3px)}
         <div class="stat"><b id="stat-stars">0</b><span>⭐ 收集星星</span></div>
         <div class="stat"><b id="stat-xp">0</b><span>⚡ 經驗值 XP</span></div>
       </div>
-      <p class="progress-storage-note">📚 題庫已加倍擴充：每級聽力 80 題、閱讀 130 題、文法 40 題（維持原量）、口說／寫作各 32 題，每級題目合計 314 題；三級題庫共 942 題（加上翻卡單字，每級 410 個練習項目）。完成度依目前題庫計算（百分比可能比之前低），已解鎖的徽章不會被收回。</p>
+      <p class="progress-storage-note">📚 題庫已加倍擴充：每級聽力 80 題、閱讀 130 題、文法 40 題（維持原量）、口說／寫作各 32 題，每級題目合計 314 題；三級題庫共 942 題（加上翻卡單字，每級 410 個練習項目）。新加入多益試場（聽說讀寫共 54 題）與劍橋 KET／PET／FCE 試場（每級聽說讀寫共 32 題），全站七關合計 1,092 題、1,380 個練習項目。完成度依目前題庫計算（百分比可能比之前低），已解鎖的徽章不會被收回。</p>
       <p class="progress-storage-note" id="progress-storage-note" hidden></p>
       <div class="badge-entry">
         <span id="badge-entry-text">🏅 <b>成就徽章牆</b>：完成練習收集徽章，銅、銀、金三個等級等你挑戰！</span>
@@ -2217,6 +2221,10 @@ button.collect-face:hover{transform:translateY(-3px)}
           <button type="button" data-cert-view="elem" aria-pressed="false">🌱 初級 <span class="cert-view-pct" id="cert-pct-elem">0%</span></button>
           <button type="button" data-cert-view="inter" aria-pressed="false">🚀 中級 <span class="cert-view-pct" id="cert-pct-inter">0%</span></button>
           <button type="button" data-cert-view="high" aria-pressed="false">🏆 中高級 <span class="cert-view-pct" id="cert-pct-high">0%</span></button>
+          <button type="button" data-cert-view="toeic" aria-pressed="false">💼 多益 <span class="cert-view-pct" id="cert-pct-toeic">0%</span></button>
+          <button type="button" data-cert-view="ket" aria-pressed="false">🌸 KET <span class="cert-view-pct" id="cert-pct-ket">0%</span></button>
+          <button type="button" data-cert-view="pet" aria-pressed="false">🌊 PET <span class="cert-view-pct" id="cert-pct-pet">0%</span></button>
+          <button type="button" data-cert-view="fce" aria-pressed="false">⛰️ FCE <span class="cert-view-pct" id="cert-pct-fce">0%</span></button>
         </div>
         <div class="cert-name-row">
           <label for="cert-name">學習者姓名</label>
@@ -2263,7 +2271,7 @@ button.collect-face:hover{transform:translateY(-3px)}
           <div id="stats-skills"></div>
         </div>
         <div class="stats-panel">
-          <h3>🪜 三個程度完成度</h3>
+          <h3>🪜 各關卡完成度</h3>
           <div id="stats-levels"></div>
         </div>
         <div class="stats-panel stats-wide">
@@ -2505,13 +2513,13 @@ button.collect-face:hover{transform:translateY(-3px)}
       <p>第一次來先看這裡：怎麼選程度、每天怎麼練、每個功能在哪裡</p>
     </div>
     <div class="card guide-card" id="guide-card">
-      <p class="guide-intro">歡迎來到<b>英檢冒險學院</b>！這是為全民英檢（GEPT）初級、中級、中高級準備的闖關練習網站：<b>不用登入、不用註冊</b>，打開就能開始。完成練習收集星星 ⭐ 和經驗值 XP，答錯的題目會自動收進錯題本、依間隔複習排程提醒你，還有徽章、單字收藏卡和完成證書等你收集。下面 9 個章節把所有玩法一次說清楚，每個功能旁都有「前往」按鈕，點了直接帶你過去，不用自己找。</p>
+      <p class="guide-intro">歡迎來到<b>英檢冒險學院</b>！這是為全民英檢（GEPT）初級、中級、中高級，以及多益（TOEIC）、劍橋英檢 KET／PET／FCE 準備的闖關練習網站：<b>不用登入、不用註冊</b>，打開就能開始。完成練習收集星星 ⭐ 和經驗值 XP，答錯的題目會自動收進錯題本、依間隔複習排程提醒你，還有徽章、單字收藏卡和完成證書等你收集。下面 9 個章節把所有玩法一次說清楚，每個功能旁都有「前往」按鈕，點了直接帶你過去，不用自己找。</p>
       <ul class="guide-facts" aria-label="網站內容一覽">
         <li>🗺️ <b>7</b> 個關卡</li>
         <li>🎮 <b>3</b> 個小遊戲</li>
-        <li>📚 每級 <b>410</b> 個練習項目（含單字翻卡）</li>
-        <li>🌈 三級共 <b>1,230</b> 項</li>
-        <li>🏅 <b>43</b> 枚成就徽章</li>
+        <li>📚 英檢每級 <b>410</b> 個練習項目（含單字翻卡）</li>
+        <li>🌈 七關共 <b>1,380</b> 項</li>
+        <li>🏅 <b>51</b> 枚成就徽章</li>
         <li>🃏 <b>288</b> 張單字收藏卡</li>
       </ul>
       <div class="guide-actions">
@@ -2523,7 +2531,7 @@ button.collect-face:hover{transform:translateY(-3px)}
       <ul class="guide-toc" aria-label="使用說明目錄">
         <li><a href="#guide-ch1" data-guide-toc="guide-ch1">1 快速開始</a></li>
         <li><a href="#guide-ch2" data-guide-toc="guide-ch2">2 每日流程</a></li>
-        <li><a href="#guide-ch3" data-guide-toc="guide-ch3">3 七大關卡</a></li>
+        <li><a href="#guide-ch3" data-guide-toc="guide-ch3">3 七大關卡（英檢＋多益＋劍橋）</a></li>
         <li><a href="#guide-ch4" data-guide-toc="guide-ch4">4 三個小遊戲</a></li>
         <li><a href="#guide-ch5" data-guide-toc="guide-ch5">5 錯題本複習</a></li>
         <li><a href="#guide-ch6" data-guide-toc="guide-ch6">6 打卡與獎勵</a></li>
@@ -2537,7 +2545,7 @@ button.collect-face:hover{transform:translateY(-3px)}
         <div class="guide-ch-body">
           <p><b>不用登入。</b>打開網站就能練習，星星、XP、完成進度、錯題本、打卡等紀錄會<b>自動保存在這個瀏覽器裡</b>，重新整理或關閉再打開都不會消失。換手機、換電腦時怎麼把紀錄帶過去，看第 7 章。</p>
           <h4>程度怎麼選？</h4>
-          <p>用最上方頂欄的「🌱 初級／🚀 中級／🏆 中高級」切換，三個程度的題目和進度<b>分開計算</b>，隨時切換都不會遺失。</p>
+          <p>用最上方頂欄切換：前三顆是「🌱 初級／🚀 中級／🏆 中高級」（全民英檢 GEPT），後四顆是「💼 多益／🌸 KET／🌊 PET／⛰️ FCE」（多益與劍橋試場）。七個關卡的題目和進度<b>分開計算</b>，隨時切換都不會遺失。</p>
           <div class="guide-table-wrap">
             <table class="guide-table">
               <thead><tr><th>程度</th><th>適合誰</th><th>內容主題</th></tr></thead>
@@ -2545,12 +2553,17 @@ button.collect-face:hover{transform:translateY(-3px)}
                 <tr><td><b>🌱 初級</b></td><td>國中程度、剛開始準備英檢</td><td>食衣住行、學校、家庭、天氣等日常生活</td></tr>
                 <tr><td><b>🚀 中級</b></td><td>高中程度、想挑戰進階英檢</td><td>環境、科技、健康、社會議題；完成式、被動語態、關係子句</td></tr>
                 <tr><td><b>🏆 中高級</b></td><td>大學程度、準備升學或職場英文（約 CEFR B2）</td><td>學術與職場議題；假設語氣、分詞構句、倒裝句</td></tr>
+                <tr><td><b>💼 多益試場</b></td><td>準備多益（TOEIC）、或想用商務情境練英文</td><td>辦公室、會議、電話、出差等淺顯商務情境的聽說讀寫</td></tr>
+                <tr><td><b>🌸 KET 試場</b></td><td>劍橋初級（約 CEFR A2）</td><td>日常生活簡單對話、短文、便條與郵件</td></tr>
+                <tr><td><b>🌊 PET 試場</b></td><td>劍橋中級（約 CEFR B1）</td><td>較長的日常與校園生活對話和文章</td></tr>
+                <tr><td><b>⛰️ FCE 試場</b></td><td>劍橋中高級（約 CEFR B2）</td><td>觀點文章、意見表達、較抽象的主題</td></tr>
               </tbody>
             </table>
           </div>
           <p class="guide-tip">💡 不確定選哪一級，先從<b>初級</b>開始：單字大多認識、答題很順，就往上切一級；覺得吃力就退回來，完全沒關係，進度都保留著。</p>
           <h4>每一級有多少練習？</h4>
-          <p>每個程度都有 <b>96 個單字</b>翻卡、<b>聽力 80 題</b>、<b>閱讀 130 題</b>、<b>文法 40 題</b>（維持原量）、<b>口說／寫作各 32 題</b>，合計 <b>410 個練習項目</b>；三級加起來共 <b>1,230 項</b>（單以題目計，三級合計 <b>942 題</b>）。這次加倍的是聽力、閱讀、口說、寫作四種題型，文法維持原量。進度卡的完成度就是用各級目前的題庫總數當分母計算（模擬挑戰是額外挑戰，不計入）。</p>
+          <p>全民英檢的每個程度都有 <b>96 個單字</b>翻卡、<b>聽力 80 題</b>、<b>閱讀 130 題</b>、<b>文法 40 題</b>（維持原量）、<b>口說／寫作各 32 題</b>，合計 <b>410 個練習項目</b>；三級加起來共 <b>1,230 項</b>（單以題目計，三級合計 <b>942 題</b>）。這次加倍的是聽力、閱讀、口說、寫作四種題型，文法維持原量。</p>
+          <p>多益試場是<b>聽力 20、閱讀 20、口說 8、寫作 6，共 54 題</b>的商務情境題；劍橋試場每級是<b>聽力 10、閱讀 10、口說 6、寫作 6，共 32 題</b>，貼近劍橋真題風格（考試級關卡沒有單字翻卡與文法題，打開會看到灰色提示，照著切回去就能練滿）。七關合計 <b>1,380 個練習項目</b>。進度卡的完成度就是用目前關卡的題庫總數當分母計算（模擬挑戰是額外挑戰，不計入）。</p>
           <h4>星星和 XP 怎麼拿？</h4>
           <ul>
             <li>標記學會一個單字：<b>+10 XP、1 顆星</b></li>
@@ -2591,7 +2604,7 @@ button.collect-face:hover{transform:translateY(-3px)}
       <details class="guide-ch" id="guide-ch3">
         <summary><span class="guide-ch-num" aria-hidden="true">3</span>🗺️ 七大關卡：每一關怎麼玩</summary>
         <div class="guide-ch-body">
-          <p>冒險地圖和練習場分頁都有七個關卡，點任一關就進入。題目都依目前程度（初級／中級／中高級）出題，每關下方也會顯示完成進度。</p>
+          <p>冒險地圖和練習場分頁都有七個關卡（英檢三級＋多益＋劍橋三級），點任一關就進入。題目都依目前關卡出題，每關下方也會顯示完成進度。多益與劍橋試場以聽說讀寫四科為主，沒有單字翻卡和文法題，其他玩法和英檢關卡相同。</p>
           <h4>🌲 單字森林（96 個單字翻卡）</h4>
           <p>點卡片翻面看中文意思和例句，按「🔊 發音」聽單字、「🔊 唸例句」聽整句；用上一張／下一張或下方數字圓點跳卡。學會了按「<b>✓ 我學會了</b>」，拿到 +10 XP、1 顆星，並解鎖這張單字的收藏卡 🃏。之後想再複習可以取消標記（收藏卡和已領獎勵都會保留，不重複計分）。這一關往下捲還有<b>單字配對</b>和<b>拼字</b>小遊戲。</p>
           <div class="guide-go-row"><button type="button" class="guide-go" data-guide-stage="vocab">🌲 前往單字森林</button></div>
@@ -2681,17 +2694,17 @@ button.collect-face:hover{transform:translateY(-3px)}
           <h4>🔥 每日打卡</h4>
           <p>完成任一練習就自動打卡（答一題、學會一單字、玩一局遊戲、複習一錯題、完成口說寫作、完成今日或模擬挑戰都算），同一天只算一次。打卡區顯示<b>連續天數</b>、本週日曆、累計天數、歷史最長連續和<b>今日目標圓環</b>（5 個活動）；連續 3／7／14／30 天有里程碑徽章。頂欄的火焰數字點下去也會跳到打卡區。</p>
           <div class="guide-go-row"><button type="button" class="guide-go" data-guide-go="streak-section">🔥 前往每日打卡</button></div>
-          <h4>🏅 成就徽章牆（43 枚）</h4>
-          <p>共 <b>43 枚徽章、9 大分類</b>（學習里程碑、單字、聽力、閱讀文法、口說寫作、堅持、挑戰、錯題本、程度完成），分銅／銀／金三級。已解鎖的是彩色徽章加解鎖日期；未解鎖顯示達成條件和進度條（例如 12／30），牆頂還會提示「最接近解鎖」的是哪一枚。可以依分類和解鎖狀態篩選，點任一枚看詳細說明；新解鎖時會跳出慶祝卡。頂欄「🏅 徽章」隨時可進。</p>
+          <h4>🏅 成就徽章牆（51 枚）</h4>
+          <p>共 <b>51 枚徽章、9 大分類</b>（學習里程碑、單字、聽力、閱讀文法、口說寫作、堅持、挑戰、錯題本、程度完成），分銅／銀／金三級。GEPT 三級之外，多益、KET、PET、FCE 四個試場各有一枚「半程」銅徽章與一枚「完成」金徽章。已解鎖的是彩色徽章加解鎖日期；未解鎖顯示達成條件和進度條（例如 12／30），牆頂還會提示「最接近解鎖」的是哪一枚。可以依分類和解鎖狀態篩選，點任一枚看詳細說明；新解鎖時會跳出慶祝卡。頂欄「🏅 徽章」隨時可進。</p>
           <div class="guide-go-row"><button type="button" class="guide-go" data-guide-go="badges-section">🏅 前往成就徽章牆</button></div>
           <h4>🃏 單字收藏冊</h4>
-          <p>三級的每個單字各有一張收藏卡，依單字難度（長度）分為<b>普通、稀有、傳說</b>三種稀有度（金色邊框會閃光，越長越難的字越稀有）。標記學會單字，或在配對／聽音／拼字遊戲答對那個字，就解鎖它的卡；取消「學會」標記也不會收回。點卡翻面看中文、例句和發音；未收藏的是剪影卡，點一下跳去學那個單字。可以依程度、稀有度、收藏狀態篩選，也能中英文搜尋。收藏滿 72 張解鎖「🎴 單字收藏家」徽章。</p>
+          <p>全民英檢三級的每個單字各有一張收藏卡，依單字難度（長度）分為<b>普通、稀有、傳說</b>三種稀有度（金色邊框會閃光，越長越難的字越稀有）。標記學會單字，或在配對／聽音／拼字遊戲答對那個字，就解鎖它的卡；取消「學會」標記也不會收回。多益與劍橋試場沒有單字卡，可以直接收藏 GEPT 三級的卡。點卡翻面看中文、例句和發音；未收藏的是剪影卡，點一下跳去學那個單字。可以依程度、稀有度、收藏狀態篩選，也能中英文搜尋。收藏滿 72 張解鎖「🎴 單字收藏家」徽章。</p>
           <div class="guide-go-row"><button type="button" class="guide-go" data-guide-go="collection-section">🃏 前往單字收藏冊</button></div>
           <h4>🎓 完成證書</h4>
           <p>依目前進度即時產生：填上學習者姓名（和學習報告共用、會記住），證書自動帶入完成度、已學單字、答對率、星星／XP、徽章數、連續打卡和模擬挑戰最佳，還有 Professor Hoot 簽名和學院印章。<b>稱號隨完成度升級</b>：英語小探險家 → 英語小高手（25%）→ 英語探險家（50%）→ 英語大師（80%，同時升級<b>金色結業證書</b>）→ 英語博士（100%）。也可以切換看單一程度的證書，還沒完成會顯示進度版並註明還差幾項。可以下載證書檔列印或存 PDF，也能複製分享文案貼到 LINE。</p>
           <div class="guide-go-row"><button type="button" class="guide-go" data-guide-go="cert-section">🎓 前往完成證書</button></div>
           <h4>📊 學習統計與匯出學習報告</h4>
-          <p>統計區看冒險足跡：總覽數字和學習建議、<b>近 7／30 天活動量</b>、各技能表現、三個程度完成度、錯題分布、近 12 週打卡熱力圖。下方「<b>匯出學習報告</b>」可以選本週／本月／全部，產生一份漂亮報告：可下載列印或存 PDF、複製文字摘要傳給家人老師，或下載學習明細 CSV。姓名和證書共用，填一次就好。</p>
+          <p>統計區看冒險足跡：總覽數字和學習建議、<b>近 7／30 天活動量</b>、各技能表現、七個關卡完成度、錯題分布、近 12 週打卡熱力圖。下方「<b>匯出學習報告</b>」可以選本週／本月／全部，產生一份漂亮報告：可下載列印或存 PDF、複製文字摘要傳給家人老師，或下載學習明細 CSV。姓名和證書共用，填一次就好。</p>
           <div class="guide-go-row">
             <button type="button" class="guide-go" data-guide-go="stats-section">📊 前往學習統計</button>
             <button type="button" class="guide-go" data-guide-go="report">📄 直接開啟學習報告</button>
@@ -2703,7 +2716,7 @@ button.collect-face:hover{transform:translateY(-3px)}
       <details class="guide-ch" id="guide-ch7">
         <summary><span class="guide-ch-num" aria-hidden="true">7</span>💾 紀錄保存與換裝置：備份、匯入與重置</summary>
         <div class="guide-ch-body">
-          <p>所有紀錄（星星、XP、三級完成狀態、錯題本與排程、打卡、統計、徽章、收藏卡、寫作草稿、遊戲最佳紀錄、報告姓名）都<b>自動保存在這個瀏覽器裡</b>，重新整理、關閉再打開都不會消失，也不用登入。相對地，紀錄跟著「這台裝置的這個瀏覽器」走：換手機、換電腦或換瀏覽器時，要用備份搬過去。</p>
+          <p>所有紀錄（星星、XP、七關完成狀態、錯題本與排程、打卡、統計、徽章、收藏卡、寫作草稿、遊戲最佳紀錄、報告姓名）都<b>自動保存在這個瀏覽器裡</b>，重新整理、關閉再打開都不會消失，也不用登入。相對地，紀錄跟著「這台裝置的這個瀏覽器」走：換手機、換電腦或換瀏覽器時，要用備份搬過去。</p>
           <h4>換裝置：匯出 → 匯入</h4>
           <ol>
             <li>在舊裝置打開「📊 學習統計」下方的「💾 進度保存與備份」，按「<b>⬇️ 匯出進度備份</b>」，下載一份 JSON 備份檔。</li>
@@ -2712,7 +2725,7 @@ button.collect-face:hover{transform:translateY(-3px)}
           </ol>
           <p>備份包含進度與上述全部紀錄；備份裡沒有的項目會保留新裝置目前的紀錄。建議換裝置前、或每隔一段時間就匯出一份留著。</p>
           <h4>重置進度</h4>
-          <p>同一個位置的「<b>重置進度</b>」預設只清除整體進度（星星、XP、三級完成狀態、模擬最佳、每日挑戰）；錯題本、打卡、統計、徽章、收藏卡、遊戲最佳紀錄、寫作草稿可以<b>逐項勾選</b>要不要一起清，全部勾選就是全部清除，會再確認一次。報告姓名會保留。<b>清除後無法復原</b>，重置前建議先匯出備份。</p>
+          <p>同一個位置的「<b>重置進度</b>」預設只清除整體進度（星星、XP、七關完成狀態、模擬最佳、每日挑戰）；錯題本、打卡、統計、徽章、收藏卡、遊戲最佳紀錄、寫作草稿可以<b>逐項勾選</b>要不要一起清，全部勾選就是全部清除，會再確認一次。報告姓名會保留。<b>清除後無法復原</b>，重置前建議先匯出備份。</p>
           <p class="guide-warn">⚠️ <b>無痕／私密瀏覽模式</b>下，瀏覽器可能不保存紀錄，關閉視窗後進度就會消失；清除瀏覽器網站資料也會一併清掉紀錄。長期練習請用一般瀏覽模式，並定期匯出備份。</p>
           <div class="guide-go-row"><button type="button" class="guide-go" data-guide-go="progress-manage">💾 前往進度保存與備份</button></div>
         </div>
@@ -2723,7 +2736,7 @@ button.collect-face:hover{transform:translateY(-3px)}
         <div class="guide-ch-body">
           <p>這個網站不用帳號、不用付費，孩子打開就能練；紀錄存在使用的裝置瀏覽器裡，不會上傳到任何地方。想了解學習狀況，不用盯著畫面看，有三個好用的入口：</p>
           <ul>
-            <li><b>📄 學習報告</b>（統計區下方「匯出學習報告」）：選本週／本月／全部，看活動量、答對率、各技能表現、三級完成度、錯題狀況、徽章和「下一步建議」。可以下載列印、存 PDF，或複製文字摘要傳 LINE，適合每週固定看一次。</li>
+            <li><b>📄 學習報告</b>（統計區下方「匯出學習報告」）：選本週／本月／全部，看活動量、答對率、各技能表現、七關完成度、錯題狀況、徽章和「下一步建議」。可以下載列印、存 PDF，或複製文字摘要傳 LINE，適合每週固定看一次。</li>
             <li><b>🎓 完成證書</b>：完成度、稱號、星星／XP、連續打卡一目了然；80% 升級金色結業證書，是很好的階段獎勵，可以下載列印貼在牆上。</li>
             <li><b>📊 學習統計與 🔥 打卡熱力圖</b>：看練習頻率是否穩定、哪個技能最弱（答對率最低的通常就是下一步加強重點）。</li>
           </ul>
@@ -2777,7 +2790,7 @@ button.collect-face:hover{transform:translateY(-3px)}
   <section aria-labelledby="levels-h" id="levels-section">
     <div class="sec-head">
       <h2 id="levels-h">📚 GEPT 程度說明</h2>
-      <p>全民英檢（GEPT）由財團法人語言訓練測驗中心辦理</p>
+      <p>全民英檢（GEPT）由財團法人語言訓練測驗中心辦理；另外也提供多益與劍橋 KET／PET／FCE 試場關卡，說明見底下補充卡片</p>
     </div>
     <div class="level-grid">
       <div class="card level-card elem">
@@ -2818,6 +2831,20 @@ button.collect-face:hover{transform:translateY(-3px)}
           <li>適合大學程度、準備升學或職場英文的你</li>
         </ul>
         <button type="button" class="btn btn-sun" data-goto-level="high">練習中高級題目</button>
+      </div>
+      <div class="card level-card exam-info" style="grid-column:1 / -1">
+        <h3>💼🌸🌊⛰️ 多益與劍橋試場（聽說讀寫四科）</h3>
+        <ul>
+          <li><b>💼 多益試場（TOEIC）</b>：聽力 20、閱讀 20、口說 8、寫作 6，共 54 題，辦公室、會議、電話、出差等淺顯商務情境，題風貼近多益但用字簡單</li>
+          <li><b>🌸 KET 試場（約 CEFR A2）</b>：聽說讀寫共 32 題，簡單日常對話、便條與短文的劍橋風格題</li>
+          <li><b>🌊 PET 試場（約 CEFR B1）</b>：聽說讀寫共 32 題，較長的日常與校園生活題材</li>
+          <li><b>⛰️ FCE 試場（約 CEFR B2）</b>：聽說讀寫共 32 題，觀點文章與意見表達等較抽象主題</li>
+          <li>試場關卡沒有單字翻卡與文法題，星星、XP、錯題本、徽章和證書照常累積；想在 GEPT 找到對應程度就按上面的規則切換</li>
+        </ul>
+        <button type="button" class="btn btn-teal" data-goto-level="toeic">先試多益試場</button>
+        <button type="button" class="btn btn-teal" data-goto-level="ket">先試 KET</button>
+        <button type="button" class="btn btn-coral" data-goto-level="pet">先試 PET</button>
+        <button type="button" class="btn btn-sun" data-goto-level="fce">先試 FCE</button>
       </div>
     </div>
   </section>
@@ -2920,6 +2947,7 @@ button.collect-face:hover{transform:translateY(-3px)}
 <script src="data_vocab10k.js"></script>
 <script src="data_extra3.js"></script>
 <script src="data_quiz_extra.js"></script>
+<script src="data_exam_extra.js"></script>
 <script>
 "use strict";
 /* ================= DATA ================= */
@@ -6784,8 +6812,14 @@ var DATA_EXTRA = {
     ]
   }
 };
+var ALL_LEVELS = ["elem", "inter", "high", "toeic", "ket", "pet", "fce"];
+/* 考試試場（多益／劍橋）級別殼：單字與文法題來自 GEPT 三級，考試級以聽說讀寫為主，故 vocab/grammar 為空 */
+DATA["toeic"] = { name: "多益試場", en: "TOEIC", vocab: [], listening: [], reading: [], grammar: [] };
+DATA["ket"] = { name: "劍橋 KET", en: "Cambridge A2 Key", vocab: [], listening: [], reading: [], grammar: [] };
+DATA["pet"] = { name: "劍橋 PET", en: "Cambridge B1 Preliminary", vocab: [], listening: [], reading: [], grammar: [] };
+DATA["fce"] = { name: "劍橋 FCE", en: "Cambridge B2 First", vocab: [], listening: [], reading: [], grammar: [] };
 (function () {
-  ["elem", "inter", "high"].forEach(function (lv) {
+  ALL_LEVELS.forEach(function (lv) {
     if (!DATA[lv]) return;
     ["vocab", "listening", "reading", "grammar"].forEach(function (k) {
       if (Array.isArray(DATA[lv][k]) && Array.isArray(DATA_EXTRA[lv][k]))
@@ -6796,6 +6830,9 @@ var DATA_EXTRA = {
         DATA[lv][k] = DATA[lv][k].concat(DATA_EXTRA3[lv][k]);
       if (typeof QUIZ_EXTRA !== "undefined" && Array.isArray(DATA[lv][k]) && Array.isArray(QUIZ_EXTRA[lv] && QUIZ_EXTRA[lv][k]))
         DATA[lv][k] = DATA[lv][k].concat(QUIZ_EXTRA[lv][k]);
+      /* 考試外掛題庫（data_exam_extra.js）：多益／劍橋的聽讀題 */
+      if (typeof EXAM_EXTRA !== "undefined" && Array.isArray(DATA[lv][k]) && Array.isArray(EXAM_EXTRA[lv] && EXAM_EXTRA[lv][k]))
+        DATA[lv][k] = DATA[lv][k].concat(EXAM_EXTRA[lv][k]);
     });
   });
 })();
@@ -6876,6 +6913,14 @@ var BADGES = [
   {id:"inter100",cat:"level", tier:"silver", icon:"🛰️", name:"中級完成",   desc:"中級完成度達 100%",      metric:"interPct", target:100, unit:"%"},
   {id:"high50",  cat:"level", tier:"bronze", icon:"🔭", name:"中高級半程", desc:"中高級完成度達 50%",     metric:"highPct",  target:50,  unit:"%"},
   {id:"high100", cat:"level", tier:"gold",   icon:"🎖️", name:"中高級完成", desc:"中高級完成度達 100%",    metric:"highPct",  target:100, unit:"%"},
+  {id:"toeic50",  cat:"level", tier:"bronze", icon:"💼", name:"多益半程",   desc:"多益試場完成度達 50%",   metric:"toeicPct", target:50,  unit:"%"},
+  {id:"toeic100", cat:"level", tier:"gold",   icon:"🧳", name:"多益完成",   desc:"多益試場完成度達 100%",  metric:"toeicPct", target:100, unit:"%"},
+  {id:"ket50",  cat:"level", tier:"bronze", icon:"🌸", name:"KET半程",    desc:"劍橋 KET 完成度達 50%",  metric:"ketPct",   target:50,  unit:"%"},
+  {id:"ket100", cat:"level", tier:"silver", icon:"🗝️", name:"KET完成",    desc:"劍橋 KET 完成度達 100%", metric:"ketPct",   target:100, unit:"%"},
+  {id:"pet50",  cat:"level", tier:"bronze", icon:"🌊", name:"PET半程",    desc:"劍橋 PET 完成度達 50%",  metric:"petPct",   target:50,  unit:"%"},
+  {id:"pet100", cat:"level", tier:"silver", icon:"🐳", name:"PET完成",    desc:"劍橋 PET 完成度達 100%", metric:"petPct",   target:100, unit:"%"},
+  {id:"fce50",  cat:"level", tier:"bronze", icon:"⛰️", name:"FCE半程",    desc:"劍橋 FCE 完成度達 50%",  metric:"fcePct",   target:50,  unit:"%"},
+  {id:"fce100", cat:"level", tier:"gold",   icon:"🏔️", name:"FCE完成",    desc:"劍橋 FCE 完成度達 100%", metric:"fcePct",   target:100, unit:"%"},
   {id:"master",  cat:"level", tier:"gold",   icon:"👑", name:"冒險大師",   desc:"任一級完成度達 70%",     metric:"masterPct",target:70,  unit:"%"}
 ];
 var ENCOURAGE = [
@@ -6888,11 +6933,14 @@ function freshLevel(){ return { learned:{}, learnedAwarded:{}, correct:{}, speak
   quizIndex:{listening:0,reading:0,grammar:0}, quizDone:{listening:false,reading:false,grammar:false} }; }
 var state = {
   level:"elem", xp:0, stars:0, totalCorrect:0, dailyClaimed:false, dailyClaimedDate:"",
-  per:{ elem:freshLevel(), inter:freshLevel(), high:freshLevel() },
+  per: ALL_LEVELS.reduce(function(o, k){ o[k] = freshLevel(); return o; }, {}),
   activeStage:"vocab"
 };
 var reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 function L(){ return DATA[state.level]; }
+/* 考試試場（多益／劍橋）沒有單字卡與文法關，單字相關畫面要顯示友善說明 */
+function isExamLevel(lv){ lv = lv || state.level; return ALL_LEVELS.indexOf(lv) >= 3; }
+function hasVocab(lv){ var d = DATA[lv || state.level]; return !!(d && d.vocab && d.vocab.length); }
 function P(){ return state.per[state.level]; }
 function $(id){ return document.getElementById(id); }
 
@@ -6938,7 +6986,7 @@ function progClampIndex(v, max){
 /* 驗證並清理一份進度資料（還原與匯入共用）；格式不符回傳 null */
 function sanitizeProgress(raw){
   if(!raw || typeof raw !== "object" || Array.isArray(raw) || raw.v !== 1) return null;
-  var levels = ["elem", "inter", "high"];
+  var levels = (typeof ALL_LEVELS !== "undefined") ? ALL_LEVELS : ["elem", "inter", "high"];
   var stageIds = STAGES.map(function(s){ return s.id; });
   var out = { v:1,
     level: levels.indexOf(raw.level) >= 0 ? raw.level : "elem",
@@ -6946,7 +6994,9 @@ function sanitizeProgress(raw){
     xp: progNum(raw.xp), stars: progNum(raw.stars),
     totalCorrect: progNum(raw.totalCorrect),
     dailyClaimedDate: progValidDate(raw.dailyClaimedDate) ? raw.dailyClaimedDate : "",
-    mockBest: { elem:0, inter:0, high:0 }, per: {} };
+    mockBest: (typeof ALL_LEVELS !== "undefined")
+      ? ALL_LEVELS.reduce(function(o,k){ o[k]=0; return o; }, {})
+      : { elem:0, inter:0, high:0 }, per: {} };
   if(raw.mockBest && typeof raw.mockBest === "object"){
     levels.forEach(function(lv){ out.mockBest[lv] = Math.min(5, progNum(raw.mockBest[lv], 5)); });
   }
@@ -6983,7 +7033,7 @@ function sanitizeProgress(raw){
 }
 function serializeProgress(){
   var per = {};
-  ["elem", "inter", "high"].forEach(function(lv){
+  ALL_LEVELS.forEach(function(lv){
     var p = state.per[lv];
     function keys(o){ return Object.keys(o || {}).map(Number).sort(function(a, b){ return a - b; }); }
     per[lv] = { learned: keys(p.learned), learnedAwarded: keys(p.learnedAwarded),
@@ -6996,9 +7046,10 @@ function serializeProgress(){
   return { v:1, savedAt: new Date().toISOString(), level: state.level,
     activeStage: state.activeStage, xp: state.xp, stars: state.stars,
     totalCorrect: state.totalCorrect, dailyClaimedDate: state.dailyClaimedDate || "",
-    mockBest: (typeof mock !== "undefined" && mock && mock.best)
-      ? { elem:mock.best.elem || 0, inter:mock.best.inter || 0, high:mock.best.high || 0 }
-      : { elem:0, inter:0, high:0 },
+    mockBest: ALL_LEVELS.reduce(function(o, lv){
+      o[lv] = (typeof mock !== "undefined" && mock && mock.best) ? (mock.best[lv] || 0) : 0;
+      return o;
+    }, {}),
     per: per };
 }
 function applyProgress(p){
@@ -7008,7 +7059,10 @@ function applyProgress(p){
   state.dailyClaimed = (p.dailyClaimedDate === progTodayStr());
   state.per = p.per;
   if(typeof mock !== "undefined" && mock){
-    mock.best = { elem:p.mockBest.elem, inter:p.mockBest.inter, high:p.mockBest.high };
+    mock.best = ALL_LEVELS.reduce(function(o, lv){
+      o[lv] = (p.mockBest && typeof p.mockBest[lv] === "number") ? p.mockBest[lv] : 0;
+      return o;
+    }, {});
   }
 }
 function progressStatusText(){
@@ -7195,7 +7249,7 @@ function levelTotals(lv){
   var total = d.vocab.length + d.listening.length + d.reading.length + d.grammar.length
             + SPEAKING[lv].length + WRITING[lv].length;
   return { learned:learned, correct:correct, speak:speak, write:write, total:total,
-           pct: Math.round((learned+correct+speak+write)/total*100) };
+           pct: total ? Math.round((learned+correct+speak+write)/total*100) : 0 };
 }
 function renderProgress(){
   var t = levelTotals(state.level);
@@ -7204,7 +7258,8 @@ function renderProgress(){
   $("progress-pct").textContent = t.pct + "%";
   $("progress-fill").style.width = t.pct + "%";
   $("progress-bar").setAttribute("aria-valuenow", t.pct);
-  $("stat-vocab").textContent = t.learned + " / " + L().vocab.length;
+  $("stat-vocab").textContent = L().vocab.length
+    ? t.learned + " / " + L().vocab.length : "—";
   var quizTotal = L().listening.length + L().reading.length + L().grammar.length;
   $("stat-quiz").textContent = t.correct + " / " + quizTotal;
   $("stat-speaking").textContent = t.speak + " / " + SPEAKING[state.level].length;
@@ -7274,6 +7329,17 @@ function openStage(id, scroll){
 
 /* ================= FLASHCARDS ================= */
 function renderFlash(){
+  if(!hasVocab()){
+    $("flash-word").textContent = "—";
+    $("flash-phonetic").textContent = "";
+    $("flash-pos").textContent = "";
+    $("flash-zh").textContent = "";
+    $("flash-ex-en").textContent = "";
+    $("flash-ex-zh").textContent = "";
+    $("flash-count").textContent = "💼 " + L().name + "試場以聽說讀寫四科題目為主，沒有單字卡；想把單字練得更熟，歡迎切換到 GEPT 三個程度！";
+    $("flash-dots").innerHTML = "";
+    return;
+  }
   var v = L().vocab[P().flashIndex];
   $("flashcard").classList.remove("flipped");
   $("flash-word").textContent = v[0];
@@ -7304,14 +7370,17 @@ function renderFlash(){
 }
 $("flashcard").addEventListener("click", function(){ this.classList.toggle("flipped"); });
 $("flash-prev").addEventListener("click", function(){
-  var n = L().vocab.length; P().flashIndex = (P().flashIndex - 1 + n) % n; renderFlash();
+  var n = L().vocab.length; if(!n) return;
+  P().flashIndex = (P().flashIndex - 1 + n) % n; renderFlash();
 });
 $("flash-next").addEventListener("click", function(){
+  if(!L().vocab.length) return;
   P().flashIndex = (P().flashIndex + 1) % L().vocab.length; renderFlash();
 });
-$("flash-speak").addEventListener("click", function(){ speak(L().vocab[P().flashIndex][0], 0.85); });
-$("flash-speak-ex").addEventListener("click", function(){ speak(L().vocab[P().flashIndex][4], 0.9); });
+$("flash-speak").addEventListener("click", function(){ if(!hasVocab()) return; speak(L().vocab[P().flashIndex][0], 0.85); });
+$("flash-speak-ex").addEventListener("click", function(){ if(!hasVocab()) return; speak(L().vocab[P().flashIndex][4], 0.9); });
 $("flash-learn").addEventListener("click", function(){
+  if(!hasVocab()) return;
   var i = P().flashIndex, firstTime = !P().learned[i];
   if(firstTime){
     P().learned[i] = true;
@@ -7425,6 +7494,16 @@ function renderMatchHud(){
 function matchStatus(html){ $("match-status").innerHTML = html; }
 function startMatchGame(){
   if(matchGame && matchGame.timer) clearInterval(matchGame.timer);
+  if(!hasVocab()){
+    matchGame = null;
+    $("match-col-en").innerHTML = "";
+    $("match-col-zh").innerHTML = "";
+    $("match-result").innerHTML = '<div class="listen-start-card"><div class="big-icon" aria-hidden="true">💼</div>' +
+      "<h5>" + L().name + "・單字配對</h5>" +
+      "<p>" + L().name + "試場以聽說讀寫四科題目為主，沒有單字配對；想把單字練得更熟，歡迎切換到 GEPT 三個程度！</p></div>";
+    renderMatchHud(); renderMatchBest();
+    return;
+  }
   var pairs = MATCH_DIFFS[matchDiff].pairs;
   var picked = shuffle(L().vocab.map(function(_, i){ return i; })).slice(0, pairs);
   matchGame = {
@@ -7770,6 +7849,16 @@ function resetListenGame(){
   renderListenBest();
 }
 function renderListenIdle(){
+  if(!hasVocab()){
+    $("listen-stage").innerHTML =
+      '<div class="listen-start-card">' +
+        '<div class="big-icon" aria-hidden="true">💼</div>' +
+        "<h5>" + L().name + "・聽音辨字挑戰</h5>" +
+        "<p>" + L().name + "試場以聽說讀寫四科題目為主，沒有單字音檔可以聽；想把單字練得更熟，歡迎切換到 GEPT 三個程度！" +
+        "想練 " + L().name + "的聽力，請到「聽力題目」關卡。</p>" +
+      "</div>";
+    return;
+  }
   var ok = listenSpeechOk();
   var modeText = listenMode === "word"
     ? "聽到單字發音後，從 4 個英文選項中選出你聽到的那個單字。"
@@ -8246,6 +8335,15 @@ function resetSpellGame(){
   renderSpellBest();
 }
 function renderSpellIdle(){
+  if(!hasVocab()){
+    $("spell-stage").innerHTML =
+      '<div class="listen-start-card">' +
+        '<div class="big-icon" aria-hidden="true">💼</div>' +
+        "<h5>" + L().name + "・拼字挑戰</h5>" +
+        "<p>" + L().name + "試場以聽說讀寫四科題目為主，沒有單字可以拼；想把單字練得更熟，歡迎切換到 GEPT 三個程度！</p>" +
+      "</div>";
+    return;
+  }
   $("spell-stage").innerHTML =
     '<div class="listen-start-card">' +
       '<div class="big-icon" aria-hidden="true">🔤</div>' +
@@ -8897,9 +8995,12 @@ function renderQuizFinish(type){
 }
 
 /* ================= MOCK ================= */
-var mock = { active:false, questions:[], idx:0, score:0, timer:null, seconds:0, best:{elem:0,inter:0,high:0}, answered:false };
+var mock = { active:false, questions:[], idx:0, score:0, timer:null, seconds:0,
+             best:(typeof ALL_LEVELS !== "undefined" ? ALL_LEVELS : ["elem","inter","high"]).reduce(function(o,k){ o[k]=0; return o; }, {}),
+             answered:false };
 function buildMock(){
   var d = L(), qs = [];
+  if(!hasVocab() || !d.grammar || !d.grammar.length) return [];
   var pool = shuffle(d.vocab.map(function(_, i){ return i; }));
   /* 2 題單字選擇：看英文選中文意思 */
   pool.slice(0, 2).forEach(function(vi){ qs.push(vocabMcqQ(d, vi)); });
@@ -8954,6 +9055,13 @@ function shuffle(arr){
 function fmtTime(s){ return Math.floor(s/60) + ":" + ("0"+(s%60)).slice(-2); }
 function renderMockStart(){
   if(mock.active) return;
+  if(!hasVocab() || !DATA[state.level].grammar || !DATA[state.level].grammar.length){
+    $("mock-zone").innerHTML =
+      '<div class="finish-box"><span class="big-star" aria-hidden="true">💼</span>'+
+      '<h4>'+L().name+'模擬挑戰</h4>'+
+      '<p>'+L().name+'試場以聽說讀寫四科題目為主；單字與文法的混合模擬挑戰保留給 GEPT 三個程度，歡迎切換過去玩！</p></div>';
+    return;
+  }
   $("mock-zone").innerHTML =
     '<div class="finish-box"><span class="big-star" aria-hidden="true">⚔️</span>'+
     '<h4>'+L().name+'模擬挑戰</h4>'+
@@ -9069,6 +9177,13 @@ function setupDaily(){
   renderDailyWord();
 }
 function renderDailyWord(){
+  if(!hasVocab()){
+    $("daily-word").textContent = "—";
+    $("daily-word-zh").textContent = "";
+    $("daily-btn").textContent = "💤 今日無單字任務";
+    $("daily-btn").disabled = true;
+    return;
+  }
   var v = L().vocab[daily.vocabIndex];
   $("daily-word").textContent = v[0];
   $("daily-word-zh").textContent = "（" + v[3] + "）";
@@ -9092,6 +9207,7 @@ function checkDaily(){
 }
 function goDaily(){
   if(state.dailyClaimed){ toast("今天的挑戰已經完成囉，明天再來！"); return; }
+  if(!hasVocab()){ toast(L().name + "試場沒有每日單字任務，切換到 GEPT 程度可以玩喔！"); return; }
   P().flashIndex = daily.vocabIndex;
   renderFlash();
   openStage("vocab", true);
@@ -9471,7 +9587,7 @@ function statsAgg(eventsOpt, includeLegacyWriting){
   var ev = eventsOpt || statsData.events;
   if(includeLegacyWriting === undefined) includeLegacyWriting = !eventsOpt;
   var act = ev.filter(function(e){ return !e.bonus; }); /* bonus 只計 XP/星星，不計活動 */
-  var byDate = {}, byCat = {}, byLevel = { elem:0, inter:0, high:0 };
+  var byDate = {}, byCat = {}, byLevel = (typeof ALL_LEVELS !== "undefined") ? ALL_LEVELS.reduce(function(o, k){ o[k]=0; return o; }, {}) : { elem:0, inter:0, high:0 };
   var answered = 0, correct = 0, xp = 0, stars = 0;
   ev.forEach(function(e){ xp += e.xp; stars += e.stars; });
   act.forEach(function(e){
@@ -9482,8 +9598,9 @@ function statsAgg(eventsOpt, includeLegacyWriting){
     if(e.ok !== null){ c.total++; c.ok += e.ok; answered++; correct += e.ok; }
   });
   function sumLen(obj, key){
-    return ["elem","inter","high"].reduce(function(n, lv){
-      return n + (key ? DATA[lv][key].length : obj[lv].length);
+    return ((typeof ALL_LEVELS !== "undefined") ? ALL_LEVELS : ["elem","inter","high"]).reduce(function(n, lv){
+      var arr = key ? DATA[lv] && DATA[lv][key] : (obj && obj[lv]);
+      return n + (Array.isArray(arr) ? arr.length : 0);
     }, 0);
   }
   /* 完成數以不重複的「程度＋題目」計算，重複練習同一題不重複累計，
@@ -9683,25 +9800,29 @@ function renderStatsSkills(agg){
   });
   rows += statsRowHtml("🌲 單字",
     agg.vocabTotal ? agg.vocabLearned / agg.vocabTotal * 100 : 0,
-    agg.vocabLearned+" 個<small>三級共 "+agg.vocabTotal+" 個</small>",
+    agg.vocabLearned+" 個<small>英檢三級共 "+agg.vocabTotal+" 個</small>",
     STATS_CATS.vocab.color, 240);
   rows += statsRowHtml("🎤 口說",
     agg.speakTotal ? agg.speakDone / agg.speakTotal * 100 : 0,
-    agg.speakDone+" 題<small>三級共 "+agg.speakTotal+" 題</small>",
+    agg.speakDone+" 題<small>全部關卡共 "+agg.speakTotal+" 題</small>",
     STATS_CATS.speaking.color, 320);
   rows += statsRowHtml("✏️ 寫作",
     agg.writeTotal ? agg.writeDone / agg.writeTotal * 100 : 0,
-    agg.writeDone+" 題<small>三級共 "+agg.writeTotal+" 題</small>",
+    agg.writeDone+" 題<small>全部關卡共 "+agg.writeTotal+" 題</small>",
     STATS_CATS.writing.color, 400);
   $("stats-skills").innerHTML = rows +
-    '<p class="stats-panel-note">聽力／閱讀／文法是正確率；單字／口說／寫作是累計完成數（三個程度合計）。</p>';
+    '<p class="stats-panel-note">聽力／閱讀／文法是正確率；單字／口說／寫作是累計完成數（全部關卡合計）。</p>';
 }
 function renderStatsLevels(agg){
   if(typeof SPEAKING === "undefined" || typeof WRITING === "undefined") return;
   var meta = [
     { lv:"elem", icon:"🌱", color:"#2fbf71" },
     { lv:"inter", icon:"🚀", color:"#38b6e8" },
-    { lv:"high", icon:"🏆", color:"#ff9d2e" }
+    { lv:"high", icon:"🏆", color:"#ff9d2e" },
+    { lv:"toeic", icon:"💼", color:"#1d4ed8" },
+    { lv:"ket", icon:"🌸", color:"#e565b8" },
+    { lv:"pet", icon:"🌊", color:"#1a9bd7" },
+    { lv:"fce", icon:"⛰️", color:"#7a5c2e" }
   ];
   $("stats-levels").innerHTML = meta.map(function(m, i){
     var t = levelTotals(m.lv);
@@ -9712,7 +9833,7 @@ function renderStatsLevels(agg){
       t.pct+"%<small>累計活動 "+agg.byLevel[m.lv]+" 次</small>",
       m.color, i * 100, "level-row"+(isCur ? " is-current" : ""));
   }).join("") +
-    '<p class="stats-panel-note">完成度依目前各級的練習進度計算；累計活動是統計開始日以來的紀錄。</p>';
+    '<p class="stats-panel-note">完成度依目前各關卡的練習進度計算；試場級（多益・劍橋）以聽說讀寫四科題庫計算，沒有單字文法；累計活動是統計開始日以來的紀錄。</p>';
 }
 function renderStatsWrong(agg){
   var wb = (typeof wrongBook !== "undefined") ? wrongBook : [];
@@ -9901,8 +10022,9 @@ function badgeMetrics(){
     return statsData.events.filter(function(e){ return e.cat === cat; }).length;
   }
   var session = { learned:0, speaking:0, writing:0, listening:0, rg:0 };
-  ["elem","inter","high"].forEach(function(lv){
+  ALL_LEVELS.forEach(function(lv){
     var per = state.per[lv];
+    if(!per) return;
     session.learned += Object.keys(per.learned).length;
     session.speaking += Object.keys(per.speakDone).length;
     session.writing += Object.keys(per.writeDone).length;
@@ -9913,7 +10035,8 @@ function badgeMetrics(){
   });
   var speaking = Math.max(agg ? agg.speakDone : 0, session.speaking);
   var writing = Math.max(agg ? agg.writeDone : 0, session.writing);
-  var pcts = ["elem","inter","high"].map(function(lv){ return levelTotals(lv).pct; });
+  var pcts = ALL_LEVELS.map(function(lv){ return levelTotals(lv).pct; });
+  var pctOf = {}; ALL_LEVELS.forEach(function(lv, i){ pctOf[lv] = pcts[i]; });
   var c = badgeData.counters;
   return {
     stars:Math.max(agg ? agg.stars : 0, state.stars),
@@ -9931,12 +10054,13 @@ function badgeMetrics(){
     streak:(typeof streakData !== "undefined" && streakData) ? streakStats().longest : 0,
     goal:eventCount("goal"),
     mockDone:c.mockDone,
-    mockBest:Math.max(c.mockBest, mock.best.elem, mock.best.inter, mock.best.high),
+    mockBest:Math.max.apply(null, [c.mockBest].concat(ALL_LEVELS.map(function(lv){ return (mock.best && mock.best[lv]) || 0; }))),
     daily:eventCount("daily"),
     reviewCorrect:catOk("review"),
     graduated:c.graduated,
-    elemPct:pcts[0], interPct:pcts[1], highPct:pcts[2],
-    masterPct:Math.max(pcts[0], pcts[1], pcts[2])
+    elemPct:pctOf.elem, interPct:pctOf.inter, highPct:pctOf.high,
+    toeicPct:pctOf.toeic, ketPct:pctOf.ket, petPct:pctOf.pet, fcePct:pctOf.fce,
+    masterPct:Math.max.apply(null, pcts)
   };
 }
 function badgeUnlocked(id){
@@ -10823,7 +10947,7 @@ function reportSkillsHtml(d){
    ["writing", agg.writeDone, agg.writeTotal]].forEach(function(r){
     rows += '<tr><td class="rep-skill">' + STATS_CATS[r[0]].icon + " " + STATS_CATS[r[0]].name + "</td>" +
       '<td class="num">' + r[1] + (r[0] === "vocab" ? " 個" : " 題") + "</td>" +
-      "<td>三個程度共 " + r[2] + (r[0] === "vocab" ? " 個" : " 題") + "</td></tr>";
+      "<td>全部七關共 " + r[2] + (r[0] === "vocab" ? " 個" : " 題") + "</td></tr>";
   });
   return '<div class="rep-section"><h4>🎯 各技能表現</h4>' +
     '<table class="rep-table"><thead><tr><th>技能</th><th class="num">表現</th><th>明細</th></tr></thead>' +
@@ -10835,7 +10959,11 @@ function reportLevelsHtml(d){
   var meta = [
     { lv:"elem", icon:"🌱", color:"#2fbf71" },
     { lv:"inter", icon:"🚀", color:"#38b6e8" },
-    { lv:"high", icon:"🏆", color:"#ff9d2e" }
+    { lv:"high", icon:"🏆", color:"#ff9d2e" },
+    { lv:"toeic", icon:"💼", color:"#1d4ed8" },
+    { lv:"ket", icon:"🌸", color:"#e565b8" },
+    { lv:"pet", icon:"🌊", color:"#1a9bd7" },
+    { lv:"fce", icon:"⛰️", color:"#7a5c2e" }
   ];
   var rows = meta.map(function(m){
     var t = levelTotals(m.lv);
@@ -10845,8 +10973,8 @@ function reportLevelsHtml(d){
       '<span class="rep-level-val">' + t.pct + "%<small>期間活動 " +
       d.agg.byLevel[m.lv] + " 次</small></span></div>";
   }).join("");
-  return '<div class="rep-section"><h4>🪜 三個程度完成度</h4>' + rows +
-    '<p class="rep-note">完成度依目前各級練習進度計算；期間活動是所選期間內的學習次數。</p></div>';
+  return '<div class="rep-section"><h4>🪜 各關卡完成度</h4>' + rows +
+    '<p class="rep-note">完成度依目前各關卡的練習進度計算；試場級以聽說讀寫四科題庫計算。期間活動是所選期間內的學習次數。</p></div>';
 }
 function reportWrongBadgesHtml(d){
   var wrongHtml;
@@ -10952,9 +11080,8 @@ function reportSummaryText(d){
       (s.total ? Math.round(s.ok / s.total * 100) + "%（答對 " + s.ok + "/" + s.total + " 題）"
                : "尚無紀錄");
   }
-  var levels = ["elem","inter","high"].map(function(lv){
-    return DATA[lv].name + " " + levelTotals(lv).pct + "%";
-  }).join("、");
+  var levels = ((typeof ALL_LEVELS !== "undefined") ? ALL_LEVELS : ["elem","inter","high"])
+    .map(function(lv){ return DATA[lv].name + " " + levelTotals(lv).pct + "%"; }).join("、");
   var lines = [
     "🦉 GEPT 英檢冒險學院 · 學習報告",
     "學習者：" + reportName(),
@@ -11121,11 +11248,15 @@ $("report-csv").addEventListener("click", function(){
    為最高稱號「英語博士」；單一程度 100% 才是正式完成版，未滿
    為進度版並註明還差幾項。結業相關徽章（各級完成、冒險大師）
    沿用徽章牆既有判定，總數 43（含單字收藏家）。 */
-var certView = "all"; /* all | elem | inter | high */
+var certView = "all"; /* all | elem | inter | high | toeic | ket | pet | fce */
 var CERT_LEVEL_META = [
   { lv:"elem", icon:"🌱", color:"#2fbf71" },
   { lv:"inter", icon:"🚀", color:"#38b6e8" },
-  { lv:"high", icon:"🏆", color:"#ff9d2e" }
+  { lv:"high", icon:"🏆", color:"#ff9d2e" },
+  { lv:"toeic", icon:"💼", color:"#1d4ed8" },
+  { lv:"ket", icon:"🌸", color:"#e565b8" },
+  { lv:"pet", icon:"🌊", color:"#1a9bd7" },
+  { lv:"fce", icon:"⛰️", color:"#7a5c2e" }
 ];
 function certStoredName(){
   try{ return (localStorage.getItem(REPORT_NAME_KEY) || "").trim(); }catch(e){ return ""; }
@@ -11183,7 +11314,7 @@ function certData(){
   var totalAll = levels.reduce(function(n, l){ return n + l.total; }, 0);
   var vocabAll = levels.reduce(function(n, l){ return n + l.learned; }, 0);
   var vocabTotalAll = levels.reduce(function(n, l){ return n + l.vocabTotal; }, 0);
-  var mockBestAll = Math.max(levels[0].mockBest, levels[1].mockBest, levels[2].mockBest);
+  var mockBestAll = Math.max.apply(null, levels.map(function(l){ return l.mockBest; }));
   var badges = (typeof badgeData !== "undefined" && badgeData)
     ? badgeUnlockedList() : [];
   var focus = certView === "all" ? null
@@ -11199,8 +11330,8 @@ function certData(){
   var kind, chip, statement;
   if(!focus && titleInfo.full){
     kind = "結業證書";
-    chip = "👑 全級完成 · 正式結業版";
-    statement = "已完成初級、中級與中高級全部練習，展現卓越的毅力與實力，特頒此證，以資表揚。";
+    chip = "👑 全關完成 · 正式結業版";
+    statement = "已完成全部七個關卡（GEPT 三個程度與多益、劍橋三級試場）的所有練習，展現卓越的毅力與實力，特頒此證，以資表揚。";
   } else if(!focus && graduated){
     kind = "結業證書";
     chip = "🎓 結業版 · 整體完成度達 80%";
@@ -11213,10 +11344,12 @@ function certData(){
     statement = "在英檢冒險的旅程中穩步前進，整體完成度 " + scope.pct +
       "%。特頒此證，記錄這段努力的足跡，結業證書正在前方等你！";
   } else if(titleInfo.full){
+    var focusKinds = focus.vocabTotal
+      ? "（單字、聽力、閱讀、文法、口說與寫作）" : "（聽力、閱讀、口說與寫作四科）";
     kind = focus.name + "完成證書";
     chip = "✅ 正式完成版 · " + focus.name + "全部完成";
     statement = "已完成" + focus.name +
-      "全部練習（單字、聽力、閱讀、文法、口說與寫作），特頒此證，以資表揚。";
+      "全部練習" + focusKinds + "，特頒此證，以資表揚。";
   } else {
     kind = focus.name + "學習進度證書";
     chip = "📈 進度版 · 還差 " + (focus.total - focus.done) + " 項完成" + focus.name;
@@ -11261,15 +11394,20 @@ function certSheetHtml(d){
   }).join(" · ") + "（滿分 5）";
   var statsHtml;
   if(focus){
+    var focusQuizSub = focus.vocabTotal ? "聽力 · 閱讀 · 文法" : "聽力 · 閱讀";
+    var vocabStat = focus.vocabTotal
+      ? certStatHtml(focus.learned + " / " + focus.vocabTotal,
+          "📖 " + focus.name + "已學單字", "全部關卡共 " + d.vocabAll + " / " + d.vocabTotalAll + " 個")
+      : certStatHtml("🎧🎤✏️", focus.name + "試場四科",
+          "聽力 · 閱讀 · 口說 · 寫作題庫");
     statsHtml =
-      certStatHtml(focus.learned + " / " + focus.vocabTotal,
-        "📖 " + focus.name + "已學單字", "三級共 " + d.vocabAll + " / " + d.vocabTotalAll + " 個") +
+      vocabStat +
       certStatHtml(accValue, "✅ 總答對率", accSub) +
       certStatHtml("⭐ " + d.stars, "收集星星", "⚡ 經驗值 " + d.xp + " XP") +
       certStatHtml(d.badgeCount + " / " + d.badgeTotal, "🏅 成就徽章",
         "徽章牆已解鎖") +
       certStatHtml(focus.correct + " / " + focus.quizTotal,
-        "🎯 " + focus.name + "答對題目", "聽力 · 閱讀 · 文法") +
+        "🎯 " + focus.name + "答對題目", focusQuizSub) +
       certStatHtml(focus.speak + " / " + focus.speakTotal, "🎤 口說完成",
         "✏️ 寫作完成 " + focus.write + " / " + focus.writeTotal) +
       certStatHtml(d.streak.current + " 天", "🔥 連續打卡",
@@ -11278,7 +11416,7 @@ function certSheetHtml(d){
   } else {
     statsHtml =
       certStatHtml(d.vocabAll + " / " + d.vocabTotalAll, "📖 已學單字",
-        "初級 · 中級 · 中高級合計") +
+        "GEPT 三級合計 · 試場級無單字") +
       certStatHtml(accValue, "✅ 總答對率", accSub) +
       certStatHtml("⭐ " + d.stars, "收集星星", "⚡ 經驗值 " + d.xp + " XP") +
       certStatHtml(d.badgeCount + " / " + d.badgeTotal, "🏅 成就徽章",
@@ -11318,7 +11456,7 @@ function certSheetHtml(d){
                " / " + focus.total + " 項）"
              : "🌈 整體完成度（" + d.doneAll + " / " + d.totalAll + " 項）") +
       "</span></p>" +
-    '<div class="cert-levels"><h4>🪜 各程度完成度</h4>' + levelRows + "</div>" +
+    '<div class="cert-levels"><h4>🪜 各關卡完成度</h4>' + levelRows + "</div>" +
     '<div class="cert-stats">' + statsHtml + "</div>" +
     '<div class="cert-foot">' +
       '<div class="cert-date">頒發日期：<b>' + dateText + "</b><br>" +
@@ -11442,7 +11580,7 @@ function certShareText(d){
         ? "🎓 我完成英檢冒險學院的「" + focus.name + "」啦，拿到正式完成證書！"
         : "🎓 我的英檢冒險學院「" + focus.name + "」學習進度證書出爐啦！")
     : (d.titleInfo.full
-        ? "🎓 我完成英檢冒險學院全部程度，拿到結業證書啦！"
+        ? "🎓 我完成英檢冒險學院全部七個關卡，拿到結業證書啦！"
         : d.graduated
           ? "🎓 我拿到英檢冒險學院的金色結業證書啦！"
           : "🎓 我的英檢冒險學院學習成就證書出爐啦！");
@@ -11543,7 +11681,8 @@ renderStreak();
 /* ================= LEVEL SWITCH ================= */
 function setLevel(lv, announce){
   state.level = lv;
-  ["elem","inter","high"].forEach(function(k){
+  ALL_LEVELS.forEach(function(k){
+    if(!$("lv-"+k)) return;
     $("lv-"+k).classList.toggle("active", lv===k);
     $("lv-"+k).setAttribute("aria-pressed", lv===k);
   });
@@ -11558,15 +11697,26 @@ function setLevel(lv, announce){
   saveProgress();
   if(state.activeStage==="mock") renderMockStart();
   if(announce){
-    say(lv==="elem" ? "切換到<b>初級</b>！從日常單字開始打好基礎 🌱"
-        : lv==="inter" ? "切換到<b>中級</b>！挑戰更進階的單字與文法 🚀"
-        : "切換到<b>中高級</b>！挑戰學術與職場議題，邁向 CEFR B2 🏆");
+    var ANN = {
+      elem: "切換到<b>初級</b>！從日常單字開始打好基礎 🌱",
+      inter: "切換到<b>中級</b>！挑戰更進階的單字與文法 🚀",
+      high: "切換到<b>中高級</b>！挑戰學術與職場議題，邁向 CEFR B2 🏆",
+      toeic: "切換到<b>多益試場</b>！用商務情境練聽說讀寫，朝金色證書前進 💼",
+      ket: "切換到<b>劍橋 KET</b>！劍橋初級試場，對應 CEFR A2 🌸",
+      pet: "切換到<b>劍橋 PET</b>！劍橋中級試場，對應 CEFR B1 🌊",
+      fce: "切換到<b>劍橋 FCE</b>！劍橋中高級試場，對應 CEFR B2 ⛰️"
+    };
+    say(ANN[lv] || "切換程度成功！");
     toast("已切換為" + L().name + "題目");
   }
 }
 $("lv-elem").addEventListener("click", function(){ setLevel("elem", true); });
 $("lv-inter").addEventListener("click", function(){ setLevel("inter", true); });
 $("lv-high").addEventListener("click", function(){ setLevel("high", true); });
+$("lv-toeic").addEventListener("click", function(){ setLevel("toeic", true); });
+$("lv-ket").addEventListener("click", function(){ setLevel("ket", true); });
+$("lv-pet").addEventListener("click", function(){ setLevel("pet", true); });
+$("lv-fce").addEventListener("click", function(){ setLevel("fce", true); });
 Array.prototype.forEach.call(document.querySelectorAll("[data-goto-level]"), function(b){
   b.addEventListener("click", function(){
     setLevel(b.getAttribute("data-goto-level"), true);
@@ -12878,11 +13028,22 @@ high: [
 };
 (function () {
   try {
-    ["elem", "inter", "high"].forEach(function (lv) {
+    /* 考試級殼：口說／寫作陣列先設空，再由 data_exam_extra.js 併入 */
+    if (typeof EXAM_SPEAKING !== "undefined") ALL_LEVELS.slice(3).forEach(function (lv) {
+      if (!SPEAKING[lv]) SPEAKING[lv] = [];
+    });
+    if (typeof EXAM_WRITING !== "undefined") ALL_LEVELS.slice(3).forEach(function (lv) {
+      if (!WRITING[lv]) WRITING[lv] = [];
+    });
+    ALL_LEVELS.forEach(function (lv) {
       if (typeof SPEAKING_EXTRA !== "undefined" && Array.isArray(SPEAKING[lv]) && Array.isArray(SPEAKING_EXTRA[lv]))
         SPEAKING[lv] = SPEAKING[lv].concat(SPEAKING_EXTRA[lv]);
       if (typeof WRITING_EXTRA !== "undefined" && Array.isArray(WRITING[lv]) && Array.isArray(WRITING_EXTRA[lv]))
         WRITING[lv] = WRITING[lv].concat(WRITING_EXTRA[lv]);
+      if (typeof EXAM_SPEAKING !== "undefined" && Array.isArray(SPEAKING[lv]) && Array.isArray(EXAM_SPEAKING[lv]))
+        SPEAKING[lv] = SPEAKING[lv].concat(EXAM_SPEAKING[lv]);
+      if (typeof EXAM_WRITING !== "undefined" && Array.isArray(WRITING[lv]) && Array.isArray(EXAM_WRITING[lv]))
+        WRITING[lv] = WRITING[lv].concat(EXAM_WRITING[lv]);
     });
   } catch (e) { console.warn("quiz extra merge:", e); }
 })();
@@ -13217,7 +13378,8 @@ function draftFor(lv, i){
   return writingDrafts[k];
 }
 function syncWriteDone(){
-  ["elem","inter","high"].forEach(function(lv){
+  ALL_LEVELS.forEach(function(lv){
+    if(!WRITING[lv]) return;
     WRITING[lv].forEach(function(_, i){
       var d = writingDrafts[lv + ":" + i];
       if(d && d.done) state.per[lv].writeDone[i] = true;
@@ -13465,7 +13627,7 @@ function resetStep1(){
       (resetSelected[x.id] ? " checked" : "") + '><span>' + x.label + "</span></label>";
   }).join("");
   openProgressModal("🧹", "重置進度",
-    "<p>會清除<b>整體進度</b>：星星、XP、初級／中級／中高級的完成狀態"
+    "<p>會清除<b>整體進度</b>：星星、XP、英檢三級與多益／劍橋四個試場的完成狀態"
     + "（已學單字、答對題目、口說／寫作完成、模擬挑戰最佳）、每日挑戰領取狀態與累計答對數，"
     + "畫面會即時歸零。寫作的「已完成」標記也會清除，但草稿文字會保留。</p>"
     + "<p>預設<b>只清進度</b>；下面勾選的紀錄會一併清除（不勾就保留）：</p>"
@@ -13569,14 +13731,16 @@ function exportProgressBackup(){
     : "⬇️ 已下載目前進度的備份（瀏覽器無法保存，其他紀錄可能不完整）");
 }
 function progressSummaryHtml(p){
-  var names = { elem:"初級", inter:"中級", high:"中高級" };
-  var rows = ["elem", "inter", "high"].map(function(lv){
+  var lvList = (typeof ALL_LEVELS !== "undefined") ? ALL_LEVELS : ["elem","inter","high"];
+  var rows = lvList.map(function(lv){
     var per = p.per[lv];
+    if(!per) return "";
     var done = Object.keys(per.learned).length + Object.keys(per.correct).length
       + Object.keys(per.speakDone).length + Object.keys(per.writeDone).length;
-    var total = DATA[lv].vocab.length + DATA[lv].listening.length + DATA[lv].reading.length
-      + DATA[lv].grammar.length + SPEAKING[lv].length + WRITING[lv].length;
-    return "<li>" + names[lv] + "完成度 " + Math.round(done / total * 100) + "%"
+    var total = (DATA[lv].vocab.length + DATA[lv].listening.length + DATA[lv].reading.length
+      + DATA[lv].grammar.length + SPEAKING[lv].length + WRITING[lv].length) || 0;
+    var pct = total ? Math.round(done / total * 100) : 0;
+    return "<li>" + DATA[lv].name + "完成度 " + pct + "%"
       + "（模擬最佳 " + p.mockBest[lv] + " / 5 題）</li>";
   }).join("");
   return "<ul><li>⭐ 星星 " + p.stars + " 顆 · ⚡ " + p.xp + " XP · 累計答對 "
