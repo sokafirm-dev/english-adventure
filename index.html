@@ -2078,6 +2078,9 @@ button.collect-face:hover{transform:translateY(-3px)}
   <!-- MOVIE SECTION -->
   <section id="movie-section" aria-labelledby="movie-h"></section>
 
+  <!-- DAILY ARTICLE VIDEO SECTION（每日新聞英文教學影片，由 data_daily_article.js 驅動） -->
+  <section id="article-section" aria-labelledby="article-h" hidden></section>
+
   <!-- STREAK CHECK-IN -->
   <section aria-labelledby="streak-h" id="streak-section">
     <div class="sec-head">
@@ -14167,6 +14170,7 @@ if(wbDueList().length > 0){
 </script>
 <script src="movie_library.js"></script>
 <script src="movie_section.js"></script>
+<script src="data_daily_article.js"></script>
 
 <!-- LINE 好友關卡（分享引導用：首次到訪顯示，引導免費加入官方 LINE @778yqyna） -->
 <style>
@@ -14294,5 +14298,75 @@ function geptDMOpen(){ var m = geptDMEl(); if (m) m.style.display = 'flex'; }
     <button class="dm-close" onclick="geptDMClose()">今天先不用 🙌</button>
   </div>
 </div>
+<!-- 每日新聞英文影片專區（?article=1 / ?articla=1 深連結直達，LINE 每日推播用） -->
+<style>
+  #article-section{margin:18px auto 8px;max-width:960px;padding:0 14px;}
+  #article-section .ar-card{background:#fff;border-radius:22px;padding:20px;box-shadow:0 10px 40px rgba(15,23,42,.12);font-family:"Noto Sans TC","Microsoft JhengHei",sans-serif;}
+  #article-section .ar-tag{display:inline-block;padding:4px 12px;border-radius:999px;background:#e7f0ff;color:#3b5bdb;font-size:12px;font-weight:800;}
+  #article-section h2{margin:10px 0 4px;font-size:22px;font-weight:800;color:#223;}
+  #article-section .ar-sub{margin:0 0 12px;color:#5a6270;font-size:14px;line-height:1.6;}
+  #article-section video{width:100%;max-width:832px;display:block;margin:6px auto;border-radius:14px;background:#000;box-shadow:0 6px 22px rgba(0,0,0,.25);}
+  #article-section .ar-words{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 2px;}
+  #article-section .ar-chip{padding:8px 12px;border-radius:12px;background:#f4f6fb;color:#223;font-size:13px;line-height:1.5;}
+  #article-section .ar-chip b{color:#3b5bdb;font-size:15px;}
+  #article-section .ar-chip small{color:#8a90a0;display:block;}
+</style>
+<script>
+/* ===== 每日新聞英文影片專區：讀 data_daily_article.js 渲染，支援 ?article=1 / ?articla=1 深連結 ===== */
+(function(){
+  var A = window.GEPT_DAILY_ARTICLE;
+  var sec = document.getElementById('article-section');
+  if (!A || !sec) return;
+  var v = document.createElement('video');
+  v.id = 'ar-video';
+  v.controls = true;
+  v.muted = true;
+  v.playsInline = true;
+  v.setAttribute('playsinline', '');
+  v.setAttribute('preload', 'metadata');
+  v.src = A.url;
+  var card = document.createElement('div');
+  card.className = 'ar-card';
+  var tag = document.createElement('span');
+  tag.className = 'ar-tag';
+  tag.textContent = '📅 ' + A.date + ' 每日新聞';
+  var h = document.createElement('h2');
+  h.id = 'article-h';
+  h.textContent = '📰 每日新聞英文（跟讀學習影片）';
+  var sub = document.createElement('p');
+  sub.className = 'ar-sub';
+  sub.textContent = (A.titleZh || '') + (A.desc ? ' ｜ ' + A.desc : '');
+  var ws = document.createElement('div');
+  ws.className = 'ar-words';
+  (A.words || []).forEach(function(w, i){
+    var c = document.createElement('span');
+    c.className = 'ar-chip';
+    var s1 = '<b>' + w + '</b> ';
+    if (A.wordZh && A.wordZh[i]) s1 += A.wordZh[i];
+    if (A.wordDef && A.wordDef[i]) s1 += '<small>' + A.wordDef[i] + '</small>';
+    c.innerHTML = s1;
+    ws.appendChild(c);
+  });
+  card.appendChild(tag);
+  card.appendChild(h);
+  card.appendChild(sub);
+  card.appendChild(v);
+  card.appendChild(ws);
+  sec.appendChild(card);
+  sec.hidden = false;
+  var p = null;
+  try { p = new URLSearchParams(location.search).get('article'); } catch (e){}
+  var force = location.search.indexOf('articla=1') >= 0 || p === '1';
+  if (force){
+    setTimeout(function(){
+      try {
+        sec.scrollIntoView({ behavior: 'smooth' });
+        var pv = v.play();
+        if (pv && pv.catch) pv.catch(function(){});
+      } catch (e){}
+    }, 900);
+  }
+})();
+</script>
 </body>
 </html>
