@@ -2021,7 +2021,7 @@ button.collect-face:hover{transform:translateY(-3px)}
           <a class="btn btn-line" href="https://line.me/R/ti/p/@778yqyna" target="_blank" rel="noopener" aria-label="加入 LINE 官方帳號 GEPT 英檢冒險學院好友，免費題庫天天學">💬 加入 LINE 好友</a>
           <button type="button" class="btn btn-coral" id="cta-share" aria-label="把 GEPT 英檢冒險學院分享給朋友">🔗 分享給朋友</button>
         </div>
-        <p style="margin:12px 0 0;font-size:.95em;color:#0b7ea8;"><b>🎁 好友福利：</b>加入 LINE 好友即送<b>免費題庫</b>，天天加新題，還會通知闖關活動與學習好康！</p>
+        <p style="margin:12px 0 0;font-size:.95em;color:#0b7ea8;"><b>🎁 好友福利：</b>加入 LINE 好友解鎖<b>每日新聞英文加碼題庫</b>，天天加新題，還會通知闖關活動與學習好康！</p>
       </div>
       <div class="mascot-zone">
         <div class="speech" id="speech">嗨！我是 <b class="en">Professor Hoot</b> 🦉<br>點點我，或選一關開始練習吧！</div>
@@ -2080,6 +2080,9 @@ button.collect-face:hover{transform:translateY(-3px)}
 
   <!-- DAILY ARTICLE VIDEO SECTION（每日新聞英文教學影片，由 data_daily_article.js 驅動） -->
   <section id="article-section" aria-labelledby="article-h" hidden></section>
+
+  <!-- FRIEND BONUS SECTION（好友專屬加碼題庫：每日新聞英文，好友通行證軟解鎖，由 data_friend_bonus.js 驅動） -->
+  <section id="bonus-section" aria-labelledby="bonus-h" hidden></section>
 
   <!-- STREAK CHECK-IN -->
   <section aria-labelledby="streak-h" id="streak-section">
@@ -14171,6 +14174,7 @@ if(wbDueList().length > 0){
 <script src="movie_library.js"></script>
 <script src="movie_section.js"></script>
 <script src="data_daily_article.js"></script>
+<script src="data_friend_bonus.js"></script>
 
 <!-- LINE 好友關卡（分享引導用：首次到訪顯示，引導免費加入官方 LINE @778yqyna） -->
 <style>
@@ -14366,6 +14370,140 @@ function geptDMOpen(){ var m = geptDMEl(); if (m) m.style.display = 'flex'; }
       } catch (e){}
     }, 900);
   }
+})();
+</script>
+
+<style>
+  #bonus-section{margin:18px 0}
+  #bonus-section .fb-card{background:#fff;border:3px solid #7b5cf0;border-radius:20px;padding:18px 16px;margin:14px 0;box-shadow:0 8px 30px rgba(123,92,240,.15)}
+  #bonus-section .fb-tag{display:inline-block;background:#7b5cf0;color:#fff;border-radius:99px;padding:4px 14px;font-size:13px;font-weight:800}
+  #bonus-section .fb-tag2{display:inline-block;background:#06C755;color:#fff;border-radius:99px;padding:4px 14px;font-size:13px;font-weight:800;margin-left:6px}
+  #bonus-section h2{margin:10px 0 4px;font-size:22px}
+  #bonus-section .fb-en{font-size:17px;font-weight:800;color:#223;margin:8px 0 2px}
+  #bonus-section .fb-zh{color:#5a6270;font-size:14px;margin:0 0 8px}
+  #bonus-section .fb-passage{background:#f6f4ff;border-radius:12px;padding:12px 14px;font-size:15px;line-height:1.75;color:#333}
+  #bonus-section .fb-words{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 4px}
+  #bonus-section .fb-chip{background:#efeaff;border-radius:99px;padding:4px 12px;font-size:13px;color:#4a3a99}
+  #bonus-section .fb-chip b{color:#2a1f66}
+  #bonus-section .fb-q{margin:14px 0 6px;font-weight:800;color:#223;font-size:15px}
+  #bonus-section .fb-opt{display:block;width:100%;text-align:left;background:#fff;border:2px solid #d9d2f5;border-radius:12px;padding:10px 14px;margin:7px 0;font-size:14px;cursor:pointer;color:#333}
+  #bonus-section .fb-opt:hover{border-color:#7b5cf0;background:#f8f6ff}
+  #bonus-section .fb-opt.right{border-color:#06C755;background:#eafff3;color:#076b32;font-weight:700}
+  #bonus-section .fb-opt.wrong{border-color:#e05252;background:#fff1f1;color:#a02020}
+  #bonus-section .fb-opt[disabled]{cursor:default}
+  #bonus-section .fb-explain{display:none;background:#fffbe6;border-radius:10px;padding:10px 12px;font-size:13.5px;line-height:1.7;color:#6b5300;margin:6px 0 0}
+  #bonus-section .fb-explain.show{display:block}
+  #bonus-section .fb-score{background:linear-gradient(135deg,#7b5cf0,#4a3a99);color:#fff;border-radius:14px;padding:12px 16px;font-weight:800;font-size:15px;margin-bottom:6px}
+  #bonus-section .fb-lock{text-align:center}
+  #bonus-section .fb-lock .fb-emoji{font-size:44px;line-height:1}
+  #bonus-section .fb-add{display:inline-block;margin:12px auto 6px;padding:13px 22px;border-radius:12px;background:#06C755;color:#fff;font-size:16px;font-weight:800;text-decoration:none;box-shadow:0 4px 14px rgba(6,199,85,.35)}
+  #bonus-section .fb-verify{display:block;width:88%;margin:8px auto 0;padding:12px 18px;border-radius:12px;background:#7b5cf0;border:none;color:#fff;font-size:15px;font-weight:800;cursor:pointer}
+</style>
+<script>
+/* ===== 好友專屬加碼題庫（每日新聞英文）：gept_friend_pass 軟解鎖，由 data_friend_bonus.js 驅動 ===== */
+(function(){
+  var B = window.GEPT_FRIEND_BONUS;
+  var sec = document.getElementById('bonus-section');
+  var LINE_URL = 'https://line.me/R/ti/p/@778yqyna';
+  if (!B || !B.news || !B.news.length || !sec) return;
+  var TOTAL = 0;
+  B.news.forEach(function(n){ TOTAL += n.questions.length; });
+
+  function fbDone(){ try { return JSON.parse(localStorage.getItem('gept_fb_done') || '{}'); } catch (e){ return {}; } }
+  function fbSaveDone(d){ try { localStorage.setItem('gept_fb_done', JSON.stringify(d)); } catch (e){} }
+  function fbUnlocked(){
+    try { return typeof geptPassOK === 'function' ? geptPassOK() : false; } catch (e){ return false; }
+  }
+  window.fbUnlock = function(){
+    try { if (typeof geptGateUnlock === 'function') geptGateUnlock(); } catch (e){}
+    try { localStorage.setItem('gept_friend_pass', JSON.stringify({ exp: Date.now() + 30 * 864e5 })); } catch (e){}
+    render();
+    try { sec.scrollIntoView({ behavior: 'smooth' }); } catch (e){}
+  };
+
+  function el(tag, cls, txt){
+    var d = document.createElement(tag);
+    if (cls) d.className = cls;
+    if (txt != null) d.textContent = txt;
+    return d;
+  }
+
+  function render(){
+    sec.innerHTML = '';
+    var head = el('div', 'fb-card');
+    head.appendChild(el('span', 'fb-tag', '🎁 LINE 好友專屬'));
+    head.appendChild(el('span', 'fb-tag2', '免費加碼'));
+    var h = el('h2', '', ''); h.id = 'bonus-h';
+    h.textContent = '📰 每日新聞英文加碼題庫';
+    head.appendChild(h);
+    head.appendChild(el('p', 'fb-zh', '只有 LINE @778yqyna 的好友可以玩：跟著官網每日新聞出題，閱讀理解＋單字活用一次練。'));
+    sec.appendChild(head);
+    if (!fbUnlocked()) return renderLocked();
+    var done = fbDone(), right = 0, answered = 0;
+    B.news.forEach(function(n, si){
+      var card = el('div', 'fb-card');
+      card.appendChild(el('span', 'fb-tag', '📅 ' + n.date + ' 新聞'));
+      card.appendChild(el('div', 'fb-en', n.titleEn));
+      card.appendChild(el('p', 'fb-zh', n.titleZh));
+      var ws = el('div', 'fb-words');
+      (n.words || []).forEach(function(w){
+        var c = el('span', 'fb-chip');
+        c.innerHTML = '<b>' + w.en + '</b> ' + w.zh + ' <small>' + w.def + '</small>';
+        ws.appendChild(c);
+      });
+      card.appendChild(ws);
+      card.appendChild(el('div', 'fb-passage', n.passage));
+      n.questions.forEach(function(q, qi){
+        var qid = n.date + '-' + si + '-' + qi;
+        card.appendChild(el('div', 'fb-q', 'Q' + (qi + 1) + '. ' + q.q));
+        var ex = el('div', 'fb-explain', '💡 ' + q.explain);
+        q.options.forEach(function(o, oi){
+          var b = el('button', 'fb-opt', '(' + 'ABCD'[oi] + ') ' + o);
+          var pick = done[qid];
+          if (pick != null){
+            b.disabled = true;
+            if (oi === q.answer) b.classList.add('right');
+            else if (oi === pick) b.classList.add('wrong');
+          } else {
+            b.onclick = function(){
+              var d = fbDone();
+              if (d[qid] != null) return;
+              d[qid] = oi; fbSaveDone(d);
+              render();
+            };
+          }
+          card.appendChild(b);
+        });
+        if (done[qid] != null){
+          answered++;
+          if (done[qid] === q.answer) right++;
+          ex.classList.add('show');
+        }
+        card.appendChild(ex);
+      });
+      sec.appendChild(card);
+    });
+    var score = el('div', 'fb-score', answered === 0 ? '🎯 ' + TOTAL + ' 題等你挑戰，答完立刻看解析！' : '🎉 已作答 ' + answered + ' / ' + TOTAL + ' 題，答對 ' + right + ' 題' + ( answered === TOTAL ? '，全勤完成，太強了！' : '，繼續加油！'));
+    sec.insertBefore(score, head.nextSibling);
+    sec.hidden = false;
+  }
+
+  function renderLocked(){
+    var card = el('div', 'fb-card fb-lock');
+    card.appendChild(el('div', 'fb-emoji', '🔒'));
+    card.appendChild(el('h2', '', '這一區是 LINE 好友專屬'));
+    card.appendChild(el('p', 'fb-zh', '免費加入官方 LINE @778yqyna 好友，即可解鎖每日新聞英文加碼題庫（共 ' + TOTAL + ' 題，附中文解析），<br>還會收到每日影片與學習好康通知！'));
+    var a = el('a', 'fb-add', '💬 免費加入官方 LINE @778yqyna');
+    a.href = LINE_URL; a.target = '_blank'; a.rel = 'noopener';
+    card.appendChild(a);
+    var btn = el('button', 'fb-verify', '✅ 我已加入好友，解鎖題庫');
+    btn.onclick = window.fbUnlock;
+    card.appendChild(btn);
+    sec.appendChild(card);
+    sec.hidden = false;
+  }
+
+  render();
 })();
 </script>
 </body>
