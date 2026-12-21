@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GEPT 英檢冒腺學院｜影片庫</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{font-family:"Noto Sans TC","Microsoft JhengHei",sans-serif;background:linear-gradient(160deg,#0e1a2b 0%,#1c2740 60%,#231f33 100%);min-height:100vh;color:#e8ecf5;padding:20px 14px 60px;}
+  .wrap{max-width:860px;margin:0 auto;}
+  header{text-align:center;margin-bottom:18px;}
+  .logo{font-size:13px;letter-spacing:2px;color:#9db4d8;font-weight:700;}
+  h1{margin-top:6px;font-size:26px;font-weight:800;}
+  h1 small{display:block;margin-top:6px;font-size:13px;font-weight:400;color:#93a3c0;}
+  .player-box{position:sticky;top:10px;z-index:5;background:#0f1826;border:1px solid rgba(255,206,84,.25);border-radius:18px;padding:14px;margin-bottom:22px;box-shadow:0 10px 40px rgba(0,0,0,.45);}
+  .player-box video{width:100%;border-radius:12px;background:#000;display:block;aspect-ratio:16/9;}
+  .player-hint{margin-top:8px;font-size:13px;color:#93a3c0;text-align:center;min-height:18px;}
+  .card{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.08);border-radius:16px;padding:14px 16px;margin-bottom:12px;transition:border-color .2s;}
+  .card:hover{border-color:rgba(255,206,84,.4);}
+  .card .date{display:inline-block;font-size:12px;font-weight:800;color:#0f1826;background:#ffce54;border-radius:999px;padding:3px 10px;}
+  .card h3{margin:8px 0 4px;font-size:16px;line-height:1.5;}
+  .card .zh{font-size:13px;color:#a8b3c9;margin-bottom:10px;}
+  .card .play{display:inline-block;padding:9px 18px;border-radius:10px;background:#3b5bdb;color:#fff;font-weight:800;font-size:14px;cursor:pointer;border:none;}
+  .card .play:active{transform:scale(.97);}
+  .card .words{margin-top:10px;display:flex;flex-wrap:wrap;gap:6px;}
+  .card .chip{font-size:12px;background:rgba(255,255,255,.08);border-radius:8px;padding:4px 8px;color:#cdd6e6;}
+  .foot{text-align:center;margin-top:26px;font-size:11px;color:#67769a;line-height:1.8;}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="logo">GEPT 英檢冒險學院</div>
+    <h1>🎬 每日新聞英文・影片庫<small>每天一支新的新聞英文教學影片，歷史影片都在這裡複習</small></h1>
+  </header>
+  <div id="list"></div>
+  <p class="foot">© 2026 GEPT 英檢冒險學院 · 官方 LINE @778yqyna<br>每天 19:00 官方 LINE 會自動推播當日新影片</p>
+</div>
+<script src="data_video_library.js"></script>
+<script>
+(function(){
+  var lib = window.GEPT_VIDEO_LIBRARY || [];
+  var list = document.getElementById('list');
+  var box = null, cur = null;
+  function makePlayer(){
+    if (box) return box;
+    box = document.createElement('div');
+    box.className = 'player-box';
+    var v = document.createElement('video');
+    v.id = 'lib-video';
+    v.controls = true;
+    v.setAttribute('playsinline',''); v.playsInline = true; v.muted = false;
+    box.appendChild(v);
+    var hint = document.createElement('div'); hint.className='player-hint';
+    box.appendChild(hint);
+    list.parentNode.insertBefore(box, list);
+    return box;
+  }
+  lib.forEach(function(it){
+    var card = document.createElement('div'); card.className='card';
+    var d = document.createElement('span'); d.className='date'; d.textContent = '📅 ' + it.date;
+    var h = document.createElement('h3'); h.textContent = it.en || '';
+    var z = document.createElement('p'); z.className='zh'; z.textContent = it.zh || '';
+    var b = document.createElement('button'); b.className='play'; b.textContent='▶ 播放';
+    b.onclick = function(){
+      var pb = makePlayer();
+      var v = document.getElementById('lib-video');
+      var src = it.src + (it.src.indexOf('?') >= 0 ? '&cb=' + Date.now() : '?cb=' + Date.now());
+      if (v.src !== src){ v.src = src; }
+      document.getElementById('lib-video').parentNode.querySelector('.player-hint').textContent = '▶ 正在播放：' + it.date + ' ' + (it.en || '').slice(0, 50);
+      v.scrollIntoView({behavior:'smooth', block:'center'});
+      var p = v.play(); if (p && p.catch) p.catch(function(){});
+    };
+    var w = document.createElement('div'); w.className='words';
+    (it.words||[]).forEach(function(x){ var c=document.createElement('span'); c.className='chip'; c.textContent='★ '+x; w.appendChild(c); });
+    card.appendChild(d); card.appendChild(h); card.appendChild(z); card.appendChild(b); card.appendChild(w);
+    list.appendChild(card);
+  });
+  if (!lib.length){
+    list.innerHTML = '<p style="text-align:center;color:#93a3c0;margin-top:40px">影片庫上架中，敬請期待 🎬</p>';
+  }
+})();
+</script>
+</body>
+</html>
