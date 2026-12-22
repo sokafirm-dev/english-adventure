@@ -1,218 +1,218 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-23",
  "movies": {
   "elem": {
-   "title": "Ratatouille",
-   "zhTitle": "料理鼠王",
-   "year": "2007",
-   "theme": "追夢的小老鼠",
+   "title": "Luca",
+   "zhTitle": "路卡的夏天",
+   "year": "2021",
+   "theme": "友誼與勇氣",
    "channel": "Pixar",
-   "trailer": "nfq_ZWM-1x0",
-   "zhIntro": "小老鼠小米超會做菜，卻被認為老鼠不該進廚房。他跟小林合作，最後征服了全巴黎的味蕾！",
+   "trailer": "mYfJxlgR2jw",
+   "zhIntro": "住在海底的海怪男孩路卡，上岸就會變成人形。他和新朋友阿貝托一起追求單車夢，經歷了一個難忘的夏天！",
    "vocab": [
     [
-     "mouse",
-     "/maʊs/",
+     "summer",
+     "/ˈsʌmɚ/",
      "名詞",
-     "老鼠",
-     "Remy is a kitchen mouse.",
-     "小米是隻愛廚房的老鼠。"
+     "夏天",
+     "The movie happens in summer.",
+     "電影發生在夏天。"
     ],
     [
-     "cook",
-     "/kʊk/",
+     "friend",
+     "/frɛnd/",
+     "名詞",
+     "朋友",
+     "Luca finds a new friend.",
+     "路卡交了新朋友。"
+    ],
+    [
+     "swim",
+     "/swɪm/",
      "動詞",
-     "做菜",
-     "Remy learns to cook well.",
-     "小米學會了做菜。"
+     "游泳",
+     "Sea monsters can swim well.",
+     "海怪游泳很厲害。"
     ],
     [
-     "restaurant",
-     "/ˈrɛstrɑnt/",
+     "bicycle",
+     "/ˈbaɪsɪkḷ/",
      "名詞",
-     "餐廳",
-     "He works in a restaurant.",
-     "他在餐廳工作。"
+     "腳踏車",
+     "They want one bicycle.",
+     "他們想要一輛腳踏車。"
     ],
     [
-     "dish",
-     "/dɪʃ/",
+     "secret",
+     "/ˈsikrɪt/",
      "名詞",
-     "菜餚",
-     "His dish becomes famous.",
-     "他的菜變得有名。"
+     "秘密",
+     "Keeping a secret is hard.",
+     "守住秘密不好當。"
     ],
     [
-     "taste",
-     "/test/",
+     "town",
+     "/taʊn/",
      "名詞",
-     "味道",
-     "People love the taste.",
-     "大家愛上那個味道。"
-    ],
-    [
-     "chef",
-     "/ʃɛf/",
-     "名詞",
-     "主廚",
-     "One day he becomes a chef.",
-     "有一天他成了主廚。"
+     "小鎮",
+     "They walk into a little town.",
+     "他們走進小鎮。"
     ]
    ],
    "quiz": {
-    "q": "What does Remy love to do?",
+    "q": "What happens to Luca on land?",
     "options": [
-     "Sing songs",
-     "Cook food",
-     "Run fast",
-     "Sleep in cheese"
+     "He feels cold",
+     "He becomes a boy",
+     "He forgets to talk",
+     "He swims faster"
     ],
     "answer": 1,
-    "explain": "小米的天賦和夢想都是料理，所以答案是熱愛做菜。"
+    "explain": "路卡是海怪，上岸後會變成人形男孩，所以他在陸地看起來是普通孩子。"
    },
    "platform": "disney"
   },
   "inter": {
-   "title": "The Princess Bride",
-   "zhTitle": "公主新娘",
-   "year": "1987",
-   "theme": "經典童話與勇氣",
-   "channel": "LionsgateFilmsUK",
-   "trailer": "P9FRDyTerZA",
-   "zhIntro": "爺爺床邊故事的經典：劍客、公主、強盜、巨人與海盜船長，一段又驚險又爆笑的童話冒險。",
+   "title": "Jumanji",
+   "zhTitle": "野蠻遊戲",
+   "year": "1995",
+   "theme": "冒險與責任",
+   "channel": "Sony Pictures Entertainment",
+   "trailer": "SLiWA0DIMQw",
+   "zhIntro": "一副神祕桌上遊戲，每擲一次骰子就放出叢林裡的猛獸，直到有人完成遊戲，一切才會回到正常。多年後兩位孩子把遊戲挖出來……",
    "vocab": [
     [
-     "princess",
-     "/ˈprɪnsɛs/",
+     "board game",
+     "/bɔrd ɡem/",
      "名詞",
-     "公主",
-     "The princess waits for love.",
-     "公主等待真愛。"
+     "桌上遊戲",
+     "Jumanji is a board game.",
+     "野蠻遊戲是一種桌上遊戲。"
     ],
     [
-     "sword",
-     "/sɔrd/",
+     "jungle",
+     "/ˈdʒʌŋɡḷ/",
      "名詞",
-     "劍",
-     "The heroes fight with swords.",
-     "英雄用劍對決。"
+     "叢林",
+     "The game brings a jungle into the town.",
+     "遊戲把叢林帶進小鎮。"
     ],
     [
-     "island",
-     "/ˈaɪlənd/",
-     "名詞",
-     "小島",
-     "Sailing starts on a quiet farm; but adventure reaches an island too.",
-     "冒險一路航行到小島。"
-    ],
-    [
-     "poison",
-     "/ˈpɔɪzən/",
-     "名詞",
-     "毒藥",
-     "The bad man uses poison.",
-     "壞人下毒。"
-    ],
-    [
-     "clever",
-     "/ˈklɛvɚ/",
-     "形容詞",
-     "機智的",
-     "Westley is very clever.",
-     "威斯特利很機智。"
-    ],
-    [
-     "escape",
-     "/ɪˈskep/",
+     "roll",
+     "/rol/",
      "動詞",
-     "逃脫",
-     "They escape from danger.",
-     "他們逃離危險。"
+     "擲（骰）",
+     "They roll the dice twice.",
+     "他們擲了兩次骰子。"
+    ],
+    [
+     "finish",
+     "/ˈfɪnɪʃ/",
+     "動詞",
+     "完成",
+     "Finish the game to end the chaos.",
+     "完成遊戲才能結束混亂。"
+    ],
+    [
+     "drum",
+     "/drʌm/",
+     "名詞",
+     "鼓",
+     "The drums beat from the floor.",
+     "鼓聲從地板傳來。"
+    ],
+    [
+     "ride",
+     "/raɪd/",
+     "動詞",
+     "騎乘",
+     "A rhino runs through the museum.",
+     "犀牛衝過博物館。"
     ]
    ],
    "quiz": {
-    "q": "What kind of movie is The Princess Bride?",
+    "q": "What must players do to end the chaos?",
     "options": [
-     "A documentary",
-     "A fairytale adventure",
-     "A news report",
-     "A science lesson"
+     "Throw the game away",
+     "Finish the whole game",
+     "Close the door",
+     "Call the police"
     ],
     "answer": 1,
-    "explain": "它是童話風的冒險電影：公主、劍客、巨人和神話元素一次到位，答案是童話冒險片。"
+    "explain": "電影設定是誰把遊戲玩到最後一格，現實才會恢復正常，答案是把遊戲完成。"
    },
-   "platform": "disney"
+   "platform": "jw"
   },
   "high": {
-   "title": "Slumdog Millionaire",
-   "zhTitle": "貧民百萬富翁",
-   "year": "2008",
-   "theme": "命運與真愛",
-   "channel": "Searchlight Pictures",
-   "trailer": "AIzbwV7on6Q",
-   "zhIntro": "孟買貧民窟青年參加益智問答節目答到最後一題，卻被懷疑作弊。他答題的每個答案，其實都來自坎坷的人生經歷。",
+   "title": "Forrest Gump",
+   "zhTitle": "阿甘正傳",
+   "year": "1994",
+   "theme": "純真與堅持",
+   "channel": "Paramount Movies",
+   "trailer": "bLvqoHBptjg",
+   "zhIntro": "智商不高但心地單純的阿甘，跑出了傳奇的一生：大學美式足球、戰場榮譽、乒乓外交、蝦船事業，他始終記得珍妮的話。",
    "vocab": [
     [
-     "millionaire",
-     "/ˌmɪljəˈnɛr/",
-     "名詞",
-     "百萬富翁",
-     "Can a slum kid become a millionaire?",
-     "貧民窟的孩子能變百萬富翁嗎。"
+     "naive",
+     "/naɪˈiv/",
+     "形容詞",
+     "天真的",
+     "People think Forrest is naive.",
+     "大家以為阿甘天真。"
     ],
     [
-     "contestant",
-     "/kənˈtɛstənt/",
+     "marathon",
+     "/ˈmærəˌθɑn/",
      "名詞",
-     "參賽者",
-     "The contestant answers every question.",
-     "參賽者答對每一題。"
+     "馬拉松",
+     "He runs a long, long marathon.",
+     "他跑了超長的馬拉松。"
     ],
     [
-     "cheat",
-     "/tʃit/",
-     "動詞",
-     "作弊",
-     "The police think he cheats.",
-     "警察以為他作弊。"
+     "honor",
+     "/ˈɑnɚ/",
+     "名詞",
+     "榮譽",
+     "He receives a military honor.",
+     "他獲頒軍事榮譽。"
     ],
     [
-     "childhood",
-     "/ˈtʃaɪldˌhʊd/",
+     "shrimp",
+     "/ʃrɪmp/",
      "名詞",
-     "童年",
-     "His childhood was full of hardship.",
-     "他的童年充滿苦難。"
+     "蝦子",
+     "He opens a shrimp boat company.",
+     "他開了捕蝦公司。"
     ],
     [
-     "fate",
-     "/fet/",
-     "名詞",
-     "命運",
-     "Is it fate, or luck?",
-     "是命運，還是運氣。"
+     "loyal",
+     "/ˈlɔɪəḷ/",
+     "形容詞",
+     "忠誠的",
+     "He stays loyal to his friends.",
+     "他對朋友始終忠誠。"
     ],
     [
      "destiny",
      "/ˈdɛstəni/",
      "名詞",
-     "天命",
-     "The film is written on destiny.",
-     "電影主題正是天命。"
+     "命運",
+     "Is it destiny, or just floating?",
+     "是命定，還是隨風飄零。"
     ]
    ],
    "quiz": {
-    "q": "Why do the police question Jamal?",
+    "q": "What is Forrest especially good at?",
     "options": [
-     "He stole money",
-     "They believe he cheated",
-     "He broke the buzzer",
-     "He left the show"
+     "Running fast",
+     "Cooking",
+     "Painting",
+     "Singing"
     ],
-    "answer": 1,
-    "explain": "一個貧民窟青年答對那麼多題，節目與警方都懷疑他作弊，於是開庭訊問。"
+    "answer": 0,
+    "explain": "那雙矯正器拿掉後，阿甘最厲害的就是跑——跑進球場也跑遍全國。"
    },
-   "platform": "disney"
+   "platform": "jw"
   }
  }
 }
