@@ -12,5 +12,19 @@ window.GEPT_VIDEO_LIBRARY = [
   "lvl": 2,
   "lvlName": "進階",
   "stat": "平均句長 15.6 字"
+ },
+ {
+  "date": "2026-12-23",
+  "en": "Are Korean kids still kids? – level 2",
+  "zh": "韓國孩子還是小孩嗎？ – 2級",
+  "src": "https://sokafirm-dev.github.io/english-adventure/media/article_2026-12-23.mp4",
+  "words": [
+   "childhood",
+   "cram",
+   "shot"
+  ],
+  "lvl": 2,
+  "lvlName": "進階",
+  "stat": "平均句長 14.9 字"
  }
 ];
