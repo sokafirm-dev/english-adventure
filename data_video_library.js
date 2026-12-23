@@ -26,5 +26,19 @@ window.GEPT_VIDEO_LIBRARY = [
   "lvl": 2,
   "lvlName": "進階",
   "stat": "平均句長 14.9 字"
+ },
+ {
+  "date": "2026-12-24",
+  "en": "Many weather apps – level 2",
+  "zh": "",
+  "src": "https://sokafirm-dev.github.io/english-adventure/media/article_2026-12-24.mp4",
+  "words": [
+   "term",
+   "forecast",
+   "estimate"
+  ],
+  "lvl": 2,
+  "lvlName": "進階",
+  "stat": "平均句長 13.1 字"
  }
 ];
