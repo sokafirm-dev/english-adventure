@@ -1,22 +1,22 @@
 window.GEPT_DAILY_ARTICLE = {
- "date": "2026-12-21",
- "title": "Diana’s black dress sells for millions of dollars",
- "titleZh": "黛安娜的黑色洋裝以數百萬美元的價格售出",
- "desc": "2026 was a record year for luxury sales.",
- "url": "https://sokafirm-dev.github.io/english-adventure/media/daily_article.mp4?v=2026-12-21",
+ "date": "2026-12-23",
+ "title": "Are Korean kids still kids? – level 2",
+ "titleZh": "韓國孩子還是小孩嗎？ – 2級",
+ "desc": "This report compares childhood in South Korea to the dark original story of Pinocchio , where adults shape children’s lives early.",
+ "url": "https://sokafirm-dev.github.io/english-adventure/media/daily_article.mp4?v=2026-12-23",
  "words": [
-  "luxury",
-  "rare",
-  "value"
+  "childhood",
+  "cram",
+  "shot"
  ],
  "wordZh": [
-  "奢華的",
-  "少見",
-  "重視／價值"
+  "童年",
+  "補習班",
+  "射擊"
  ],
  "wordDef": [
-  "expensive and high-quality things",
-  "not common or easy to find",
-  "how much money something is worth, or how important and useful it is to people"
+  "when a person is a child",
+  "to try to learn a lot of facts quickly just before a test or exam",
+  "a medical injection which helps a child grow taller"
  ]
 };
