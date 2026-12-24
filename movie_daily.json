@@ -1,218 +1,218 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-25",
  "movies": {
   "elem": {
-   "title": "Luca",
-   "zhTitle": "路卡的夏天",
-   "year": "2021",
-   "theme": "友誼與勇氣",
-   "channel": "Pixar",
-   "trailer": "mYfJxlgR2jw",
-   "zhIntro": "住在海底的海怪男孩路卡，上岸就會變成人形。他和新朋友阿貝托一起追求單車夢，經歷了一個難忘的夏天！",
+   "title": "The Secret Life of Pets",
+   "zhTitle": "寵物當家",
+   "year": "2016",
+   "theme": "寵物的一天",
+   "channel": "Illumination",
+   "trailer": "i-80SGWfEjM",
+   "zhIntro": "主人出門上班後，家裡的寵物偷偷開派對、聊天、體驗大冒險。當狗狗麥斯和好兄弟被大紐約的流浪狗追捕，一場拯救行動展開！",
    "vocab": [
     [
-     "summer",
-     "/ˈsʌmɚ/",
+     "pet",
+     "/pɛt/",
      "名詞",
-     "夏天",
-     "The movie happens in summer.",
-     "電影發生在夏天。"
+     "寵物",
+     "Max is a happy pet.",
+     "麥斯是一隻快樂的寵物。"
     ],
     [
-     "friend",
-     "/frɛnd/",
+     "dog",
+     "/dɔɡ/",
      "名詞",
-     "朋友",
-     "Luca finds a new friend.",
-     "路卡交了新朋友。"
+     "狗",
+     "The dogs run in the park.",
+     "狗狗在公園奔跑。"
     ],
     [
-     "swim",
-     "/swɪm/",
+     "walk",
+     "/wɔk/",
      "動詞",
-     "游泳",
-     "Sea monsters can swim well.",
-     "海怪游泳很厲害。"
+     "散步",
+     "They go for a walk.",
+     "牠們去散步。"
     ],
     [
-     "bicycle",
-     "/ˈbaɪsɪkḷ/",
-     "名詞",
-     "腳踏車",
-     "They want one bicycle.",
-     "他們想要一輛腳踏車。"
+     "wait",
+     "/wet/",
+     "動詞",
+     "等待",
+     "Pets wait for owners.",
+     "寵物等主人回家。"
     ],
     [
-     "secret",
-     "/ˈsikrɪt/",
+     "team",
+     "/tim/",
      "名詞",
-     "秘密",
-     "Keeping a secret is hard.",
-     "守住秘密不好當。"
+     "隊伍",
+     "The pets make a team.",
+     "寵物組成一支隊伍。"
     ],
     [
-     "town",
-     "/taʊn/",
-     "名詞",
-     "小鎮",
-     "They walk into a little town.",
-     "他們走進小鎮。"
+     "funny",
+     "/ˈfʌni/",
+     "形容詞",
+     "搞笑的",
+     "The movie is really funny.",
+     "這部片超搞笑。"
     ]
    ],
    "quiz": {
-    "q": "What happens to Luca on land?",
+    "q": "What do the pets do when owners leave home?",
     "options": [
-     "He feels cold",
-     "He becomes a boy",
-     "He forgets to talk",
-     "He swims faster"
+     "They sleep all day",
+     "They go out and have fun",
+     "They read books",
+     "They cook dinner"
     ],
     "answer": 1,
-    "explain": "路卡是海怪，上岸後會變成人形男孩，所以他在陸地看起來是普通孩子。"
+    "explain": "電影設定是：主人上班後，寵物會偷偷外出與聚會體驗自己的小世界，答案是外出開玩。"
+   },
+   "platform": "netflix"
+  },
+  "inter": {
+   "title": "Diary of a Wimpy Kid",
+   "zhTitle": "遜咖日記",
+   "year": "2021",
+   "theme": "校園成長",
+   "channel": "Wimpy Kid",
+   "trailer": "a_DhEoPJHes",
+   "zhIntro": "國中生葛瑞用日記記錄校園生活：減肉、報告、兄弟紛爭與友情考試，笑看大人的校園規則。",
+   "vocab": [
+    [
+     "diary",
+     "/ˈdaɪəri/",
+     "名詞",
+     "日記",
+     "Greg writes in his diary.",
+     "葛瑞在日記裡記錄。"
+    ],
+    [
+     "middle school",
+     "/ˈmɪdḷ skul/",
+     "名詞",
+     "國中",
+     "New middle school is scary.",
+     "新國中好可怕。"
+    ],
+    [
+     "popular",
+     "/ˈpɑpjəlɚ/",
+     "形容詞",
+     "受歡迎的",
+     "He wants to be popular.",
+     "他想變得受歡迎。"
+    ],
+    [
+     "embarrass",
+     "/ɪmˈbɛrəs/",
+     "動詞",
+     "使尷尬",
+     "His dad embarrasses him.",
+     "他爸爸令他丟臉。"
+    ],
+    [
+     "honest",
+     "/ˈɑnɪst/",
+     "形容詞",
+     "誠實的",
+     "Greg learns to be honest.",
+     "葛瑞學會誠實。"
+    ],
+    [
+     "brother",
+     "/ˈbrʌðɚ/",
+     "名詞",
+     "兄弟",
+     "His brother plays jokes.",
+     "他哥哥愛開玩笑。"
+    ]
+   ],
+   "quiz": {
+    "q": "Why does Greg keep a diary?",
+    "options": [
+     "For a history teacher",
+     "To record his school life",
+     "To learn English",
+     "To find a lost pet"
+    ],
+    "answer": 1,
+    "explain": "整部電影由葛瑞的日記視角展開，目的是記錄校園生活的點滴，答案是記錄校園生活。"
    },
    "platform": "disney"
   },
-  "inter": {
-   "title": "Jumanji",
-   "zhTitle": "野蠻遊戲",
-   "year": "1995",
-   "theme": "冒險與責任",
-   "channel": "Sony Pictures Entertainment",
-   "trailer": "SLiWA0DIMQw",
-   "zhIntro": "一副神祕桌上遊戲，每擲一次骰子就放出叢林裡的猛獸，直到有人完成遊戲，一切才會回到正常。多年後兩位孩子把遊戲挖出來……",
+  "high": {
+   "title": "The Intern",
+   "zhTitle": "高年級實習生",
+   "year": "2015",
+   "theme": "職場與世代交流",
+   "channel": "Warner Bros. Pictures",
+   "trailer": "ZU3Xban0Y6A",
+   "zhIntro": "七十歲的退休主管去新創公司當實習生，老派的西裝、手帕和白手帕，卻成了年輕女創辦人最可靠的支持。",
    "vocab": [
     [
-     "board game",
-     "/bɔrd ɡem/",
+     "intern",
+     "/ˈɪntɝn/",
      "名詞",
-     "桌上遊戲",
-     "Jumanji is a board game.",
-     "野蠻遊戲是一種桌上遊戲。"
+     "實習生",
+     "Ben becomes an intern again.",
+     "班又變成實習生。"
     ],
     [
-     "jungle",
-     "/ˈdʒʌŋɡḷ/",
+     "startup",
+     "/ˈstɑrtʌp/",
      "名詞",
-     "叢林",
-     "The game brings a jungle into the town.",
-     "遊戲把叢林帶進小鎮。"
+     "新創公司",
+     "She runs the startup alone.",
+     "她一個人撐起新創公司。"
     ],
     [
-     "roll",
-     "/rol/",
-     "動詞",
-     "擲（骰）",
-     "They roll the dice twice.",
-     "他們擲了兩次骰子。"
-    ],
-    [
-     "finish",
-     "/ˈfɪnɪʃ/",
-     "動詞",
-     "完成",
-     "Finish the game to end the chaos.",
-     "完成遊戲才能結束混亂。"
-    ],
-    [
-     "drum",
-     "/drʌm/",
+     "colleague",
+     "/ˈkɑliɡ/",
      "名詞",
-     "鼓",
-     "The drums beat from the floor.",
-     "鼓聲從地板傳來。"
+     "同事",
+     "He supports every young colleague.",
+     "他支持每位年輕同事。"
     ],
     [
-     "ride",
-     "/raɪd/",
+     "professional",
+     "/prəˈfɛʃənəḷ/",
+     "形容詞",
+     "專業的",
+     "He is professional and calm.",
+     "他專業又沉穩。"
+    ],
+    [
+     "burnout",
+     "/ˈbɝnˌaʊt/",
+     "名詞",
+     "身心耗竭",
+     "She starts to burn out.",
+     "她快累垮了。"
+    ],
+    [
+     "retire",
+     "/rɪˈtaɪr/",
      "動詞",
-     "騎乘",
-     "A rhino runs through the museum.",
-     "犀牛衝過博物館。"
+     "退休",
+     "He retired but missed work.",
+     "他退休了卻懷念工作。"
     ]
    ],
    "quiz": {
-    "q": "What must players do to end the chaos?",
+    "q": "What makes Ben a special intern?",
     "options": [
-     "Throw the game away",
-     "Finish the whole game",
-     "Close the door",
-     "Call the police"
+     "He is young and quiet",
+     "His age and rich life experience",
+     "He can code fast",
+     "He owns the company"
     ],
     "answer": 1,
-    "explain": "電影設定是誰把遊戲玩到最後一格，現實才會恢復正常，答案是把遊戲完成。"
+    "explain": "班的優勢正是人生閱歷：他的穩重與人情智慧對年輕創辦人是重要支柱。"
    },
-   "platform": "jw"
-  },
-  "high": {
-   "title": "Forrest Gump",
-   "zhTitle": "阿甘正傳",
-   "year": "1994",
-   "theme": "純真與堅持",
-   "channel": "Paramount Movies",
-   "trailer": "bLvqoHBptjg",
-   "zhIntro": "智商不高但心地單純的阿甘，跑出了傳奇的一生：大學美式足球、戰場榮譽、乒乓外交、蝦船事業，他始終記得珍妮的話。",
-   "vocab": [
-    [
-     "naive",
-     "/naɪˈiv/",
-     "形容詞",
-     "天真的",
-     "People think Forrest is naive.",
-     "大家以為阿甘天真。"
-    ],
-    [
-     "marathon",
-     "/ˈmærəˌθɑn/",
-     "名詞",
-     "馬拉松",
-     "He runs a long, long marathon.",
-     "他跑了超長的馬拉松。"
-    ],
-    [
-     "honor",
-     "/ˈɑnɚ/",
-     "名詞",
-     "榮譽",
-     "He receives a military honor.",
-     "他獲頒軍事榮譽。"
-    ],
-    [
-     "shrimp",
-     "/ʃrɪmp/",
-     "名詞",
-     "蝦子",
-     "He opens a shrimp boat company.",
-     "他開了捕蝦公司。"
-    ],
-    [
-     "loyal",
-     "/ˈlɔɪəḷ/",
-     "形容詞",
-     "忠誠的",
-     "He stays loyal to his friends.",
-     "他對朋友始終忠誠。"
-    ],
-    [
-     "destiny",
-     "/ˈdɛstəni/",
-     "名詞",
-     "命運",
-     "Is it destiny, or just floating?",
-     "是命定，還是隨風飄零。"
-    ]
-   ],
-   "quiz": {
-    "q": "What is Forrest especially good at?",
-    "options": [
-     "Running fast",
-     "Cooking",
-     "Painting",
-     "Singing"
-    ],
-    "answer": 0,
-    "explain": "那雙矯正器拿掉後，阿甘最厲害的就是跑——跑進球場也跑遍全國。"
-   },
-   "platform": "jw"
+   "platform": "netflix"
   }
  }
 }
