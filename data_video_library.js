@@ -40,5 +40,19 @@ window.GEPT_VIDEO_LIBRARY = [
   "lvl": 2,
   "lvlName": "進階",
   "stat": "平均句長 13.1 字"
+ },
+ {
+  "date": "2026-12-25",
+  "en": "Man gives food to dogs – level 2",
+  "zh": "人餵狗吃東西——2級",
+  "src": "https://sokafirm-dev.github.io/english-adventure/media/article_2026-12-25.mp4",
+  "words": [
+   "vaccinate",
+   "abandoned",
+   "rid"
+  ],
+  "lvl": 2,
+  "lvlName": "進階",
+  "stat": "平均句長 16.1 字"
  }
 ];
