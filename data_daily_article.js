@@ -1,22 +1,22 @@
 window.GEPT_DAILY_ARTICLE = {
- "date": "2026-12-25",
- "title": "Man gives food to dogs – level 2",
- "titleZh": "人餵狗吃東西——2級",
- "desc": "A man in Jordan spends around 1,400 dollars every month to feed and vaccinate street dogs.",
- "url": "https://sokafirm-dev.github.io/english-adventure/media/daily_article.mp4?v=2026-12-25",
+ "date": "2026-12-26",
+ "title": "Pianist plays in the mountains – level 2",
+ "titleZh": "鋼琴家在山中演奏 – 2 級",
+ "desc": "Chinese pianist Lang Lang played at Jungfraujoch, the highest railway station in Europe.",
+ "url": "https://sokafirm-dev.github.io/english-adventure/media/daily_article.mp4?v=2026-12-26",
  "words": [
-  "vaccinate",
-  "abandoned",
-  "rid"
+  "performance",
+  "scenery",
+  "exchange"
  ],
  "wordZh": [
-  "接種疫苗",
-  "棄",
-  "擺脫"
+  "表現",
+  "風景",
+  "交換"
  ],
  "wordDef": [
-  "to give a person or animal a vaccine which stops them from getting a disease",
-  "when someone is without the care or help of others",
-  "to throw away or destroy something that you no longer want"
+  "when an artist sings, plays or dances in front of people",
+  "a beautiful place, especially the nature",
+  "when you give and get something back"
  ]
 };
