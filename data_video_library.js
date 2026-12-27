@@ -82,5 +82,19 @@ window.GEPT_VIDEO_LIBRARY = [
   "lvl": 2,
   "lvlName": "進階",
   "stat": "平均句長 12.8 字"
+ },
+ {
+  "date": "2026-12-28",
+  "en": "Pianist plays in the mountains – level 2",
+  "zh": "鋼琴家在山中演奏 – 2 級",
+  "src": "https://sokafirm-dev.github.io/english-adventure/media/article_2026-12-28.mp4",
+  "words": [
+   "performance",
+   "scenery",
+   "exchange"
+  ],
+  "lvl": 2,
+  "lvlName": "進階",
+  "stat": "平均句長 12.8 字"
  }
 ];
