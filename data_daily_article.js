@@ -1,22 +1,22 @@
 window.GEPT_DAILY_ARTICLE = {
- "date": "2026-12-28",
- "title": "Pianist plays in the mountains – level 2",
- "titleZh": "鋼琴家在山中演奏 – 2 級",
- "desc": "Chinese pianist Lang Lang played at Jungfraujoch, the highest railway station in Europe.",
- "url": "https://sokafirm-dev.github.io/english-adventure/media/daily_article.mp4?v=2026-12-28",
+ "date": "2026-12-29",
+ "title": "Search for extraterrestrial life – level 2",
+ "titleZh": "尋找外星生命 – 2 級",
+ "desc": "Francis Drake was the first scientist who looked for life outside our planet.",
+ "url": "https://sokafirm-dev.github.io/english-adventure/media/daily_article.mp4?v=2026-12-29",
  "words": [
-  "performance",
-  "scenery",
-  "exchange"
+  "conclude",
+  "detect",
+  "UFO"
  ],
  "wordZh": [
-  "表現",
-  "風景",
-  "交換"
+  "得出結論",
+  "探測",
+  "飛碟"
  ],
  "wordDef": [
-  "when an artist sings, plays or dances in front of people",
-  "a beautiful place, especially the nature",
-  "when you give and get something back"
+  "to have a result or opinion after thinking about something",
+  "to discover that something exists",
+  "a flying object which people can’t explain"
  ]
 };
