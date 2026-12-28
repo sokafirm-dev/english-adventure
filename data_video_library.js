@@ -96,5 +96,19 @@ window.GEPT_VIDEO_LIBRARY = [
   "lvl": 2,
   "lvlName": "進階",
   "stat": "平均句長 12.8 字"
+ },
+ {
+  "date": "2026-12-29",
+  "en": "Search for extraterrestrial life – level 2",
+  "zh": "尋找外星生命 – 2 級",
+  "src": "https://sokafirm-dev.github.io/english-adventure/media/article_2026-12-29.mp4",
+  "words": [
+   "conclude",
+   "detect",
+   "UFO"
+  ],
+  "lvl": 2,
+  "lvlName": "進階",
+  "stat": "平均句長 13.7 字"
  }
 ];
