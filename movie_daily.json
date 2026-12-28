@@ -1,218 +1,218 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "movies": {
   "elem": {
-   "title": "Toy Story 5",
-   "zhTitle": "玩具總動員 5",
-   "year": "2026",
-   "theme": "玩具的友情",
-   "channel": "Pixar",
-   "trailer": "c51ND9Hdbw0",
-   "zhIntro": "胡迪和巴斯光年這些心愛的玩具又回來了！當新的電動玩具出現，傳統玩具遇到大挑戰，一群好朋友要一起想辦法。",
+   "title": "Paddington",
+   "zhTitle": "柏靈頓熊",
+   "year": "2014",
+   "theme": "善良與家庭",
+   "channel": "StudioCanal UK",
+   "trailer": "qFuzMlfZGWM",
+   "zhIntro": "一隻來自南美洲秘魯的小熊，戴著帽子來到倫敦，被布朗一家人收留。牠善良又愛幫助人，卻也常常鬧出爆笑的意外。",
    "vocab": [
     [
-     "toy",
-     "/tɔɪ/",
+     "bear",
+     "/bɛr/",
      "名詞",
-     "玩具",
-     "The toys play together.",
-     "玩具們一起玩。"
+     "熊",
+     "Paddington is a small bear.",
+     "柏靈頓是一隻小熊。"
     ],
     [
-     "friend",
-     "/frɛnd/",
+     "station",
+     "/ˈsteʃən/",
      "名詞",
-     "朋友",
-     "Woody is Buzz's best friend.",
-     "胡迪是巴斯最好的朋友。"
+     "車站",
+     "He arrives at the train station.",
+     "他抵達火車站。"
     ],
     [
-     "play",
-     "/ple/",
+     "family",
+     "/ˈfæməli/",
+     "名詞",
+     "家庭",
+     "The Brown family helps him.",
+     "布朗家庭幫助牠。"
+    ],
+    [
+     "spill",
+     "/spɪl/",
      "動詞",
-     "玩",
-     "Kids play with toys every day.",
-     "孩子每天玩玩具。"
+     "溢出；打翻",
+     "He spills orange marmalade.",
+     "牠打翻了柳橙果醬。"
     ],
     [
-     "team",
-     "/tim/",
-     "名詞",
-     "隊伍",
-     "The toys make a great team.",
-     "玩具們組成很棒的隊伍。"
-    ],
-    [
-     "rescue",
-     "/ˈrɛskju/",
-     "動詞",
-     "拯救",
-     "The toys rescue each other.",
-     "玩具們互相拯救。"
-    ],
-    [
-     "happy",
-     "/ˈhæpi/",
+     "polite",
+     "/pəˈlaɪt/",
      "形容詞",
-     "開心的",
-     "The toys feel happy together.",
-     "玩具們在一起很開心。"
+     "有禮貌的",
+     "Paddington is very polite.",
+     "柏靈頓非常有禮貌。"
+    ],
+    [
+     "home",
+     "/hom/",
+     "名詞",
+     "家",
+     "The bears find a new home.",
+     "熊找到新的家。"
     ]
    ],
    "quiz": {
-    "q": "What do the toys want to do together?",
+    "q": "What kind of bear is Paddington?",
     "options": [
-     "Sleep all day",
-     "Stay in the box",
-     "Help each other",
-     "Watch TV"
-    ],
-    "answer": 2,
-    "explain": "整套《玩具總動員》都在講玩具互相幫助的好朋友心情，所以他們最想的是幫助彼此。"
-   },
-   "platform": "disney"
-  },
-  "inter": {
-   "title": "A Dog's Purpose",
-   "zhTitle": "為了與你相遇",
-   "year": "2017",
-   "theme": "陪伴與使命",
-   "channel": "Universal Pictures",
-   "trailer": "1jLOOCADTGs",
-   "zhIntro": "一隻小狗輪迴轉世了好幾次，每次都努力找到自己存在的意義，最後回到最初的主人伊森身邊。",
-   "vocab": [
-    [
-     "dog",
-     "/dɔɡ/",
-     "名詞",
-     "狗",
-     "The dog remembers his owner.",
-     "那隻狗記得牠的主人。"
-    ],
-    [
-     "purpose",
-     "/ˈpɝpəs/",
-     "名詞",
-     "意義；目的",
-     "The dog asks about life's purpose.",
-     "狗一直在想生命的意義。"
-    ],
-    [
-     "owner",
-     "/ˈonɚ/",
-     "名詞",
-     "主人",
-     "Bailey finds his first owner.",
-     "貝利找到第一個主人。"
-    ],
-    [
-     "farm",
-     "/fɑrm/",
-     "名詞",
-     "農場",
-     "Ethan grows up on a farm.",
-     "伊森在農場長大。"
-    ],
-    [
-     "miss",
-     "/mɪs/",
-     "動詞",
-     "想念",
-     "The dog misses Ethan.",
-     "狗很想念伊森。"
-    ],
-    [
-     "reunion",
-     "/ˌriˈjunjən/",
-     "名詞",
-     "重逢",
-     "The ending is a warm reunion.",
-     "結局是溫暖的重逢。"
-    ]
-   ],
-   "quiz": {
-    "q": "What does the dog keep looking for?",
-    "options": [
-     "A new park",
-     "His purpose in life",
-     "A faster runner",
-     "A bigger bone"
+     "A very rude bear",
+     "A kind and polite bear",
+     "A scary bear",
+     "A bear who sleeps all day"
     ],
     "answer": 1,
-    "explain": "劇情主軸就是小狗追尋生命意義，最後明白陪伴主人就是牠的使命，答案是生命的意義。"
+    "explain": "柏靈頓見到人都會脫帽說 Please 和 Thank you，是一隻善良又有禮貌的熊。"
+   },
+   "platform": "jw"
+  },
+  "inter": {
+   "title": "Harry Potter and the Sorcerer's Stone",
+   "zhTitle": "哈利波特：神秘的魔法石",
+   "year": "2001",
+   "theme": "魔法與友誼",
+   "channel": "HBO Max",
+   "trailer": "5wUzpKCAD6k",
+   "zhIntro": "住樓梯下儲藏室的哈利，11 歲生日當天收到霍格華茲魔法學校的入學信，從此走進魔法世界，並和榮恩、妙麗結下深刻友誼。",
+   "vocab": [
+    [
+     "wizard",
+     "/ˈwɪzɚd/",
+     "名詞",
+     "巫師",
+     "Harry is a young wizard.",
+     "哈利是年輕的巫師。"
+    ],
+    [
+     "letter",
+     "/ˈlɛtɚ/",
+     "名詞",
+     "信件",
+     "A magic letter arrives at his home.",
+     "魔法信寄到家裡。"
+    ],
+    [
+     "school",
+     "/skul/",
+     "名詞",
+     "學校",
+     "Hogwarts is a special school.",
+     "霍格華茲是很特別的學校。"
+    ],
+    [
+     "broomstick",
+     "/ˈbrumˌstɪk/",
+     "名詞",
+     "飛天掃帚",
+     "He rides a broomstick in games.",
+     "他在賽程中騎飛天掃帚。"
+    ],
+    [
+     "spell",
+     "/spɛl/",
+     "名詞",
+     "咒語",
+     "Students learn new spells.",
+     "學生們學新咒語。"
+    ],
+    [
+     "secret",
+     "/ˈsikrɪt/",
+     "名詞",
+     "秘密",
+     "The stone is a big secret.",
+     "魔法石是個大秘密。"
+    ]
+   ],
+   "quiz": {
+    "q": "Why is Harry's life different on his 11th birthday?",
+    "options": [
+     "He moves to a new city",
+     "He is invited to a magic school",
+     "His uncle gets a new job",
+     "He wins a prize"
+    ],
+    "answer": 1,
+    "explain": "隨著魔法石事件的線索：「霍格華茲的邀請函」收到後，哈利才踏入魔法世界，所以答案是獲邀入魔法學校。"
    },
    "platform": "jw"
   },
   "high": {
-   "title": "Sully",
-   "zhTitle": "薩利機長：哈德遜奇蹟",
-   "year": "2016",
-   "theme": "專業與判斷",
-   "channel": "Warner Bros. Pictures",
-   "trailer": "mjKEXxO2KNE",
-   "zhIntro": "飛機起飛不久鳥擊停擺引擎，機長沙林博格 208 秒決定迫降哈德遜河，全機 155 人全部生還。",
+   "title": "The Social Network",
+   "zhTitle": "社群網戰",
+   "year": "2010",
+   "theme": "野心與代價",
+   "channel": "Sony Pictures Entertainment",
+   "trailer": "lB95KLmpLR4",
+   "zhIntro": "哈佛學生祖克柏在一夜間寫出臉書的雛形，成為最年輕的億萬富翁，也與摯友對簿公堂。",
    "vocab": [
     [
-     "pilot",
-     "/ˈpaɪlət/",
+     "website",
+     "/ˈwɛbˌsaɪt/",
      "名詞",
-     "機長；飛行員",
-     "The pilot stays calm.",
-     "機長保持冷靜。"
+     "網站",
+     "The website spreads to schools.",
+     "網站在各校蔓延。"
     ],
     [
-     "engine",
-     "/ˈɛndʒɪn/",
-     "名詞",
-     "引擎",
-     "Both engines stop working.",
-     "兩具引擎都停止運作。"
+     "ambitious",
+     "/æmˈbɪʃəs/",
+     "形容詞",
+     "有野心的",
+     "He is brilliant and ambitious.",
+     "他聰明又有野心。"
     ],
     [
-     "landing",
-     "/ˈlændɪŋ/",
+     "lawsuit",
+     "/ˈlɔˌsut/",
      "名詞",
-     "降落",
-     "The river landing is historic.",
-     "河面降落是歷史奇蹟。"
+     "訴訟",
+     "Old friends file lawsuits.",
+     "昔日好友提告。"
     ],
     [
-     "evacuate",
-     "/ɪˈvækjuet/",
+     "betray",
+     "/bɪˈtre/",
      "動詞",
-     "撤離",
-     "Passengers evacuate onto rescue boats.",
-     "乘客撤離到救難船上。"
+     "背叛",
+     "Did he betray his friend?",
+     "他開始懷疑是否背叛了朋友。"
     ],
     [
-     "judgment",
-     "/ˈdʒʌdʒmənt/",
-     "名詞",
-     "判斷",
-     "He trusts his judgment.",
-     "他相信自己的判斷。"
+     "expand",
+     "/ɪkˈspænd/",
+     "動詞",
+     "擴張",
+     "He wants to expand fast.",
+     "他想快速擴張。"
     ],
     [
-     "investigation",
-     "/ɪnˌvɛstɪˈgeʃən/",
+     "value",
+     "/ˈvælju/",
      "名詞",
-     "調查",
-     "The investigation reviews everything.",
-     "調查單位重新檢視一切。"
+     "價值",
+     "The company's value explodes.",
+     "公司的價值暴漲。"
     ]
    ],
    "quiz": {
-    "q": "Where does Captain Sully land the plane?",
+    "q": "What website does Mark create in the film?",
     "options": [
-     "At a nearby airport",
-     "On the Hudson River",
-     "In a field",
-     "Back at the start"
+     "YouTube",
+     "Facebook",
+     "Twitter",
+     "Amazon"
     ],
     "answer": 1,
-    "explain": "評估後回了兩座機場都來不及，他選擇迫降哈德遜河，全機生還。"
+    "explain": "影片改編自馬克・祖克柏創立 Facebook 的真實爭議故事。"
    },
-   "platform": "jw"
+   "platform": "netflix"
   }
  }
 }
