@@ -110,5 +110,19 @@ window.GEPT_VIDEO_LIBRARY = [
   "lvl": 2,
   "lvlName": "進階",
   "stat": "平均句長 13.7 字"
+ },
+ {
+  "date": "2026-12-30",
+  "en": "Why people stutter – level 2",
+  "zh": "為什麼人們會口吃 – 2 級",
+  "src": "https://sokafirm-dev.github.io/english-adventure/media/article_2026-12-30.mp4",
+  "words": [
+   "genetic",
+   "techniques",
+   "obvious"
+  ],
+  "lvl": 2,
+  "lvlName": "進階",
+  "stat": "平均句長 14.4 字"
  }
 ];
