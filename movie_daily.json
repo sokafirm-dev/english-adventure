@@ -1,216 +1,216 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "movies": {
   "elem": {
-   "title": "Paddington",
-   "zhTitle": "柏靈頓熊",
-   "year": "2014",
-   "theme": "善良與家庭",
-   "channel": "StudioCanal UK",
-   "trailer": "qFuzMlfZGWM",
-   "zhIntro": "一隻來自南美洲秘魯的小熊，戴著帽子來到倫敦，被布朗一家人收留。牠善良又愛幫助人，卻也常常鬧出爆笑的意外。",
+   "title": "Kung Fu Panda",
+   "zhTitle": "功夫熊貓",
+   "year": "2008",
+   "theme": "相信自己",
+   "channel": "Universal Kids",
+   "trailer": "NRc-ze7Wrxw",
+   "zhIntro": "胖胖的熊貓波是麵店兒子，卻夢想學功夫。意外的機會讓他成了神龍大俠，他要用努力證明自己可以做到！",
    "vocab": [
     [
-     "bear",
-     "/bɛr/",
+     "panda",
+     "/ˈpændə/",
      "名詞",
-     "熊",
-     "Paddington is a small bear.",
-     "柏靈頓是一隻小熊。"
+     "熊貓",
+     "Po is a funny panda.",
+     "波是一隻搞笑的熊貓。"
     ],
     [
-     "station",
-     "/ˈsteʃən/",
+     "dream",
+     "/drim/",
      "名詞",
-     "車站",
-     "He arrives at the train station.",
-     "他抵達火車站。"
+     "夢想",
+     "His dream is to learn kung fu.",
+     "他的夢想是學功夫。"
     ],
     [
-     "family",
-     "/ˈfæməli/",
-     "名詞",
-     "家庭",
-     "The Brown family helps him.",
-     "布朗家庭幫助牠。"
-    ],
-    [
-     "spill",
-     "/spɪl/",
+     "train",
+     "/tren/",
      "動詞",
-     "溢出；打翻",
-     "He spills orange marmalade.",
-     "牠打翻了柳橙果醬。"
+     "訓練",
+     "He trains very hard every day.",
+     "他每天拼命練習。"
     ],
     [
-     "polite",
-     "/pəˈlaɪt/",
+     "strong",
+     "/strɔŋ/",
      "形容詞",
-     "有禮貌的",
-     "Paddington is very polite.",
-     "柏靈頓非常有禮貌。"
+     "強壯的",
+     "Exercise makes him strong.",
+     "運動讓他變強壯。"
     ],
     [
-     "home",
-     "/hom/",
+     "believe",
+     "/bɪˈliv/",
+     "動詞",
+     "相信",
+     "His friends believe in him.",
+     "朋友們相信他。"
+    ],
+    [
+     "noodle",
+     "/ˈnudḷ/",
      "名詞",
-     "家",
-     "The bears find a new home.",
-     "熊找到新的家。"
+     "麵條",
+     "His dad makes noodles.",
+     "他爸爸做麵條。"
     ]
    ],
    "quiz": {
-    "q": "What kind of bear is Paddington?",
+    "q": "What is Po's dream?",
     "options": [
-     "A very rude bear",
-     "A kind and polite bear",
-     "A scary bear",
-     "A bear who sleeps all day"
+     "To sell noodles",
+     "To learn kung fu",
+     "To fly a kite",
+     "To sleep all day"
     ],
     "answer": 1,
-    "explain": "柏靈頓見到人都會脫帽說 Please 和 Thank you，是一隻善良又有禮貌的熊。"
+    "explain": "波一直夢想成為功夫高手，雖然一開始大家不相信他，最後他用努力完成了夢想。"
    },
-   "platform": "jw"
+   "platform": "netflix"
   },
   "inter": {
-   "title": "Harry Potter and the Sorcerer's Stone",
-   "zhTitle": "哈利波特：神秘的魔法石",
-   "year": "2001",
-   "theme": "魔法與友誼",
-   "channel": "HBO Max",
-   "trailer": "5wUzpKCAD6k",
-   "zhIntro": "住樓梯下儲藏室的哈利，11 歲生日當天收到霍格華茲魔法學校的入學信，從此走進魔法世界，並和榮恩、妙麗結下深刻友誼。",
+   "title": "Wonder",
+   "zhTitle": "奇蹟男孩",
+   "year": "2017",
+   "theme": "善良與勇氣",
+   "channel": "Lionsgate Movies",
+   "trailer": "ZDPEKXx_lAI",
+   "zhIntro": "患有面部差異的小男孩奧吉，第一次踏進一般學校。班上同學從異樣眼光，慢慢學會選擇善良與友誼。",
    "vocab": [
     [
-     "wizard",
-     "/ˈwɪzɚd/",
-     "名詞",
-     "巫師",
-     "Harry is a young wizard.",
-     "哈利是年輕的巫師。"
+     "kind",
+     "/kaɪnd/",
+     "形容詞",
+     "善良的",
+     "The movie says: choose kind.",
+     "電影說：選擇善良。"
     ],
     [
-     "letter",
-     "/ˈlɛtɚ/",
+     "classmate",
+     "/ˈklæsˌmet/",
      "名詞",
-     "信件",
-     "A magic letter arrives at his home.",
-     "魔法信寄到家裡。"
+     "同學",
+     "Auggie meets new classmates.",
+     "奧吉遇到新同學。"
     ],
     [
-     "school",
-     "/skul/",
-     "名詞",
-     "學校",
-     "Hogwarts is a special school.",
-     "霍格華茲是很特別的學校。"
+     "difficult",
+     "/ˈdɪfəkəlt/",
+     "形容詞",
+     "困難的",
+     "His first school day is difficult.",
+     "他上學第一天很難熬。"
     ],
     [
-     "broomstick",
-     "/ˈbrumˌstɪk/",
-     "名詞",
-     "飛天掃帚",
-     "He rides a broomstick in games.",
-     "他在賽程中騎飛天掃帚。"
+     "support",
+     "/səˈpɔrt/",
+     "動詞",
+     "支持",
+     "His family supports him.",
+     "家人支持他。"
     ],
     [
-     "spell",
-     "/spɛl/",
+     "friendship",
+     "/ˈfrɛndʃɪp/",
      "名詞",
-     "咒語",
-     "Students learn new spells.",
-     "學生們學新咒語。"
+     "友誼",
+     "Real friendship grows slowly.",
+     "真正的友誼慢慢長大。"
     ],
     [
-     "secret",
-     "/ˈsikrɪt/",
-     "名詞",
-     "秘密",
-     "The stone is a big secret.",
-     "魔法石是個大秘密。"
+     "smile",
+     "/smaɪl/",
+     "動詞",
+     "微笑",
+     "A smile can change a day.",
+     "一句微笑能改變一天。"
     ]
    ],
    "quiz": {
-    "q": "Why is Harry's life different on his 11th birthday?",
+    "q": "What does the movie mainly teach?",
     "options": [
-     "He moves to a new city",
-     "He is invited to a magic school",
-     "His uncle gets a new job",
-     "He wins a prize"
+     "How to win a contest",
+     "To be kind to others",
+     "How to cook dinner",
+     "How to move house"
     ],
     "answer": 1,
-    "explain": "隨著魔法石事件的線索：「霍格華茲的邀請函」收到後，哈利才踏入魔法世界，所以答案是獲邀入魔法學校。"
+    "explain": "《奇蹟男孩》主旨就是「Choose Kind 選擇善良」，所以核心訊息是善待他人。"
    },
    "platform": "jw"
   },
   "high": {
-   "title": "The Social Network",
-   "zhTitle": "社群網戰",
-   "year": "2010",
-   "theme": "野心與代價",
-   "channel": "Sony Pictures Entertainment",
-   "trailer": "lB95KLmpLR4",
-   "zhIntro": "哈佛學生祖克柏在一夜間寫出臉書的雛形，成為最年輕的億萬富翁，也與摯友對簿公堂。",
+   "title": "The Pursuit of Happyness",
+   "zhTitle": "當幸福來敲門",
+   "year": "2006",
+   "theme": "絕境中的奮鬥",
+   "channel": "Sony Pictures Home Entertainment",
+   "trailer": "5GYP-HSmtFY",
+   "zhIntro": "克里斯・加德納是個破產推銷員，帶著兒子睡地鐵站、排收容所，卻從不放棄成為股票經紀人的夢想。這是真實故事改編的經典勵志片。",
    "vocab": [
     [
-     "website",
-     "/ˈwɛbˌsaɪt/",
+     "pursuit",
+     "/pɚˈsut/",
      "名詞",
-     "網站",
-     "The website spreads to schools.",
-     "網站在各校蔓延。"
+     "追求；追尋",
+     "Never give up the pursuit of your dream.",
+     "別放棄對夢想的追求。"
     ],
     [
-     "ambitious",
-     "/æmˈbɪʃəs/",
+     "internship",
+     "/ˈɪntɚnʃɪp/",
+     "名詞",
+     "實習",
+     "He fights for one unpaid internship.",
+     "他拚命爭取一份無薪實習。"
+    ],
+    [
+     "struggle",
+     "/ˈstrʌɡḷ/",
+     "動詞",
+     "掙扎；奮鬥",
+     "He struggles to pay the bills.",
+     "他為付帳單苦苦掙扎。"
+    ],
+    [
+     "homeless",
+     "/ˈhomlɪs/",
      "形容詞",
-     "有野心的",
-     "He is brilliant and ambitious.",
-     "他聰明又有野心。"
+     "無家可歸的",
+     "One night they were homeless.",
+     "有一晚他們無家可歸。"
     ],
     [
-     "lawsuit",
-     "/ˈlɔˌsut/",
+     "opportunity",
+     "/ˌɑpɚˈtunəti/",
      "名詞",
-     "訴訟",
-     "Old friends file lawsuits.",
-     "昔日好友提告。"
+     "機會",
+     "Wait for the right opportunity.",
+     "等候適當的時機。"
     ],
     [
-     "betray",
-     "/bɪˈtre/",
-     "動詞",
-     "背叛",
-     "Did he betray his friend?",
-     "他開始懷疑是否背叛了朋友。"
-    ],
-    [
-     "expand",
-     "/ɪkˈspænd/",
-     "動詞",
-     "擴張",
-     "He wants to expand fast.",
-     "他想快速擴張。"
-    ],
-    [
-     "value",
-     "/ˈvælju/",
+     "determination",
+     "/dɪˌtɝməˈneʃən/",
      "名詞",
-     "價值",
-     "The company's value explodes.",
-     "公司的價值暴漲。"
+     "毅力；決心",
+     "His determination is amazing.",
+     "他的毅力驚人。"
     ]
    ],
    "quiz": {
-    "q": "What website does Mark create in the film?",
+    "q": "What job does Chris dream of getting?",
     "options": [
-     "YouTube",
-     "Facebook",
-     "Twitter",
-     "Amazon"
+     "A taxi driver",
+     "A stockbroker",
+     "A chef",
+     "A lawyer"
     ],
     "answer": 1,
-    "explain": "影片改編自馬克・祖克柏創立 Facebook 的真實爭議故事。"
+    "explain": "故事的重心是克里斯爭取證券公司的實習、最終成為股票經紀人（stockbroker）。"
    },
    "platform": "netflix"
   }
