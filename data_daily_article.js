@@ -1,22 +1,22 @@
 window.GEPT_DAILY_ARTICLE = {
- "date": "2026-12-29",
- "title": "Search for extraterrestrial life – level 2",
- "titleZh": "尋找外星生命 – 2 級",
- "desc": "Francis Drake was the first scientist who looked for life outside our planet.",
- "url": "https://sokafirm-dev.github.io/english-adventure/media/daily_article.mp4?v=2026-12-29",
+ "date": "2026-12-30",
+ "title": "Why people stutter – level 2",
+ "titleZh": "為什麼人們會口吃 – 2 級",
+ "desc": "Reports say that 70 million people worldwide stutter.",
+ "url": "https://sokafirm-dev.github.io/english-adventure/media/daily_article.mp4?v=2026-12-30",
  "words": [
-  "conclude",
-  "detect",
-  "UFO"
+  "genetic",
+  "techniques",
+  "obvious"
  ],
  "wordZh": [
-  "得出結論",
-  "探測",
-  "飛碟"
+  "遺傳的",
+  "技巧",
+  "明顯的"
  ],
  "wordDef": [
-  "to have a result or opinion after thinking about something",
-  "to discover that something exists",
-  "a flying object which people can’t explain"
+  "genes or information in the body that pass from one parents to children",
+  "the way to do something",
+  "something that people can see"
  ]
 };
