@@ -124,5 +124,19 @@ window.GEPT_VIDEO_LIBRARY = [
   "lvl": 2,
   "lvlName": "進階",
   "stat": "平均句長 14.4 字"
+ },
+ {
+  "date": "2026-12-31",
+  "en": "Robot fixes railway wires – level 2",
+  "zh": "機器人修復鐵路電線 – 2 級",
+  "src": "https://sokafirm-dev.github.io/english-adventure/media/article_2026-12-31.mp4",
+  "words": [
+   "giant",
+   "electrocution",
+   "crane"
+  ],
+  "lvl": 2,
+  "lvlName": "進階",
+  "stat": "平均句長 13.5 字"
  }
 ];
