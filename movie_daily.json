@@ -1,218 +1,218 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "movies": {
   "elem": {
-   "title": "Kung Fu Panda",
-   "zhTitle": "功夫熊貓",
-   "year": "2008",
-   "theme": "相信自己",
-   "channel": "Universal Kids",
-   "trailer": "NRc-ze7Wrxw",
-   "zhIntro": "胖胖的熊貓波是麵店兒子，卻夢想學功夫。意外的機會讓他成了神龍大俠，他要用努力證明自己可以做到！",
+   "title": "Finding Nemo",
+   "zhTitle": "海底總動員",
+   "year": "2003",
+   "theme": "爸爸的勇敢",
+   "channel": "Pixar",
+   "trailer": "SPHfeNgogVs",
+   "zhIntro": "小丑魚尼莫被潛水夫抓走，膽小的爸爸馬林要游過整個大海去救他，一路上交到超多爆笑好朋友。",
    "vocab": [
     [
-     "panda",
-     "/ˈpændə/",
+     "fish",
+     "/fɪʃ/",
      "名詞",
-     "熊貓",
-     "Po is a funny panda.",
-     "波是一隻搞笑的熊貓。"
+     "魚",
+     "Nemo is a little fish.",
+     "尼莫是一條小魚。"
     ],
     [
-     "dream",
-     "/drim/",
-     "名詞",
-     "夢想",
-     "His dream is to learn kung fu.",
-     "他的夢想是學功夫。"
-    ],
-    [
-     "train",
-     "/tren/",
+     "swim",
+     "/swɪm/",
      "動詞",
-     "訓練",
-     "He trains very hard every day.",
-     "他每天拼命練習。"
+     "游泳",
+     "Fish swim in the sea.",
+     "魚在海裡游泳。"
     ],
     [
-     "strong",
-     "/strɔŋ/",
+     "afraid",
+     "/əˈfred/",
      "形容詞",
-     "強壯的",
-     "Exercise makes him strong.",
-     "運動讓他變強壯。"
+     "害怕的",
+     "Marlin is afraid of sharks.",
+     "馬林很怕鯊魚。"
     ],
     [
-     "believe",
-     "/bɪˈliv/",
-     "動詞",
-     "相信",
-     "His friends believe in him.",
-     "朋友們相信他。"
-    ],
-    [
-     "noodle",
-     "/ˈnudḷ/",
+     "sea",
+     "/si/",
      "名詞",
-     "麵條",
-     "His dad makes noodles.",
-     "他爸爸做麵條。"
+     "海",
+     "The sea is big and deep.",
+     "大海又大又深。"
+    ],
+    [
+     "find",
+     "/faɪnd/",
+     "動詞",
+     "找到",
+     "Dory helps him find Nemo.",
+     "多莉幫他找到尼莫。"
+    ],
+    [
+     "danger",
+     "/ˈdendʒɚ/",
+     "名詞",
+     "危險",
+     "There is danger in the deep sea.",
+     "深海裡有危險。"
     ]
    ],
    "quiz": {
-    "q": "What is Po's dream?",
+    "q": "Why does Marlin travel across the sea?",
     "options": [
-     "To sell noodles",
-     "To learn kung fu",
-     "To fly a kite",
-     "To sleep all day"
+     "To go shopping",
+     "To look for Nemo",
+     "To visit friends",
+     "To swim for fun"
     ],
     "answer": 1,
-    "explain": "波一直夢想成為功夫高手，雖然一開始大家不相信他，最後他用努力完成了夢想。"
+    "explain": "尼莫被帶走了，爸爸馬林為了找回兒子尼莫，才敢橫渡大海，所以答案是尋找尼莫。"
    },
-   "platform": "netflix"
+   "platform": "disney"
   },
   "inter": {
-   "title": "Wonder",
-   "zhTitle": "奇蹟男孩",
-   "year": "2017",
-   "theme": "善良與勇氣",
-   "channel": "Lionsgate Movies",
-   "trailer": "ZDPEKXx_lAI",
-   "zhIntro": "患有面部差異的小男孩奧吉，第一次踏進一般學校。班上同學從異樣眼光，慢慢學會選擇善良與友誼。",
+   "title": "Roald Dahl's Matilda the Musical",
+   "zhTitle": "瑪蒂達（音樂劇電影）",
+   "year": "2022",
+   "theme": "聰明與勇氣",
+   "channel": "Netflix",
+   "trailer": "mEEMbNS6fzY",
+   "zhIntro": "熱愛看書的小女孩瑪蒂達，有超能力，還有超煩人的校長。她用聰明和勇氣為自己與同學找回公平。",
    "vocab": [
     [
-     "kind",
-     "/kaɪnd/",
-     "形容詞",
-     "善良的",
-     "The movie says: choose kind.",
-     "電影說：選擇善良。"
-    ],
-    [
-     "classmate",
-     "/ˈklæsˌmet/",
+     "library",
+     "/ˈlaɪbrɛri/",
      "名詞",
-     "同學",
-     "Auggie meets new classmates.",
-     "奧吉遇到新同學。"
+     "圖書館",
+     "Matilda loves the library.",
+     "瑪蒂達超愛圖書館。"
     ],
     [
-     "difficult",
-     "/ˈdɪfəkəlt/",
-     "形容詞",
-     "困難的",
-     "His first school day is difficult.",
-     "他上學第一天很難熬。"
-    ],
-    [
-     "support",
-     "/səˈpɔrt/",
+     "read",
+     "/rid/",
      "動詞",
-     "支持",
-     "His family supports him.",
-     "家人支持他。"
+     "閱讀",
+     "She reads books every day.",
+     "她每天看好多書。"
     ],
     [
-     "friendship",
-     "/ˈfrɛndʃɪp/",
+     "power",
+     "/ˈpaʊɚ/",
      "名詞",
-     "友誼",
-     "Real friendship grows slowly.",
-     "真正的友誼慢慢長大。"
+     "力量",
+     "Her power moves objects.",
+     "她的力量能推動物品。"
     ],
     [
-     "smile",
-     "/smaɪl/",
-     "動詞",
-     "微笑",
-     "A smile can change a day.",
-     "一句微笑能改變一天。"
+     "teacher",
+     "/ˈtitʃɚ/",
+     "名詞",
+     "老師",
+     "Miss Honey is a kind teacher.",
+     "蜜老師是個善良的老師。"
+    ],
+    [
+     "unfair",
+     "/ʌnˈfɛr/",
+     "形容詞",
+     "不公平的",
+     "The school rule is unfair.",
+     "學校太不公平。"
+    ],
+    [
+     "corner",
+     "/ˈkɔrnɚ/",
+     "名詞",
+     "角落",
+     "She reads in a corner.",
+     "她蜷在角落看書。"
     ]
    ],
    "quiz": {
-    "q": "What does the movie mainly teach?",
+    "q": "What does Matilda enjoy doing most?",
     "options": [
-     "How to win a contest",
-     "To be kind to others",
-     "How to cook dinner",
-     "How to move house"
+     "Playing sports",
+     "Reading books",
+     "Watching TV",
+     "Fighting"
     ],
     "answer": 1,
-    "explain": "《奇蹟男孩》主旨就是「Choose Kind 選擇善良」，所以核心訊息是善待他人。"
-   },
-   "platform": "jw"
-  },
-  "high": {
-   "title": "The Pursuit of Happyness",
-   "zhTitle": "當幸福來敲門",
-   "year": "2006",
-   "theme": "絕境中的奮鬥",
-   "channel": "Sony Pictures Home Entertainment",
-   "trailer": "5GYP-HSmtFY",
-   "zhIntro": "克里斯・加德納是個破產推銷員，帶著兒子睡地鐵站、排收容所，卻從不放棄成為股票經紀人的夢想。這是真實故事改編的經典勵志片。",
-   "vocab": [
-    [
-     "pursuit",
-     "/pɚˈsut/",
-     "名詞",
-     "追求；追尋",
-     "Never give up the pursuit of your dream.",
-     "別放棄對夢想的追求。"
-    ],
-    [
-     "internship",
-     "/ˈɪntɚnʃɪp/",
-     "名詞",
-     "實習",
-     "He fights for one unpaid internship.",
-     "他拚命爭取一份無薪實習。"
-    ],
-    [
-     "struggle",
-     "/ˈstrʌɡḷ/",
-     "動詞",
-     "掙扎；奮鬥",
-     "He struggles to pay the bills.",
-     "他為付帳單苦苦掙扎。"
-    ],
-    [
-     "homeless",
-     "/ˈhomlɪs/",
-     "形容詞",
-     "無家可歸的",
-     "One night they were homeless.",
-     "有一晚他們無家可歸。"
-    ],
-    [
-     "opportunity",
-     "/ˌɑpɚˈtunəti/",
-     "名詞",
-     "機會",
-     "Wait for the right opportunity.",
-     "等候適當的時機。"
-    ],
-    [
-     "determination",
-     "/dɪˌtɝməˈneʃən/",
-     "名詞",
-     "毅力；決心",
-     "His determination is amazing.",
-     "他的毅力驚人。"
-    ]
-   ],
-   "quiz": {
-    "q": "What job does Chris dream of getting?",
-    "options": [
-     "A taxi driver",
-     "A stockbroker",
-     "A chef",
-     "A lawyer"
-    ],
-    "answer": 1,
-    "explain": "故事的重心是克里斯爭取證券公司的實習、最終成為股票經紀人（stockbroker）。"
+    "explain": "瑪蒂達最大的樂趣是看書，圖書館幾乎是她的第二個家，答案是閱讀。"
    },
    "platform": "netflix"
+  },
+  "high": {
+   "title": "Hidden Figures",
+   "zhTitle": "關鍵少數",
+   "year": "2016",
+   "theme": "打破偏見的女性",
+   "channel": "20th Century Studios",
+   "trailer": "5wfrDhgUMGI",
+   "zhIntro": "三位非裔女性數學家在 NASA 被低估，卻用實力把太空人送上太空。她們必須同時對抗種族與性別的藩籬。",
+   "vocab": [
+    [
+     "mathematician",
+     "/ˌmæθəməˈtɪʃən/",
+     "名詞",
+     "數學家",
+     "The three women are brilliant mathematicians.",
+     "三位女性是傑出的數學家。"
+    ],
+    [
+     "segregate",
+     "/ˈsɛɡrɪɡet/",
+     "動詞",
+     "隔離",
+     "Facilities were segregated by race.",
+     "設施曾依種族隔離。"
+    ],
+    [
+     "engineer",
+     "/ˌɛndʒəˈnɪr/",
+     "名詞",
+     "工程師",
+     "Mary fights to become an engineer.",
+     "瑪麗力爭成為工程師。"
+    ],
+    [
+     "launch",
+     "/lɔntʃ/",
+     "動詞",
+     "發射",
+     "NASA must launch the rocket safely.",
+     "NASA 必須安全發射火箭。"
+    ],
+    [
+     "discrimination",
+     "/dɪˌskrɪməˈneʃən/",
+     "名詞",
+     "歧視",
+     "They face discrimination every day.",
+     "她們每天面對歧視。"
+    ],
+    [
+     "breakthrough",
+     "/ˈbrɛkˌθru/",
+     "名詞",
+     "突破",
+     "Every calculation leads to a breakthrough.",
+     "每個計算都通往突破。"
+    ]
+   ],
+   "quiz": {
+    "q": "Where do the three women work in the movie?",
+    "options": [
+     "At MIT",
+     "At NASA",
+     "At a bank",
+     "At a newspaper"
+    ],
+    "answer": 1,
+    "explain": "故事發生在 NASA，她們的計算直接支援美國太空任務。"
+   },
+   "platform": "disney"
   }
  }
 }
