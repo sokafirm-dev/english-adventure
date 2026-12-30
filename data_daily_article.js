@@ -1,22 +1,22 @@
 window.GEPT_DAILY_ARTICLE = {
- "date": "2026-12-30",
- "title": "Why people stutter – level 2",
- "titleZh": "為什麼人們會口吃 – 2 級",
- "desc": "Reports say that 70 million people worldwide stutter.",
- "url": "https://sokafirm-dev.github.io/english-adventure/media/daily_article.mp4?v=2026-12-30",
+ "date": "2026-12-31",
+ "title": "Robot fixes railway wires – level 2",
+ "titleZh": "機器人修復鐵路電線 – 2 級",
+ "desc": "Japanese engineers are using a giant robot to repair railway wires.",
+ "url": "https://sokafirm-dev.github.io/english-adventure/media/daily_article.mp4?v=2026-12-31",
  "words": [
-  "genetic",
-  "techniques",
-  "obvious"
+  "giant",
+  "electrocution",
+  "crane"
  ],
  "wordZh": [
-  "遺傳的",
-  "技巧",
-  "明顯的"
+  "巨大的",
+  "電刑",
+  "起重機"
  ],
  "wordDef": [
-  "genes or information in the body that pass from one parents to children",
-  "the way to do something",
-  "something that people can see"
+  "very big",
+  "when electricity hurts or kills someone",
+  "a tall machine which moves heavy objects"
  ]
 };
