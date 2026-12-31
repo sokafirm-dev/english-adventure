@@ -1,147 +1,147 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "movies": {
   "elem": {
-   "title": "Finding Nemo",
-   "zhTitle": "海底總動員",
-   "year": "2003",
-   "theme": "爸爸的勇敢",
-   "channel": "Pixar",
-   "trailer": "SPHfeNgogVs",
-   "zhIntro": "小丑魚尼莫被潛水夫抓走，膽小的爸爸馬林要游過整個大海去救他，一路上交到超多爆笑好朋友。",
+   "title": "Moana",
+   "zhTitle": "海洋奇緣",
+   "year": "2016",
+   "theme": "大海與冒險",
+   "channel": "Disney",
+   "trailer": "n7f6hlKsxxo",
+   "zhIntro": "來自大洋洲島嶼的莫娜，要划船越過大海去拯救家園，途中還遇到半人半神的毛伊。這部片充滿大海的歌聲！",
    "vocab": [
     [
-     "fish",
-     "/fɪʃ/",
+     "ocean",
+     "/ˈoʃən/",
      "名詞",
-     "魚",
-     "Nemo is a little fish.",
-     "尼莫是一條小魚。"
+     "大海",
+     "Moana loves the ocean.",
+     "莫娜愛大海。"
     ],
     [
-     "swim",
-     "/swɪm/",
-     "動詞",
-     "游泳",
-     "Fish swim in the sea.",
-     "魚在海裡游泳。"
+     "boat",
+     "/bot/",
+     "名詞",
+     "船",
+     "She sails a small boat.",
+     "她駕著小船。"
     ],
     [
-     "afraid",
-     "/əˈfred/",
+     "journey",
+     "/ˈdʒɚni/",
+     "名詞",
+     "旅程",
+     "Her journey is long and hard.",
+     "她的旅程又長又難。"
+    ],
+    [
+     "brave",
+     "/brev/",
      "形容詞",
-     "害怕的",
-     "Marlin is afraid of sharks.",
-     "馬林很怕鯊魚。"
+     "勇敢的",
+     "Moana is brave and smart.",
+     "莫娜又勇敢又聰明。"
     ],
     [
-     "sea",
-     "/si/",
+     "wave",
+     "/wev/",
      "名詞",
-     "海",
-     "The sea is big and deep.",
-     "大海又大又深。"
+     "波浪",
+     "Big waves hit the boat.",
+     "大浪拍打著船。"
     ],
     [
-     "find",
-     "/faɪnd/",
-     "動詞",
-     "找到",
-     "Dory helps him find Nemo.",
-     "多莉幫他找到尼莫。"
-    ],
-    [
-     "danger",
-     "/ˈdendʒɚ/",
+     "coconut",
+     "/ˈkokəˌnʌt/",
      "名詞",
-     "危險",
-     "There is danger in the deep sea.",
-     "深海裡有危險。"
+     "椰子",
+     "People on the island eat coconuts.",
+     "島上的人吃椰子。"
     ]
    ],
    "quiz": {
-    "q": "Why does Marlin travel across the sea?",
+    "q": "What is Moana's journey for?",
     "options": [
-     "To go shopping",
-     "To look for Nemo",
-     "To visit friends",
-     "To swim for fun"
+     "To find a pet",
+     "To save her island",
+     "To visit her cousin",
+     "To catch fish"
     ],
     "answer": 1,
-    "explain": "尼莫被帶走了，爸爸馬林為了找回兒子尼莫，才敢橫渡大海，所以答案是尋找尼莫。"
+    "explain": "島上的資源枯萎，莫娜出海是為了幫家園找回豐盛，所以她的旅程是為了拯救小島。"
    },
    "platform": "disney"
   },
   "inter": {
-   "title": "Roald Dahl's Matilda the Musical",
-   "zhTitle": "瑪蒂達（音樂劇電影）",
-   "year": "2022",
-   "theme": "聰明與勇氣",
-   "channel": "Netflix",
-   "trailer": "mEEMbNS6fzY",
-   "zhIntro": "熱愛看書的小女孩瑪蒂達，有超能力，還有超煩人的校長。她用聰明和勇氣為自己與同學找回公平。",
+   "title": "Wonder",
+   "zhTitle": "奇蹟男孩",
+   "year": "2017",
+   "theme": "善良與勇氣",
+   "channel": "Lionsgate Movies",
+   "trailer": "ZDPEKXx_lAI",
+   "zhIntro": "患有面部差異的小男孩奧吉，第一次踏進一般學校。班上同學從異樣眼光，慢慢學會選擇善良與友誼。",
    "vocab": [
     [
-     "library",
-     "/ˈlaɪbrɛri/",
-     "名詞",
-     "圖書館",
-     "Matilda loves the library.",
-     "瑪蒂達超愛圖書館。"
-    ],
-    [
-     "read",
-     "/rid/",
-     "動詞",
-     "閱讀",
-     "She reads books every day.",
-     "她每天看好多書。"
-    ],
-    [
-     "power",
-     "/ˈpaʊɚ/",
-     "名詞",
-     "力量",
-     "Her power moves objects.",
-     "她的力量能推動物品。"
-    ],
-    [
-     "teacher",
-     "/ˈtitʃɚ/",
-     "名詞",
-     "老師",
-     "Miss Honey is a kind teacher.",
-     "蜜老師是個善良的老師。"
-    ],
-    [
-     "unfair",
-     "/ʌnˈfɛr/",
+     "kind",
+     "/kaɪnd/",
      "形容詞",
-     "不公平的",
-     "The school rule is unfair.",
-     "學校太不公平。"
+     "善良的",
+     "The movie says: choose kind.",
+     "電影說：選擇善良。"
     ],
     [
-     "corner",
-     "/ˈkɔrnɚ/",
+     "classmate",
+     "/ˈklæsˌmet/",
      "名詞",
-     "角落",
-     "She reads in a corner.",
-     "她蜷在角落看書。"
+     "同學",
+     "Auggie meets new classmates.",
+     "奧吉遇到新同學。"
+    ],
+    [
+     "difficult",
+     "/ˈdɪfəkəlt/",
+     "形容詞",
+     "困難的",
+     "His first school day is difficult.",
+     "他上學第一天很難熬。"
+    ],
+    [
+     "support",
+     "/səˈpɔrt/",
+     "動詞",
+     "支持",
+     "His family supports him.",
+     "家人支持他。"
+    ],
+    [
+     "friendship",
+     "/ˈfrɛndʃɪp/",
+     "名詞",
+     "友誼",
+     "Real friendship grows slowly.",
+     "真正的友誼慢慢長大。"
+    ],
+    [
+     "smile",
+     "/smaɪl/",
+     "動詞",
+     "微笑",
+     "A smile can change a day.",
+     "一句微笑能改變一天。"
     ]
    ],
    "quiz": {
-    "q": "What does Matilda enjoy doing most?",
+    "q": "What does the movie mainly teach?",
     "options": [
-     "Playing sports",
-     "Reading books",
-     "Watching TV",
-     "Fighting"
+     "How to win a contest",
+     "To be kind to others",
+     "How to cook dinner",
+     "How to move house"
     ],
     "answer": 1,
-    "explain": "瑪蒂達最大的樂趣是看書，圖書館幾乎是她的第二個家，答案是閱讀。"
+    "explain": "《奇蹟男孩》主旨就是「Choose Kind 選擇善良」，所以核心訊息是善待他人。"
    },
-   "platform": "netflix"
+   "platform": "jw"
   },
   "high": {
    "title": "Hidden Figures",
