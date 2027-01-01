@@ -152,5 +152,19 @@ window.GEPT_VIDEO_LIBRARY = [
   "lvl": 2,
   "lvlName": "進階",
   "stat": "平均句長 15.8 字"
+ },
+ {
+  "date": "2027-01-02",
+  "en": "Man collects old Apple devices – level 2",
+  "zh": "男子收集舊蘋果設備 - 2 級",
+  "src": "https://sokafirm-dev.github.io/english-adventure/media/article_2027-01-02.mp4",
+  "words": [
+   "collection",
+   "childhood",
+   "exhibition"
+  ],
+  "lvl": 2,
+  "lvlName": "進階",
+  "stat": "平均句長 15.9 字"
  }
 ];
